@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-11-28T09:36:31.145Z",
+  "updatedAt": "2026-11-28T18:05:09.723Z",
   "items": [
+    {
+      "id": "sq_20261128175844_j93b04",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "jeonju-bibimbap-street-wansan",
+      "theme": "k-food",
+      "caption": "Jeonju Bibimbap Street\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/jeonju-bibimbap-street-wansan\n\nJeonju Bibimbap Street\nBirthplace of bibimbap — heritage restaurants serving colorful bowls with many side dishes.\n“Super lieu si vous voulez tester le bibimpap traditionnel. Un charmant monsieur vous explique comment bien le manger et il est au petit soin. Situé en plein co…”\nGuide: https://daedongyeojido-nine.vercel.app/places/jeonju-bibimbap-street-wansan\n\nTraveler note: Super lieu si vous voulez tester le bibimpap traditionnel. Un charmant monsieur vous explique comment bien le manger et il est au petit soin. Situé en plein co…\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #jeonbuk",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHCAH-OLTJOvInLchWIfc7jMqrdAwLDMKWOetjNs43bdZtkZh8cjLVHm1uGctVZ6ZkwFZ3_qe7lvQSz7N5mnFuerMCbH6SrHVhIT1bWcAsbe2FSnfVobezXC8yMvgkbIS4ANnbxOecF9pM=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/jeonju-bibimbap-street-wansan",
+      "score": 82,
+      "createdAt": "2026-11-28T17:58:44.489Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261128-jeonju-bibimbap-street-wansan",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-11-28T18:05:09.717Z",
+        "alt_text": "Jeonju Bibimbap Street — wansan, jeonbuk — k food"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261128175844_vq9u56",
+      "status": "exported",
+      "slot": "evening",
+      "format": "trend",
+      "slug": "okpo-great-victory-park-okpo",
+      "theme": "k-culture",
+      "caption": "옥포대첩기념공원 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/okpo-great-victory-park-okpo\n\nOkpo Great Victory Park\nMemorial to Admiral Yi Sun-sin's first Imjin War victory at Okpo.\nGuide: https://daedongyeojido-nine.vercel.app/places/okpo-great-victory-park-okpo\n🔥 Trend: 거제 야호!\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanCulture #Heritage #한국문화 #TempleStay #거제야호 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S1hWxYghd0LlbsYnhfF7h-GfY92XEhbAlBimjDz1P8eMG-iEurvJ47bXELhxJgrl7z7ui__trKa3kGfwvtKykeyb99rzcBLTkMzx6l1gc5V-WKPR3TjcxDlenmsZWwBpERT8U=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/okpo-great-victory-park-okpo",
+      "score": 128,
+      "createdAt": "2026-11-28T17:58:44.438Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261128-okpo-great-victory-park-okpo",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-11-28T18:01:32.204Z",
+        "alt_text": "옥포대첩기념공원 (Okpo Great Victory Park) — okpo, gyeongnam — k culture"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261128093514_giikw1",
       "status": "exported",

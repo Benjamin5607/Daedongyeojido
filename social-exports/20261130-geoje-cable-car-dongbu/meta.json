@@ -1,0 +1,50 @@
+{
+  "queueId": "sq_20261130104619_5dnxa9",
+  "slug": "geoje-cable-car-dongbu",
+  "theme": "urban-nature",
+  "format": "trend",
+  "slot": "morning",
+  "trend": {
+    "label": "거제 야호!",
+    "source": "리센느 / 원이·미나미 거제 콘텐츠 · [단독] 리센느, 커리어 하이 찍고 '전참시' 금의환향새 창 열림 · '밈'부터 감동 서사까지...'역주행의 조건'은?새 창 열림 · [컬처인사이드] '밈'부터 감동 서사까지…'역주행의 조건'은?새 창 열림 · 리센느 미나미, MBC 연예대상 MC 발탁…첫 외국인 진행자 됐다새 창  · 농협손보 유튜브 '왕구랜드' 5000만뷰…쇼츠 하나로 2187만뷰새 창 ",
+    "updatedAt": "2026-11-29T09:52:18.946Z"
+  },
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-11-30 11:00",
+    "slot": "morning"
+  },
+  "alt_text": "거제케이블카 (Geoje Cable Car) — dongbu, gyeongnam — urban nature",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreaNature",
+    "#ScenicKorea",
+    "#자연",
+    "#힐링여행",
+    "#거제야호",
+    "#TravelTrend",
+    "#gyeongnam"
+  ],
+  "imageFile": "image.jpg",
+  "imageSourceUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QvyzlNKeCWPIpHfBSHFZIh3nFQEYbENhTljp7S1Do2WqjkCMTGKVboAJDRCq-WEi54hj7TV7c7V1OFh5loTISBUyPcnIE32MLYWrt01y6Ys5lfnrU4H2wF_1plTzzBWxK60N_bbw=w800-h600-k-no",
+  "imageContentType": "image/jpeg",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "거제케이블카",
+    "en": "Geoje Cable Car"
+  },
+  "descriptionEn": "1.56 km panorama cable car with crystal glass-floor cabins.",
+  "exportedAt": "2026-11-30T10:46:31.500Z"
+}

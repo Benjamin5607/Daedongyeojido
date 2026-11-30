@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-11-30T10:46:33.151Z",
+  "updatedAt": "2026-11-30T23:14:22.174Z",
   "items": [
+    {
+      "id": "sq_20261130230854_tl0lwd",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "sapiens-geoje-okpo-okpo",
+      "theme": "k-food",
+      "caption": "사피엔스 거제옥포본점\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/sapiens-geoje-okpo-okpo\n\nSapiens Geoje Okpo\nWood-fired oven grilled fish and oyster dishes by Okpo harbor.\nGuide: https://daedongyeojido-nine.vercel.app/places/sapiens-geoje-okpo-okpo\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RDDLwrEol834j-1spzMU2J86eoq53XqnUQqhBI5XXagyY598eGWekMgaJwnnN26b3yr__NfBR8QL1VFqbA_i-Jcr8rrC8M84EInCa-zVyAcHoRue3_1c9Fz9aJVu5zUmuT33Rb=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/sapiens-geoje-okpo-okpo",
+      "score": 82,
+      "createdAt": "2026-11-30T23:08:54.847Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261130-sapiens-geoje-okpo-okpo",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-11-30T23:14:22.169Z",
+        "alt_text": "사피엔스 거제옥포본점 (Sapiens Geoje Okpo) — okpo, gyeongnam — k food"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261130230854_ri43kw",
+      "status": "exported",
+      "slot": "evening",
+      "format": "trend",
+      "slug": "hybe-headquarters-yongsan",
+      "theme": "hallyu",
+      "caption": "하이브 본사 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/hybe-headquarters-yongsan\n\nHYBE Headquarters\nThe headquarters of HYBE, the global entertainment company behind BTS.\nGuide: https://daedongyeojido-nine.vercel.app/places/hybe-headquarters-yongsan\n🔥 Trend: 거제 야호!\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #Hallyu #KDrama #한류 #KoreaTravel #거제야호 #TravelTrend #seoul",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20260407_56/1775497357788XdT0R_JPEG/IMG_1252.jpeg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/hybe-headquarters-yongsan",
+      "score": 122,
+      "createdAt": "2026-11-30T23:08:54.695Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261130-hybe-headquarters-yongsan",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-11-30T23:11:02.937Z",
+        "alt_text": "하이브 본사 (HYBE Headquarters) — yongsan, seoul — hallyu"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261130104619_74kr42",
       "status": "exported",

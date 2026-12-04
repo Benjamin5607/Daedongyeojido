@@ -1,0 +1,50 @@
+{
+  "queueId": "sq_20261204184632_tdktv7",
+  "slug": "maemi-castle-jangmok-myeon-2",
+  "theme": "urban-nature",
+  "format": "trend",
+  "slot": "evening",
+  "trend": {
+    "label": "거제 야호!",
+    "source": "리센느 / 원이·미나미 거제 콘텐츠 · [단독] 리센느, 커리어 하이 찍고 '전참시' 금의환향새 창 열림 · '밈'부터 감동 서사까지...'역주행의 조건'은?새 창 열림 · [컬처인사이드] '밈'부터 감동 서사까지…'역주행의 조건'은?새 창 열림 · 리센느 미나미, MBC 연예대상 MC 발탁…첫 외국인 진행자 됐다새 창  · 농협손보 유튜브 '왕구랜드' 5000만뷰…쇼츠 하나로 2187만뷰새 창 ",
+    "updatedAt": "2026-11-29T09:52:18.946Z"
+  },
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-12-04 19:00",
+    "slot": "evening"
+  },
+  "alt_text": "매미성 (Maemi Castle) — jangmok-myeon, gyeongnam — urban nature",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreaNature",
+    "#ScenicKorea",
+    "#자연",
+    "#힐링여행",
+    "#거제야호",
+    "#TravelTrend",
+    "#gyeongnam"
+  ],
+  "imageFile": "image.png",
+  "imageSourceUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S4VJ5s8W-x91bvnrsKT6gSk_CEcB14BgmaiiNPdfZT9tokaQ1Xjpxb8TKp7iGkljm0E9y2nVS9mxfRFkQ9SsfDIvVpVAYXPOECTckQykGBJvk60W4lrPX9SOJmjVpntPzy5nDA=w800-h600-k-no",
+  "imageContentType": "image/png",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "매미성",
+    "en": "Maemi Castle"
+  },
+  "descriptionEn": "A unique fortress built by a civilian, offering stunning ocean views and European-style stone architecture.",
+  "exportedAt": "2026-12-04T18:48:40.228Z"
+}

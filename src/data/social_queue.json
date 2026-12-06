@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-06T09:44:33.626Z",
+  "updatedAt": "2026-12-06T18:38:32.002Z",
   "items": [
+    {
+      "id": "sq_20261206183431_gs33ip",
+      "status": "exported",
+      "slot": "evening",
+      "format": "trend",
+      "slug": "windy-hill-nambugmyeon-2",
+      "theme": "urban-nature",
+      "caption": "바람의 언덕 — 「옥포」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/windy-hill-nambugmyeon-2\n\nWindy Hill\nA scenic hill with a beautiful view of the surrounding area\n“Es sieht aus wie ein lost Place. Keine Ahnung wie gering die Erwartungen von anderen Leuten sind dass es so gute Bewertungen gibt. Es ist alles vermüllt und ka…”\nGuide: https://daedongyeojido-nine.vercel.app/places/windy-hill-nambugmyeon-2\n🔥 Trend: 옥포\n\nTraveler note: Es sieht aus wie ein lost Place. Keine Ahnung wie gering die Erwartungen von anderen Leuten sind dass es so gute Bewertungen gibt. Es ist alles vermüllt und ka…\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaNature #ScenicKorea #자연 #힐링여행 #옥포 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RkcnU63OMgSqyEJXclzDBvuKHTW-GmMgMVVRTbv4t6otZjjomvP-LioMS5LWqTZZAs_kPGx3DrRgRr_bUFlFCBkVZVjiMOjrGp4Je7uNMCeJTbkGVkMGkwFTyN_Ix-58_7jertLg=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/windy-hill-nambugmyeon-2",
+      "score": 107,
+      "createdAt": "2026-12-06T18:34:31.796Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261206-windy-hill-nambugmyeon-2",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-06T18:38:31.996Z",
+        "alt_text": "바람의 언덕 (Windy Hill) — nambugmyeon, gyeongnam — urban nature"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261206183431_klftae",
+      "status": "exported",
+      "slot": "evening",
+      "format": "trend",
+      "slug": "jangsu-oyster-gukbap-okpo",
+      "theme": "k-food",
+      "caption": "장수굴국밥 — 「거제 음식」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/jangsu-oyster-gukbap-okpo\n\nJangsu Oyster Gukbap\nDaily-fresh Geoje oysters in a clean, savory gukbap bowl.\n“Excellent food. I had Galbi Tang. Service was wonderful and staff was attentive. I came in for a late lunch by myself and everything was portioned perfectly.”\nGuide: https://daedongyeojido-nine.vercel.app/places/jangsu-oyster-gukbap-okpo\n🔥 Trend: 거제 음식\n\nTraveler note: Excellent food. I had Galbi Tang. Service was wonderful and staff was attentive. I came in for a late lunch by myself and everything was portioned perfectly.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #거제음식 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20190114_139/15474730548131Qnh9_JPEG/2Kf8kCAiSSuYamjDMU2u0RYC.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/jangsu-oyster-gukbap-okpo",
+      "score": 124,
+      "createdAt": "2026-12-06T18:34:31.698Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261206-jangsu-oyster-gukbap-okpo",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-06T18:37:18.262Z",
+        "alt_text": "장수굴국밥 (Jangsu Oyster Gukbap) — okpo, gyeongnam — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261206093814_x72bg5",
       "status": "exported",

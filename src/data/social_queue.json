@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-06T18:38:32.002Z",
+  "updatedAt": "2026-12-07T10:47:27.285Z",
   "items": [
+    {
+      "id": "sq_20261207104207_kpw89y",
+      "status": "exported",
+      "slot": "morning",
+      "format": "trend",
+      "slug": "geoje-sea-world-ilwon",
+      "theme": "urban-nature",
+      "caption": "거제씨월드 — 「옥포」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/geoje-sea-world-ilwon\n\nGeoje Sea World\nA marine-themed park with various attractions and activities\nGuide: https://daedongyeojido-nine.vercel.app/places/geoje-sea-world-ilwon\n🔥 Trend: 옥포\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaNature #ScenicKorea #자연 #힐링여행 #옥포 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20240718_51/1721282237962knP9p_JPEG/YHW09952.JPG",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/geoje-sea-world-ilwon",
+      "score": 132,
+      "createdAt": "2026-12-07T10:42:07.601Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261207-geoje-sea-world-ilwon",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-07T10:47:27.279Z",
+        "alt_text": "거제씨월드 (Geoje Sea World) — ilwon, gyeongnam — urban nature"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261207104207_q0v8ml",
+      "status": "exported",
+      "slot": "morning",
+      "format": "trend",
+      "slug": "okpo-public-bathhouse-okpo",
+      "theme": "urban-nature",
+      "caption": "옥포 대중탕 — 「거제 야호 맛집」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/okpo-public-bathhouse-okpo\n\nOkpo Public Bathhouse\nA sauna and public bathhouse in Okpo, Geoje, South Gyeongsang Province\n“시설이 정말 좋아요. 수영, 헬스, GX, 요가, 필라테스까지 거의 모든 운동을 한 곳에서 할 수 있습니다. 헬스장은 리모델링하면서 기구도 새로 들여와서 운동하기 좋아졌어요. 열심히 운동하고 해수천 사우나에서 풀면 덤으로 힐링까지 됩니다! 다만 가격이 점점 올라가요ㅠ”\nGuide: https://daedongyeojido-nine.vercel.app/places/okpo-public-bathhouse-okpo\n🔥 Trend: 거제 야호 맛집\n\nTraveler note: 시설이 정말 좋아요. 수영, 헬스, GX, 요가, 필라테스까지 거의 모든 운동을 한 곳에서 할 수 있습니다. 헬스장은 리모델링하면서 기구도 새로 들여와서 운동하기 좋아졌어요. 열심히 운동하고 해수천 사우나에서 풀면 덤으로 힐링까지 됩니다! 다만 가격이 점점 올라가요ㅠ\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaNature #ScenicKorea #자연 #힐링여행 #거제야호맛집 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9RoU0f1v5pYeJH90v6c8WFHcVoodEXpwmSsNkvuVu94WVGAWoGg5G0-JEEyTYb4Aycr9bKhNcPiEcZ3lk5SUOmy7BSb21o5RmsdDplCnRhsChm3rXzqLXu9bkUZ2pwGZcjt4tqg=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/okpo-public-bathhouse-okpo",
+      "score": 132,
+      "createdAt": "2026-12-07T10:42:07.542Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261207-okpo-public-bathhouse-okpo",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-07T10:45:07.478Z",
+        "alt_text": "옥포 대중탕 (Okpo Public Bathhouse) — okpo, gyeongnam — urban nature"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261206183431_gs33ip",
       "status": "exported",

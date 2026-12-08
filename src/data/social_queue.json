@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-08T12:33:45.833Z",
+  "updatedAt": "2026-12-08T21:47:31.483Z",
   "items": [
+    {
+      "id": "sq_20261208214726_kz5vml",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "ginseng-field-ridge-sunset-walk-geumsan-eup",
+      "theme": "sanhaeng",
+      "caption": "Ginseng Field Ridge Sunset Walk\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/ginseng-field-ridge-sunset-walk-geumsan-eup\n\nGinseng Field Ridge Sunset Walk\nRidge paths between ginseng shade tents at dusk — photos on Naver rural blogs, not Google farms.\n“일단 금산 명물인 어죽을 점심으로 먹고 인삼축제를 즐기면서 인삼튀김을 먹으니 너무나 좋았습니다.”\nGuide: https://daedongyeojido-nine.vercel.app/places/ginseng-field-ridge-sunset-walk-geumsan-eup\n\nTraveler note: 일단 금산 명물인 어죽을 점심으로 먹고 인삼축제를 즐기면서 인삼튀김을 먹으니 너무나 좋았습니다.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #chungnam",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20150831_280/1441006732154xQDQz_JPEG/12047081_0.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/ginseng-field-ridge-sunset-walk-geumsan-eup",
+      "score": 74,
+      "createdAt": "2026-12-08T21:47:26.411Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261208-ginseng-field-ridge-sunset-walk-geumsan-eup",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-08T21:47:31.478Z",
+        "alt_text": "Ginseng Field Ridge Sunset Walk — geumsan-eup, chungnam — sanhaeng"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261208214726_kg3mje",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "yeongwol-buckwheat-makguksu-corner-yeongwol-eup",
+      "theme": "k-food",
+      "caption": "Yeongwol Buckwheat Makguksu Corner\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/yeongwol-buckwheat-makguksu-corner-yeongwol-eup\n\nYeongwol Buckwheat Makguksu Corner\nHand-cut buckwheat noodles in a garage-turned-kitchen — Naver reviewers swear by it; Google has no menu.\n“방문일 2026.10.3 붉은 메밀꽃은 처음이라 한번은 가볼만 합니다. 주차장이라고 할만한 공간이 없어보였고 축제 진입로에서부터 모두 갓길주차 해서 눈치게임해야해요. 입구에 간이화장실 있고 깨끗했어요.”\nGuide: https://daedongyeojido-nine.vercel.app/places/yeongwol-buckwheat-makguksu-corner-yeongwol-eup\n\nTraveler note: 방문일 2026.10.3 붉은 메밀꽃은 처음이라 한번은 가볼만 합니다. 주차장이라고 할만한 공간이 없어보였고 축제 진입로에서부터 모두 갓길주차 해서 눈치게임해야해요. 입구에 간이화장실 있고 깨끗했어요.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #gangwon",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20260328_208/17746652230043IluE_JPEG/L1002209.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/yeongwol-buckwheat-makguksu-corner-yeongwol-eup",
+      "score": 82,
+      "createdAt": "2026-12-08T21:47:26.281Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261208-yeongwol-buckwheat-makguksu-corner-yeongwol-eup",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-08T21:47:29.165Z",
+        "alt_text": "Yeongwol Buckwheat Makguksu Corner — yeongwol-eup, gangwon — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261208123344_30u7vu",
       "status": "exported",

@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-07T23:43:07.574Z",
+  "updatedAt": "2026-12-08T12:33:45.833Z",
   "items": [
+    {
+      "id": "sq_20261208123344_30u7vu",
+      "status": "exported",
+      "slot": "morning",
+      "format": "place_card",
+      "slug": "spa-land-centum-city-haeundae",
+      "theme": "k-beauty",
+      "caption": "스파랜드 신세계백화점 센텀시티점\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/spa-land-centum-city-haeundae\n\nSpa Land Centum City\nA premium luxury spa located within Shinsegae Centum City, offering a variety of themed saunas and baths.\n“Nice place for family. Spent a good amount time hot steam and cold room. Hot spring bath may surprise children and many adults. Not enough vegan food product a…”\nGuide: https://daedongyeojido-nine.vercel.app/places/spa-land-centum-city-haeundae\n\nTraveler note: Nice place for family. Spent a good amount time hot steam and cold room. Hot spring bath may surprise children and many adults. Not enough vegan food product a…\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KBeauty #BeautyTravel #뷰티 #KStyle #busan",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20191203_87/1575341414885fTB51_JPEG/%B3%D7%C0%CC%B9%F6_%C7%C3%B7%B9%C0%CC%BD%BA_%C0%CC%B9%CC%C1%F6.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/spa-land-centum-city-haeundae",
+      "score": 65,
+      "createdAt": "2026-12-08T12:33:44.656Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261208-spa-land-centum-city-haeundae",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-08T12:33:45.828Z",
+        "alt_text": "스파랜드 신세계백화점 센텀시티점 (Spa Land Centum City) — haeundae, busan — k beauty"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261208123344_hlv0u5",
+      "status": "exported",
+      "slot": "morning",
+      "format": "series",
+      "slug": "mireukdo-island-hidden-ridge-trail-bongpyeong",
+      "theme": "sanhaeng",
+      "caption": "Mireukdo Island Hidden Ridge Trail\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/mireukdo-island-hidden-ridge-trail-bongpyeong\n\nMireukdo Island Hidden Ridge Trail\nRidge path with sea views locals hike on weekdays — route on Naver island blogs, not Google trail apps.\n“Well worth the visit”\nGuide: https://daedongyeojido-nine.vercel.app/places/mireukdo-island-hidden-ridge-trail-bongpyeong\n\nTraveler note: Well worth the visit\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGHLuFSKpIzfc6R_DSRPGtSOF8YvdG-1o-54xWWmAqmzeq1ZUrugx6IBpm10pakSfaWHyP_cdtPJMmget4b5ryjyCX3W9xYsHvWuQiWRmh8-7KQng18TUQXHG93PrckpQkzgU2k1w=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/mireukdo-island-hidden-ridge-trail-bongpyeong",
+      "score": 76,
+      "createdAt": "2026-12-08T12:33:44.583Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261208-mireukdo-island-hidden-ridge-trail-bongpyeong",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-08T12:33:45.130Z",
+        "alt_text": "Mireukdo Island Hidden Ridge Trail — bongpyeong, gyeongnam — sanhaeng"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261207233831_65neb6",
       "status": "exported",

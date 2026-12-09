@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-08T21:47:31.483Z",
+  "updatedAt": "2026-12-09T13:53:58.792Z",
   "items": [
+    {
+      "id": "sq_20261209135356_wd5msu",
+      "status": "exported",
+      "slot": "morning",
+      "format": "place_card",
+      "slug": "achasan-ridge-neighborhood-path-guri-dong",
+      "theme": "sanhaeng",
+      "caption": "Achasan Ridge Neighborhood Path\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/achasan-ridge-neighborhood-path-guri-dong\n\nAchasan Ridge Neighborhood Path\nShort forest loop that apartment residents jog at dawn — shared on Naver Map reviews, rarely on Google hiking apps.\n“서울에서 이런 뷰를 볼수있다는 게 장점”\nGuide: https://daedongyeojido-nine.vercel.app/places/achasan-ridge-neighborhood-path-guri-dong\n\nTraveler note: 서울에서 이런 뷰를 볼수있다는 게 장점\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #gyeonggi",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20150831_260/1440992272261sxuRJ_JPEG/11491459_0.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/achasan-ridge-neighborhood-path-guri-dong",
+      "score": 74,
+      "createdAt": "2026-12-09T13:53:56.484Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261209-achasan-ridge-neighborhood-path-guri-dong",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-09T13:53:58.788Z",
+        "alt_text": "Achasan Ridge Neighborhood Path — guri-dong, gyeonggi — sanhaeng"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261209135356_o6ve1u",
+      "status": "exported",
+      "slot": "morning",
+      "format": "trend",
+      "slug": "sanbong-ssambap-okpo-okpo",
+      "theme": "k-food",
+      "caption": "산봉쌈밥 거제옥포본점 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/sanbong-ssambap-okpo-okpo\n\nSanbong Ssambap Okpo\nOrganic vegetable ssambap wraps with Geoje-grown greens.\n“소고기국밥이 배추를 넣어 단맛이 강함. 고기는 너무 작아 쪼가리 같음. 고기 맛은 괜찮음. 그런데 우리 테이블 옆옆 손님이 거의 국밥을 남기고 갔는데 종업원이 국속의 고기만 모두 건지고 다른 음식은 섞어서 버리는 것으로 테이블을 정리함. 건진 고기를 어떤 용도로 사용할 지 모르겠지만 …”\nGuide: https://daedongyeojido-nine.vercel.app/places/sanbong-ssambap-okpo-okpo\n🔥 Trend: 거제 야호!\n\nTraveler note: 소고기국밥이 배추를 넣어 단맛이 강함. 고기는 너무 작아 쪼가리 같음. 고기 맛은 괜찮음. 그런데 우리 테이블 옆옆 손님이 거의 국밥을 남기고 갔는데 종업원이 국속의 고기만 모두 건지고 다른 음식은 섞어서 버리는 것으로 테이블을 정리함. 건진 고기를 어떤 용도로 사용할 지 모르겠지만 …\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #거제야호 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sxe36lu6CJRiRIfSjvSr62G90hlCALy8uN-NzNH-p-iddzGinVtTaTr0v_3iMMeExVUG1QsSveTR9w4_pDIPVNGfzao8_pPLPyLUatEebTZczpWZiMAu4GWJCVHUEc0F9AbYNZwJfDrcc=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/sanbong-ssambap-okpo-okpo",
+      "score": 152,
+      "createdAt": "2026-12-09T13:53:56.333Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261209-sanbong-ssambap-okpo-okpo",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-09T13:53:57.644Z",
+        "alt_text": "산봉쌈밥 거제옥포본점 (Sanbong Ssambap Okpo) — okpo, gyeongnam — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261208214726_kz5vml",
       "status": "exported",

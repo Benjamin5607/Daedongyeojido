@@ -1,0 +1,50 @@
+{
+  "queueId": "sq_20261210160725_jojpa3",
+  "slug": "windy-hill-nambugmyeon",
+  "theme": "hallyu",
+  "format": "trend",
+  "slot": "morning",
+  "trend": {
+    "label": "거제 야호!",
+    "source": "리센느 / 원이·미나미 거제 콘텐츠 · 윤경호, 전세기 놓쳐 아찔했지만…우즈와 'AAA' 무대 장악새 창 열림 · [단독]윤경호, 여권 해프닝 뚫고 우즈 만났다..\"온맘으로 응원\"[AAA · 신수정 거제시의원, \"거제 야호\" 리센느 원이 거리 제안새 창 열림 · 'AAA 2026' 리센느, 대만에서 외친 '가오슝 아호~'... \"리더 · CF 한편 15억에도...기업들 리센느 앓이 중 [이지완의 유통기한]새 ",
+    "updatedAt": "2026-12-06T09:54:42.511Z"
+  },
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-12-10 11:00",
+    "slot": "morning"
+  },
+  "alt_text": "바람의언덕 (Windy Hill) — nambugmyeon, gyeongnam — hallyu",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#Hallyu",
+    "#KDrama",
+    "#한류",
+    "#KoreaTravel",
+    "#거제야호",
+    "#TravelTrend",
+    "#gyeongnam"
+  ],
+  "imageFile": "image.jpg",
+  "imageSourceUrl": "https://ldb-phinf.pstatic.net/20190731_261/1564566356569XmlhQ_JPEG/wlpMkd2Se8t3ajItsjx2UMYw.jpg",
+  "imageContentType": "image/jpeg",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "바람의언덕",
+    "en": "Windy Hill"
+  },
+  "descriptionEn": "Scenic hill featured in Mr. Sunshine and K-drama location tours.",
+  "exportedAt": "2026-12-10T16:07:30.571Z"
+}

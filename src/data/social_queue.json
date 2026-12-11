@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-11T03:04:52.077Z",
+  "updatedAt": "2026-12-11T17:19:51.353Z",
   "items": [
+    {
+      "id": "sq_20261211171948_cqkmt9",
+      "status": "exported",
+      "slot": "morning",
+      "format": "series",
+      "slug": "maisan-tapsa-ridge-prayer-flag-trail-jinan-gun",
+      "theme": "sanhaeng",
+      "caption": "Maisan Tapsa Ridge Prayer Flag Trail\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/maisan-tapsa-ridge-prayer-flag-trail-jinan-gun\n\nMaisan Tapsa Ridge Prayer Flag Trail\nRidge path with stone pagodas and prayer flags — route on Naver hiking blogs, not Google trail apps.\n“주차장과 산책로가 잘 조성되어 있어요. 가을에 가니 단풍도 볼만하네요. 경이롭고 멋진곳입니다.”\nGuide: https://daedongyeojido-nine.vercel.app/places/maisan-tapsa-ridge-prayer-flag-trail-jinan-gun\n\nTraveler note: 주차장과 산책로가 잘 조성되어 있어요. 가을에 가니 단풍도 볼만하네요. 경이롭고 멋진곳입니다.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #jeonbuk",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20150831_81/1440992256801Q9C9p_JPEG/11491367_0.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/maisan-tapsa-ridge-prayer-flag-trail-jinan-gun",
+      "score": 76,
+      "createdAt": "2026-12-11T17:19:48.872Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261211-maisan-tapsa-ridge-prayer-flag-trail-jinan-gun",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-11T17:19:51.348Z",
+        "alt_text": "Maisan Tapsa Ridge Prayer Flag Trail — jinan-gun, jeonbuk — sanhaeng"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261211171948_gptr2e",
+      "status": "exported",
+      "slot": "morning",
+      "format": "trend",
+      "slug": "hakdong-black-pebble-beach-dongbu",
+      "theme": "urban-nature",
+      "caption": "학동흑진주몽돌해변 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/hakdong-black-pebble-beach-dongbu\n\nHakdong Black Pebble Beach\nBlack pebble beach whose rolling stones are a Korean natural sound.\n“Постоянно сюда гоняю на выходных.”\nGuide: https://daedongyeojido-nine.vercel.app/places/hakdong-black-pebble-beach-dongbu\n🔥 Trend: 거제 야호!\n\nTraveler note: Постоянно сюда гоняю на выходных.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaNature #ScenicKorea #자연 #힐링여행 #거제야호 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TEHmGp_erjfYsxcOz-oZm5cuL4qmdd87zYyxVB_2jKBwsxwkAkXh9O-KsldbUxWXkxlYKWr3Bn6bd32frUuuy4sNdKRLanFMu9fxlfk1rHkN6vqk82K2FcWSGeIv00N-b8-yFT7ZxSDTrL=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/hakdong-black-pebble-beach-dongbu",
+      "score": 154,
+      "createdAt": "2026-12-11T17:19:48.681Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261211-hakdong-black-pebble-beach-dongbu",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-11T17:19:49.940Z",
+        "alt_text": "학동흑진주몽돌해변 (Hakdong Black Pebble Beach) — dongbu, gyeongnam — urban nature"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261211030448_l9ox4e",
       "status": "exported",

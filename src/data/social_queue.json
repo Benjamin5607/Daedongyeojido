@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-14T16:33:05.629Z",
+  "updatedAt": "2026-12-15T07:23:22.297Z",
   "items": [
+    {
+      "id": "sq_20261215072319_60w0e0",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "tongyeong-chungmu-kimbap-back-alley-bongpyeong",
+      "theme": "k-food",
+      "caption": "Tongyeong Chungmu Kimbap Back Alley\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/tongyeong-chungmu-kimbap-back-alley-bongpyeong\n\nTongyeong Chungmu Kimbap Back Alley\nRadish-heavy Chungmu kimbap locals eat dockside — pinned on Naver seafood blogs, not Google fish markets.\n“충무김밥을 미리 쏴놔서 밥에 물끼가 김에 이미 흡수되어 식감이 안좋았습니다. 김이 물먹으면 검은 김이 빨갛게 될 정도였어요.”\nGuide: https://daedongyeojido-nine.vercel.app/places/tongyeong-chungmu-kimbap-back-alley-bongpyeong\n\nTraveler note: 충무김밥을 미리 쏴놔서 밥에 물끼가 김에 이미 흡수되어 식감이 안좋았습니다. 김이 물먹으면 검은 김이 빨갛게 될 정도였어요.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20150831_282/1441021614858MOy5P_JPEG/11694124_0.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/tongyeong-chungmu-kimbap-back-alley-bongpyeong",
+      "score": 82,
+      "createdAt": "2026-12-15T07:23:19.787Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261215-tongyeong-chungmu-kimbap-back-alley-bongpyeong",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-15T07:23:22.292Z",
+        "alt_text": "Tongyeong Chungmu Kimbap Back Alley — bongpyeong, gyeongnam — k food"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261215072319_ux44ju",
+      "status": "exported",
+      "slot": "evening",
+      "format": "trend",
+      "slug": "hybe-headquarters-yongsan",
+      "theme": "hallyu",
+      "caption": "하이브 본사 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/hybe-headquarters-yongsan\n\nHYBE Headquarters\nThe headquarters of HYBE, the global entertainment company behind BTS.\nGuide: https://daedongyeojido-nine.vercel.app/places/hybe-headquarters-yongsan\n🔥 Trend: 거제 야호!\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #Hallyu #KDrama #한류 #KoreaTravel #거제야호 #TravelTrend #seoul",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20260407_56/1775497357788XdT0R_JPEG/IMG_1252.jpeg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/hybe-headquarters-yongsan",
+      "score": 122,
+      "createdAt": "2026-12-15T07:23:19.662Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261215-hybe-headquarters-yongsan",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-15T07:23:20.906Z",
+        "alt_text": "하이브 본사 (HYBE Headquarters) — yongsan, seoul — hallyu"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261214163303_0mpf7y",
       "status": "exported",

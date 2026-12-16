@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-16T12:58:00.466Z",
+  "updatedAt": "2026-12-16T19:48:05.992Z",
   "items": [
+    {
+      "id": "sq_20261216194804_gbnp4i",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "seokguram-grotto-gyeongju",
+      "theme": "k-culture",
+      "caption": "Seokguram Grotto\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/seokguram-grotto-gyeongju\n\nSeokguram Grotto\nUNESCO stone grotto housing a serene granite Buddha overlooking the East Sea.\n“걷기명상 좋은 곳”\nGuide: https://daedongyeojido-nine.vercel.app/places/seokguram-grotto-gyeongju\n\nTraveler note: 걷기명상 좋은 곳\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanCulture #Heritage #한국문화 #TempleStay #gyeongbuk",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20260304_135/1772636023073XvxNy_JPEG/05hlsJpiDSbn.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/seokguram-grotto-gyeongju",
+      "score": 65,
+      "createdAt": "2026-12-16T19:48:04.762Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261216-seokguram-grotto-gyeongju",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-16T19:48:05.987Z",
+        "alt_text": "Seokguram Grotto — gyeongbuk — k culture"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261216194804_xggi0d",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "hakdong-1-night-2-days-restaurant-dongbu",
+      "theme": "k-food",
+      "caption": "학동1박2일맛있는집\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/hakdong-1-night-2-days-restaurant-dongbu\n\nHakdong 1 Night 2 Days Restaurant\nFresh grilled fish set meals steps from Hakdong black-pebble beach.\nGuide: https://daedongyeojido-nine.vercel.app/places/hakdong-1-night-2-days-restaurant-dongbu\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QzWzdSyDGUPmg79YHeTwvxrTaNrMu5_VIH1MYgKaBQNj8wWhVEnfuxEC85WFCk3hpUXqGyr-ZzWF13vUOpszw4Mv3OI90flLKbPQTpqPEz6yEbfpBiZY0FZpFL015pf4Xmck2mQOq_nQtk=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/hakdong-1-night-2-days-restaurant-dongbu",
+      "score": 82,
+      "createdAt": "2026-12-16T19:48:04.703Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261216-hakdong-1-night-2-days-restaurant-dongbu",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-16T19:48:05.337Z",
+        "alt_text": "학동1박2일맛있는집 (Hakdong 1 Night 2 Days Restaurant) — dongbu, gyeongnam — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261216125758_055ynx",
       "status": "exported",

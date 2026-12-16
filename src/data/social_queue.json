@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-15T20:58:06.262Z",
+  "updatedAt": "2026-12-16T04:40:38.349Z",
   "items": [
+    {
+      "id": "sq_20261216044037_mvs397",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "seongsan-ilchulbong-seongsan",
+      "theme": "k-culture",
+      "caption": "Seongsan Ilchulbong\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/seongsan-ilchulbong-seongsan\n\nSeongsan Ilchulbong\nUNESCO tuff cone crater famous for sunrise hikes and dramatic coastal cliffs.\nGuide: https://daedongyeojido-nine.vercel.app/places/seongsan-ilchulbong-seongsan\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanCulture #Heritage #한국문화 #TempleStay #jeju",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20150831_117/1440992267605I7nrM_JPEG/11491438_0.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/seongsan-ilchulbong-seongsan",
+      "score": 65,
+      "createdAt": "2026-12-16T04:40:37.087Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261216-seongsan-ilchulbong-seongsan",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-16T04:40:38.343Z",
+        "alt_text": "Seongsan Ilchulbong — seongsan, jeju — k culture"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261216044036_v6xxq6",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "sapiens-geoje-okpo-okpo",
+      "theme": "k-food",
+      "caption": "사피엔스 거제옥포본점\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/sapiens-geoje-okpo-okpo\n\nSapiens Geoje Okpo\nWood-fired oven grilled fish and oyster dishes by Okpo harbor.\nGuide: https://daedongyeojido-nine.vercel.app/places/sapiens-geoje-okpo-okpo\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9T15Vk9HckiN-5c84OtmaslWRCi2y5z7meD4Pm7isK6RJLyzMaOaSoWBaGYdBb9ir_HllRhWnN-4rQcp1ISCo4BJv4ILUEoNCurfPF8XKtpwu7LGPCV_NfXoEc-g4eUL9s8w8fq=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/sapiens-geoje-okpo-okpo",
+      "score": 82,
+      "createdAt": "2026-12-16T04:40:36.978Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261216-sapiens-geoje-okpo-okpo",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-16T04:40:37.385Z",
+        "alt_text": "사피엔스 거제옥포본점 (Sapiens Geoje Okpo) — okpo, gyeongnam — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261215205804_ly4uu1",
       "status": "exported",

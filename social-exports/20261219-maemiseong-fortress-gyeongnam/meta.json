@@ -1,0 +1,50 @@
+{
+  "queueId": "sq_20261219152356_4hzpfq",
+  "slug": "maemiseong-fortress-gyeongnam",
+  "theme": "urban-nature",
+  "format": "trend",
+  "slot": "evening",
+  "trend": {
+    "label": "거제 야호!",
+    "source": "리센느 / 원이·미나미 거제 콘텐츠 · 이 모든 게 1년 사이에 일어났다…한눈에 돌아보는 2026년 주요 이슈새 · 우즈·리센느·에이티즈 '수집 완료'..윤경호, 'AAA 보석함' 꽉 채웠 · [스타포커스] 리센느, 역주행 이어 첫 단독 콘서트…오늘 선예매새 창 열 · 거제 야호~!, 개그맨 이경규와 밴드 DAY6 의 도운 출연새 창 열림 · 리센느의 해, 연말까지 꽉 채운 '대세 행보'새 창 열림",
+    "updatedAt": "2026-12-13T15:33:07.253Z"
+  },
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-12-19 19:00",
+    "slot": "evening"
+  },
+  "alt_text": "매미성 (Maemiseong Fortress) — gyeongnam — urban nature",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreaNature",
+    "#ScenicKorea",
+    "#자연",
+    "#힐링여행",
+    "#거제야호",
+    "#TravelTrend",
+    "#gyeongnam"
+  ],
+  "imageFile": "image.png",
+  "imageSourceUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SfMUiSKbBtIHcTcToblALZ7y2dFOqc3yhSkqvP3nKBdHiFSxngoeRzVM-6DolwrepOII_gypaeGC4mi5o4Nrhy2CjvI2WjtPjF3oS-3SVx0fPCdgWjdwhezL9d0cjUlk5c0taS=w800-h600-k-no",
+  "imageContentType": "image/png",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "매미성",
+    "en": "Maemiseong Fortress"
+  },
+  "descriptionEn": "",
+  "exportedAt": "2026-12-19T15:23:58.383Z"
+}

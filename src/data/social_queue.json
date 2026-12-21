@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-20T15:34:38.331Z",
+  "updatedAt": "2026-12-21T08:02:30.168Z",
   "items": [
+    {
+      "id": "sq_20261221080226_crq7of",
+      "status": "exported",
+      "slot": "morning",
+      "format": "trend",
+      "slug": "jangsu-oyster-gukbap-okpo",
+      "theme": "k-food",
+      "caption": "장수굴국밥 — 「거제 음식」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/jangsu-oyster-gukbap-okpo\n\nJangsu Oyster Gukbap\nDaily-fresh Geoje oysters in a clean, savory gukbap bowl.\nGuide: https://daedongyeojido-nine.vercel.app/places/jangsu-oyster-gukbap-okpo\n🔥 Trend: 거제 음식\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #거제음식 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20190114_139/15474730548131Qnh9_JPEG/2Kf8kCAiSSuYamjDMU2u0RYC.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/jangsu-oyster-gukbap-okpo",
+      "score": 131,
+      "createdAt": "2026-12-21T08:02:26.382Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261221-jangsu-oyster-gukbap-okpo",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-21T08:02:30.162Z",
+        "alt_text": "장수굴국밥 (Jangsu Oyster Gukbap) — okpo, gyeongnam — k food"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261221080226_cdh1s5",
+      "status": "exported",
+      "slot": "morning",
+      "format": "trend",
+      "slug": "windy-hill-nambugmyeon-2",
+      "theme": "urban-nature",
+      "caption": "바람의 언덕 — 「옥포」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/windy-hill-nambugmyeon-2\n\nWindy Hill\nA scenic hill with a beautiful view of the surrounding area\n“공기도좋고 바다도좋고 풍경도멋지고 핫도그도맛있고 좋네요^^”\nGuide: https://daedongyeojido-nine.vercel.app/places/windy-hill-nambugmyeon-2\n🔥 Trend: 옥포\n\nTraveler note: 공기도좋고 바다도좋고 풍경도멋지고 핫도그도맛있고 좋네요^^\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaNature #ScenicKorea #자연 #힐링여행 #옥포 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4D9xzuyeFUg0ht8NZdrS2DX9SDCj1eQC-rdG3akcdqmksrq7toJsu53sABBzPzlZBfwYT4dnxik3eA5vMwDK8RwdZSoX-23rAWSLLgUyRKpagfgR_uclV7cq8OQMay2jvRPLkQ4w=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/windy-hill-nambugmyeon-2",
+      "score": 132,
+      "createdAt": "2026-12-21T08:02:26.323Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261221-windy-hill-nambugmyeon-2",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-21T08:02:26.635Z",
+        "alt_text": "바람의 언덕 (Windy Hill) — nambugmyeon, gyeongnam — urban nature"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261220153432_d3wp8o",
       "status": "exported",

@@ -1,0 +1,44 @@
+{
+  "queueId": "sq_20261222080937_kswvvd",
+  "slug": "saengsaengi-gohyeon",
+  "theme": "k-food",
+  "format": "place_card",
+  "slot": "morning",
+  "trend": null,
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-12-22 11:00",
+    "slot": "morning"
+  },
+  "alt_text": "생생이 (Saengsaengi) — gohyeon, gyeongnam — k food",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreanFood",
+    "#KFood",
+    "#맛집",
+    "#한식",
+    "#gyeongnam"
+  ],
+  "imageFile": "image.jpg",
+  "imageSourceUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4M9f_esImN5ykXYT19QnARN-rPkxtqS7sjBr3Fj9r41XiUYYGSpghkQ-xM9fXpxBmuS6HOV0vLVzfmZwBEUMaR_zPM04BTVqSFSzgneJosVAMjU6li8tRzgLrQ_49vyd-fzB4qWg=w800-h600-k-no",
+  "imageContentType": "image/jpeg",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "생생이",
+    "en": "Saengsaengi"
+  },
+  "descriptionEn": "Geoje seafood institution famous for iron-pot haemul stew and haemul galbi jjim.",
+  "exportedAt": "2026-12-22T08:09:38.388Z"
+}

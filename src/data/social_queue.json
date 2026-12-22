@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-22T08:09:38.393Z",
+  "updatedAt": "2026-12-22T17:25:36.154Z",
   "items": [
+    {
+      "id": "sq_20261222172533_woxmha",
+      "status": "exported",
+      "slot": "evening",
+      "format": "series",
+      "slug": "mireukdo-island-hidden-ridge-trail-bongpyeong",
+      "theme": "sanhaeng",
+      "caption": "Mireukdo Island Hidden Ridge Trail\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/mireukdo-island-hidden-ridge-trail-bongpyeong\n\nMireukdo Island Hidden Ridge Trail\nRidge path with sea views locals hike on weekdays — route on Naver island blogs, not Google trail apps.\n“드라이브하기 좋은 풍경”\nGuide: https://daedongyeojido-nine.vercel.app/places/mireukdo-island-hidden-ridge-trail-bongpyeong\n\nTraveler note: 드라이브하기 좋은 풍경\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAGHLuFSKpIzfc6R_DSRPGtSOF8YvdG-1o-54xWWmAqmzeq1ZUrugx6IBpm10pakSfaWHyP_cdtPJMmget4b5ryjyCX3W9xYsHvWuQiWRmh8-7KQng18TUQXHG93PrckpQkzgU2k1w=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/mireukdo-island-hidden-ridge-trail-bongpyeong",
+      "score": 76,
+      "createdAt": "2026-12-22T17:25:33.788Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261222-mireukdo-island-hidden-ridge-trail-bongpyeong",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-22T17:25:36.148Z",
+        "alt_text": "Mireukdo Island Hidden Ridge Trail — bongpyeong, gyeongnam — sanhaeng"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261222172533_lxhf4j",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "byeollae-dolsot-bibimbap-house-byeollae",
+      "theme": "k-food",
+      "caption": "Byeollae Dolsot Bibimbap House\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/byeollae-dolsot-bibimbap-house-byeollae\n\nByeollae Dolsot Bibimbap House\nFamily-run dolsot bibimbap spot known only through Naver blog roundups of new-town hidden eats.\n“고기질이 정말 좋고 부드러워요 깍뚝부채살 고기가 부드러워서 아이도 정말 잘 먹었고요 차돌육회쌈은 저희 부부에게 최고의 메뉴였어요 쫄깃함과 부드러운 고기의 식감!! 별내 맛집 인정”\nGuide: https://daedongyeojido-nine.vercel.app/places/byeollae-dolsot-bibimbap-house-byeollae\n\nTraveler note: 고기질이 정말 좋고 부드러워요 깍뚝부채살 고기가 부드러워서 아이도 정말 잘 먹었고요 차돌육회쌈은 저희 부부에게 최고의 메뉴였어요 쫄깃함과 부드러운 고기의 식감!! 별내 맛집 인정\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #gyeonggi",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20241209_38/1733725429602qOGqi_JPEG/1000001972.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/byeollae-dolsot-bibimbap-house-byeollae",
+      "score": 82,
+      "createdAt": "2026-12-22T17:25:33.670Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261222-byeollae-dolsot-bibimbap-house-byeollae",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-22T17:25:35.929Z",
+        "alt_text": "Byeollae Dolsot Bibimbap House — byeollae, gyeonggi — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261222080937_kswvvd",
       "status": "exported",

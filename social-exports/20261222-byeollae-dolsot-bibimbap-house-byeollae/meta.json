@@ -1,0 +1,44 @@
+{
+  "queueId": "sq_20261222172533_lxhf4j",
+  "slug": "byeollae-dolsot-bibimbap-house-byeollae",
+  "theme": "k-food",
+  "format": "place_card",
+  "slot": "evening",
+  "trend": null,
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-12-22 19:00",
+    "slot": "evening"
+  },
+  "alt_text": "Byeollae Dolsot Bibimbap House — byeollae, gyeonggi — k food",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreanFood",
+    "#KFood",
+    "#맛집",
+    "#한식",
+    "#gyeonggi"
+  ],
+  "imageFile": "image.jpg",
+  "imageSourceUrl": "https://ldb-phinf.pstatic.net/20241209_38/1733725429602qOGqi_JPEG/1000001972.jpg",
+  "imageContentType": "image/jpeg",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "Byeollae Dolsot Bibimbap House",
+    "en": "Byeollae Dolsot Bibimbap House"
+  },
+  "descriptionEn": "Family-run dolsot bibimbap spot known only through Naver blog roundups of new-town hidden eats.",
+  "exportedAt": "2026-12-22T17:25:35.929Z"
+}

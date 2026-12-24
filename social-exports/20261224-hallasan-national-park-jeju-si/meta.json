@@ -1,0 +1,45 @@
+{
+  "queueId": "sq_20261224080047_ouqqre",
+  "slug": "hallasan-national-park-jeju-si",
+  "theme": "sanhaeng",
+  "format": "place_card",
+  "slot": "morning",
+  "trend": null,
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-12-24 11:00",
+    "slot": "morning"
+  },
+  "alt_text": "Hallasan National Park — jeju — sanhaeng",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreaHiking",
+    "#Sanhaeng",
+    "#등산",
+    "#산행",
+    "#KoreaTrails",
+    "#jeju"
+  ],
+  "imageFile": "image.jpg",
+  "imageSourceUrl": "https://ldb-phinf.pstatic.net/20150901_104/1441039513673qeEc1_JPEG/11796130_0.jpg",
+  "imageContentType": "image/jpeg",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "Hallasan National Park",
+    "en": "Hallasan National Park"
+  },
+  "descriptionEn": "Jeju volcanic peak and UNESCO natural heritage with crater lake summit trails.",
+  "exportedAt": "2026-12-24T08:00:49.430Z"
+}

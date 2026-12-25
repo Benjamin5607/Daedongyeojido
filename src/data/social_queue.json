@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-25T08:18:15.411Z",
+  "updatedAt": "2026-12-25T17:05:59.373Z",
   "items": [
+    {
+      "id": "sq_20261225170556_1rxf5r",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "suncheon-bay-salted-shrimp-porridge-shop-suncheon-si",
+      "theme": "k-food",
+      "caption": "Suncheon Bay Salted Shrimp Porridge Shop\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/suncheon-bay-salted-shrimp-porridge-shop-suncheon-si\n\nSuncheon Bay Salted Shrimp Porridge Shop\nSalted-shrimp porridge before the wetland tourists wake — ranked on Naver Map, not Google food lists.\n“오리 귀여움 전망대까지 왕복 30분 정도 가파르지 않아서 걸을만 함 입장료 1만원, 주차 3천원”\nGuide: https://daedongyeojido-nine.vercel.app/places/suncheon-bay-salted-shrimp-porridge-shop-suncheon-si\n\nTraveler note: 오리 귀여움 전망대까지 왕복 30분 정도 가파르지 않아서 걸을만 함 입장료 1만원, 주차 3천원\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #jeonnam",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20260412_30/1776002899195qrlYw_JPEG/KakaoTalk_20260312_153759613_18.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/suncheon-bay-salted-shrimp-porridge-shop-suncheon-si",
+      "score": 82,
+      "createdAt": "2026-12-25T17:05:56.804Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261225-suncheon-bay-salted-shrimp-porridge-shop-suncheon-si",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-25T17:05:59.368Z",
+        "alt_text": "Suncheon Bay Salted Shrimp Porridge Shop — suncheon-si, jeonnam — k food"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261225170556_td1ezk",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "yeongwol-buckwheat-makguksu-corner-yeongwol-eup",
+      "theme": "k-food",
+      "caption": "Yeongwol Buckwheat Makguksu Corner\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/yeongwol-buckwheat-makguksu-corner-yeongwol-eup\n\nYeongwol Buckwheat Makguksu Corner\nHand-cut buckwheat noodles in a garage-turned-kitchen — Naver reviewers swear by it; Google has no menu.\n“방문일 2026.10.3 붉은 메밀꽃은 처음이라 한번은 가볼만 합니다. 주차장이라고 할만한 공간이 없어보였고 축제 진입로에서부터 모두 갓길주차 해서 눈치게임해야해요. 입구에 간이화장실 있고 깨끗했어요.”\nGuide: https://daedongyeojido-nine.vercel.app/places/yeongwol-buckwheat-makguksu-corner-yeongwol-eup\n\nTraveler note: 방문일 2026.10.3 붉은 메밀꽃은 처음이라 한번은 가볼만 합니다. 주차장이라고 할만한 공간이 없어보였고 축제 진입로에서부터 모두 갓길주차 해서 눈치게임해야해요. 입구에 간이화장실 있고 깨끗했어요.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #gangwon",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20260328_208/17746652230043IluE_JPEG/L1002209.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/yeongwol-buckwheat-makguksu-corner-yeongwol-eup",
+      "score": 82,
+      "createdAt": "2026-12-25T17:05:56.665Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261225-yeongwol-buckwheat-makguksu-corner-yeongwol-eup",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-25T17:05:58.358Z",
+        "alt_text": "Yeongwol Buckwheat Makguksu Corner — yeongwol-eup, gangwon — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261225081814_szwumd",
       "status": "exported",

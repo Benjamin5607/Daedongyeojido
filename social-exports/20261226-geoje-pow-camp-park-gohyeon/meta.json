@@ -1,0 +1,50 @@
+{
+  "queueId": "sq_20261226075713_y7bc1w",
+  "slug": "geoje-pow-camp-park-gohyeon",
+  "theme": "k-culture",
+  "format": "trend",
+  "slot": "morning",
+  "trend": {
+    "label": "거제 야호!",
+    "source": "리센느 / 원이·미나미 거제 콘텐츠 · 리센느 원이 건강 문제로 스케줄 불참…멤버들 걱정 팬심새 창 열림 · \"여긴 공정해\" 지상파 보고있나?..송혜교 30년만 신인상·GD 우수상  · 윤경호, 신인상→대상까지 단 1년…11만 계원의 선택 ’핑계고’ 대상 . · 지드래곤, 핑계고 우수상 품었다…투어 중 전한 재치 만점 수상 소감새 창 · [가요 연말 결산②] '야호' 외친 리센느·'배드' 신드롬 에이티즈… 중 · 리센느 원이, 감기·발열 증세로 팬사인회 불참 [공식]새 창 열림 · 리센느 원이, 팬사인회 당일 건강 이상으로 불참 \"갑작스런 소식 죄송\"새 · 해넘이·해맞이, 거제·통영·고성 바다엔 색다른 멋이 있다새 창 열림",
+    "updatedAt": "2026-12-20T07:37:41.924Z"
+  },
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-12-26 11:00",
+    "slot": "morning"
+  },
+  "alt_text": "거제포로수용소유적공원 (Geoje POW Camp Park) — gohyeon, gyeongnam — k culture",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreanCulture",
+    "#Heritage",
+    "#한국문화",
+    "#TempleStay",
+    "#거제야호",
+    "#TravelTrend",
+    "#gyeongnam"
+  ],
+  "imageFile": "image.jpg",
+  "imageSourceUrl": "https://ldb-phinf.pstatic.net/20150831_98/1441017989459Hzhge_JPEG/116173427143377_0.jpg",
+  "imageContentType": "image/jpeg",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "거제포로수용소유적공원",
+    "en": "Geoje POW Camp Park"
+  },
+  "descriptionEn": "Living history park on Korea's largest Korean War POW camp site.",
+  "exportedAt": "2026-12-26T07:57:15.270Z"
+}

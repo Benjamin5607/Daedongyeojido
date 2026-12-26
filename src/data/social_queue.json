@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-26T07:57:15.276Z",
+  "updatedAt": "2026-12-26T16:03:12.620Z",
   "items": [
+    {
+      "id": "sq_20261226160309_oa8hff",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "jirisan-cheonwangbong-peak-sancheong",
+      "theme": "sanhaeng",
+      "caption": "지리산 천왕봉\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/jirisan-cheonwangbong-peak-sancheong\n\nJirisan Cheonwangbong Peak\nSouth Korea’s mainland high point and classic multi-day ridge hike.\nGuide: https://daedongyeojido-nine.vercel.app/places/jirisan-cheonwangbong-peak-sancheong\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20150901_215/1441045594536xLQ5N_JPEG/13491267_0.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/jirisan-cheonwangbong-peak-sancheong",
+      "score": 65,
+      "createdAt": "2026-12-26T16:03:09.816Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261226-jirisan-cheonwangbong-peak-sancheong",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-26T16:03:12.615Z",
+        "alt_text": "지리산 천왕봉 (Jirisan Cheonwangbong Peak) — gyeongnam — sanhaeng"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261226160309_scsa5v",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "namwon-chunhyang-gukbap-backstreet-namwon-si",
+      "theme": "k-food",
+      "caption": "Namwon Chunhyang Gukbap Backstreet\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/namwon-chunhyang-gukbap-backstreet-namwon-si\n\nNamwon Chunhyang Gukbap Backstreet\nLocals skip tourist strips for this gukbap backstreet — Naver Map ratings only, not Google lists.\n“조경이 잘 꾸며져잏음”\nGuide: https://daedongyeojido-nine.vercel.app/places/namwon-chunhyang-gukbap-backstreet-namwon-si\n\nTraveler note: 조경이 잘 꾸며져잏음\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #jeonbuk",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20250328_11/17431268478575ocDv_JPEG/%BF%F9%B3%B2%BD%D3.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/namwon-chunhyang-gukbap-backstreet-namwon-si",
+      "score": 82,
+      "createdAt": "2026-12-26T16:03:09.720Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261226-namwon-chunhyang-gukbap-backstreet-namwon-si",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-26T16:03:11.309Z",
+        "alt_text": "Namwon Chunhyang Gukbap Backstreet — namwon-si, jeonbuk — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261226075713_y7bc1w",
       "status": "exported",

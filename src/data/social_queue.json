@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-26T16:03:12.620Z",
+  "updatedAt": "2026-12-27T07:57:21.207Z",
   "items": [
+    {
+      "id": "sq_20261227075720_gi9wx8",
+      "status": "exported",
+      "slot": "morning",
+      "format": "trend",
+      "slug": "okpo-great-victory-park-okpo",
+      "theme": "k-culture",
+      "caption": "옥포대첩기념공원 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/okpo-great-victory-park-okpo\n\nOkpo Great Victory Park\nMemorial to Admiral Yi Sun-sin's first Imjin War victory at Okpo.\n“거제도가 왜 조선의 본거지가 될 수 있었는지 알 수 있네요. 인근 한화오션까지 구경할 수 있어요. ^~^”\nGuide: https://daedongyeojido-nine.vercel.app/places/okpo-great-victory-park-okpo\n🔥 Trend: 거제 야호!\n\nTraveler note: 거제도가 왜 조선의 본거지가 될 수 있었는지 알 수 있네요. 인근 한화오션까지 구경할 수 있어요. ^~^\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanCulture #Heritage #한국문화 #TempleStay #거제야호 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5FtQx6W1CJ790Eaq82pB3liR_M_l7I9MvP6ayhuBAmVI_awvDkmLQMqZFUokdPWifPpcoxaCAhUuuvGYl4tp8qG0fi7BhIuq2bMRmO_pJwlBt5roB0BTZ9Jk6unnIPr5q09Bk=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/okpo-great-victory-park-okpo",
+      "score": 153,
+      "createdAt": "2026-12-27T07:57:20.377Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261227-okpo-great-victory-park-okpo",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-27T07:57:21.202Z",
+        "alt_text": "옥포대첩기념공원 (Okpo Great Victory Park) — okpo, gyeongnam — k culture"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261227075720_9tligs",
+      "status": "exported",
+      "slot": "morning",
+      "format": "trend",
+      "slug": "pow-camp-museum-gohyeon",
+      "theme": "k-culture",
+      "caption": "포로수용소유적박물관 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/pow-camp-museum-gohyeon\n\nPOW Camp Museum\nMuseum documenting POW life with films and original artifacts.\n“거제 포로수용소 유적공원으로 거제 고현에서 점심 후 가볍게 산책겸 둘러보면 좋습니다. 산책이 목적인데 입장료가 있다. 관람부스는 딱히 그렇다. 어린 학생들은 한번쯤오면 가볍게 좋을듯하다.”\nGuide: https://daedongyeojido-nine.vercel.app/places/pow-camp-museum-gohyeon\n🔥 Trend: 거제 야호!\n\nTraveler note: 거제 포로수용소 유적공원으로 거제 고현에서 점심 후 가볍게 산책겸 둘러보면 좋습니다. 산책이 목적인데 입장료가 있다. 관람부스는 딱히 그렇다. 어린 학생들은 한번쯤오면 가볍게 좋을듯하다.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanCulture #Heritage #한국문화 #TempleStay #거제야호 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7VdcJt84osUDf-5WbRoAERvWrCnB_46nfX21cRQHfvg1lMHYcJupoAsXM2wter3-wW1RcrmldPGowiq-ZTUpGphaa8JGJSquCCOkiWns4UTm2rznEbZjvJFMkoZRALY7khS1zO=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/pow-camp-museum-gohyeon",
+      "score": 153,
+      "createdAt": "2026-12-27T07:57:20.269Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261227-pow-camp-museum-gohyeon",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-27T07:57:20.800Z",
+        "alt_text": "포로수용소유적박물관 (POW Camp Museum) — gohyeon, gyeongnam — k culture"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261226160309_oa8hff",
       "status": "exported",

@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-28T08:59:19.104Z",
+  "updatedAt": "2026-12-28T20:38:41.926Z",
   "items": [
+    {
+      "id": "sq_20261228203840_b67k1k",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "jeonju-bibimbap-street-wansan",
+      "theme": "k-food",
+      "caption": "Jeonju Bibimbap Street\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/jeonju-bibimbap-street-wansan\n\nJeonju Bibimbap Street\nBirthplace of bibimbap — heritage restaurants serving colorful bowls with many side dishes.\n“Petit restaurant situé dans un marché couvert ! Une ambiance traditionnelle qui aime vivre 👌🏻 les plats sont excellents et à prix très abordable ! Je recomma…”\nGuide: https://daedongyeojido-nine.vercel.app/places/jeonju-bibimbap-street-wansan\n\nTraveler note: Petit restaurant situé dans un marché couvert ! Une ambiance traditionnelle qui aime vivre 👌🏻 les plats sont excellents et à prix très abordable ! Je recomma…\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #jeonbuk",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/APNQkAHCAH-OLTJOvInLchWIfc7jMqrdAwLDMKWOetjNs43bdZtkZh8cjLVHm1uGctVZ6ZkwFZ3_qe7lvQSz7N5mnFuerMCbH6SrHVhIT1bWcAsbe2FSnfVobezXC8yMvgkbIS4ANnbxOecF9pM=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/jeonju-bibimbap-street-wansan",
+      "score": 82,
+      "createdAt": "2026-12-28T20:38:40.327Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261228-jeonju-bibimbap-street-wansan",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-28T20:38:41.922Z",
+        "alt_text": "Jeonju Bibimbap Street — wansan, jeonbuk — k food"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261228203840_mdhlc4",
+      "status": "exported",
+      "slot": "evening",
+      "format": "trend",
+      "slug": "geoje-cable-car-dongbu",
+      "theme": "urban-nature",
+      "caption": "거제케이블카 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/geoje-cable-car-dongbu\n\nGeoje Cable Car\n1.56 km panorama cable car with crystal glass-floor cabins.\n“경치 볼 거 아니면 가지 마라. 근대 경치는 좋긴 하다.”\nGuide: https://daedongyeojido-nine.vercel.app/places/geoje-cable-car-dongbu\n🔥 Trend: 거제 야호!\n\nTraveler note: 경치 볼 거 아니면 가지 마라. 근대 경치는 좋긴 하다.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaNature #ScenicKorea #자연 #힐링여행 #거제야호 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6kdMu3Sw3F9c4_I5zlPseu3AvfyyTnruM4XJeOMd4wEbspkSCQdIB-deINNtLdNc8cG_bBNtoUQe7dqtKf-HzhywnZEL2XIRuuSF4stBH0JdNjHTKXMG2SDWRKb8ICM8GCd0jDXg=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/geoje-cable-car-dongbu",
+      "score": 128,
+      "createdAt": "2026-12-28T20:38:40.151Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261228-geoje-cable-car-dongbu",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-28T20:38:41.349Z",
+        "alt_text": "거제케이블카 (Geoje Cable Car) — dongbu, gyeongnam — urban nature"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261228085916_wt6v5l",
       "status": "exported",

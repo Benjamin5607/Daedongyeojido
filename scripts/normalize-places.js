@@ -13,12 +13,16 @@ const {
 } = require("../scraper/placeQuality");
 
 const FILE_PATH = path.join(__dirname, "../src/data/crawled_places.json");
+const NAVER_KO_PATH = path.join(__dirname, "../src/data/naver_search_ko.json");
 
 function main() {
   const places = JSON.parse(fs.readFileSync(FILE_PATH, "utf8"));
   if (!Array.isArray(places)) {
     throw new Error("crawled_places.json must be an array");
   }
+  const naverKo = fs.existsSync(NAVER_KO_PATH)
+    ? JSON.parse(fs.readFileSync(NAVER_KO_PATH, "utf8"))
+    : {};
 
   const before = places.length;
   const removed = [];
@@ -29,17 +33,38 @@ function main() {
       removed.push(resolveNameText(place.name));
       continue;
     }
-    kept.push(normalizePlaceRecord(place));
+    const normalized = normalizePlaceRecord(place);
+    const en = normalized?.name?.en;
+    const ko = normalized?.name?.ko;
+    if (en && (!ko || !/[가-힣]/.test(ko)) && naverKo[en] && /[가-힣]/.test(naverKo[en])) {
+      normalized.name = { ...normalized.name, ko: naverKo[en] };
+    }
+    kept.push(normalized);
   }
 
-  // Dedupe by theme|ko name after normalize
+  // Dedupe by theme|ko name after normalize, keeping the richer record.
   const seen = new Map();
   const deduped = [];
+  const richness = (place) => {
+    const region = place.region || {};
+    return (
+      (region.city ? 2 : 0) +
+      (region.district ? 2 : 0) +
+      (place.imageUrl ? 1 : 0) +
+      (typeof place.address === "object" ? 1 : 0)
+    );
+  };
   for (const place of kept) {
     const key = `${place.theme}|${String(place.name.ko || "").toLowerCase()}`;
-    if (seen.has(key)) continue;
-    seen.set(key, true);
-    deduped.push(place);
+    const prev = seen.get(key);
+    if (prev == null) {
+      seen.set(key, deduped.length);
+      deduped.push(place);
+      continue;
+    }
+    if (richness(place) > richness(deduped[prev])) {
+      deduped[prev] = place;
+    }
   }
 
   fs.writeFileSync(FILE_PATH, `${JSON.stringify(deduped, null, 2)}\n`, "utf8");

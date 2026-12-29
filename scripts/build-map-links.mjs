@@ -2,6 +2,7 @@ import { chromium } from "playwright";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { resolveGoogleMapsUrl as resolveGooglePlaceUrl } from "./google-place-url.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
@@ -32,9 +33,11 @@ function resolveEnglishName(place) {
 }
 
 function resolveKoreanName(place, naverKo) {
-  if (typeof place.name === "object" && place.name.ko) return place.name.ko;
   const en = resolveEnglishName(place);
-  return naverKo[en] ?? en;
+  if (typeof place.name === "object" && place.name.ko && /[가-힣]/.test(place.name.ko)) {
+    return place.name.ko;
+  }
+  return naverKo[en] ?? (typeof place.name === "object" ? place.name.ko : "") ?? en;
 }
 
 function buildKoreanAddress(region, regionLabels) {
@@ -159,34 +162,13 @@ function buildNaverCoordUrl(lat, lng) {
 }
 
 async function resolveGoogleMapsUrl(page, queries) {
-  for (const query of queries) {
-    await page.goto(
-      `https://www.google.com/maps/search/${encodeURIComponent(query)}`,
-      { waitUntil: "domcontentloaded", timeout: 30000 }
-    );
-    await sleep(2500);
-
-    if (/!1s/.test(page.url()) && page.url().includes("/maps/place")) {
-      return { url: normalizeGooglePlaceUrl(page.url()), query, source: "place" };
-    }
-
-    const link = page.locator('a[href*="/maps/place"]').first();
-    if (await link.count()) {
-      const href = await link.getAttribute("href");
-      if (href?.includes("!1s")) {
-        const absolute = href.startsWith("http")
-          ? href
-          : `https://www.google.com${href}`;
-        return { url: normalizeGooglePlaceUrl(absolute), query, source: "place" };
-      }
-      await link.click({ timeout: 8000 }).catch(() => undefined);
-      await sleep(2000);
-      if (/!1s/.test(page.url())) {
-        return { url: normalizeGooglePlaceUrl(page.url()), query, source: "place" };
-      }
-    }
-  }
-  return null;
+  const resolved = await resolveGooglePlaceUrl(page, queries, { settleMs: 2500 });
+  if (!resolved) return null;
+  return {
+    url: normalizeGooglePlaceUrl(resolved.url),
+    query: resolved.query,
+    source: "place",
+  };
 }
 
 async function verifyGoogleUrl(page, url) {
@@ -209,13 +191,15 @@ async function buildMapLinks(options = {}) {
   const reviews = loadJson(REVIEWS_PATH);
   const existing = loadJson(MAP_LINKS_PATH);
 
-  let targets = places.slice(offset, offset + limit);
+  let targets = places;
   if (!force) {
     targets = targets.filter((place) => {
       const entry = existing[place.slug];
       return !entry?.googleUrl || entry.googleSource !== "place";
     });
   }
+  // Apply --limit/--offset after filtering so retries reach later unresolved links.
+  targets = targets.slice(offset, offset + limit);
 
   console.log(`Resolving map links for ${targets.length} places...`);
 

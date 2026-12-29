@@ -3,6 +3,7 @@ import { scraper } from "google-maps-review-scraper";
 import fs from "fs";
 import path from "path";
 import { fileURLToPath } from "url";
+import { resolveGoogleMapsUrl } from "./google-place-url.mjs";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
@@ -33,9 +34,11 @@ function resolveEnglishName(place) {
 }
 
 function resolveKoreanName(place, naverKo) {
-  if (typeof place.name === "object" && place.name.ko) return place.name.ko;
   const en = resolveEnglishName(place);
-  return naverKo[en] ?? en;
+  if (typeof place.name === "object" && place.name.ko && /[가-힣]/.test(place.name.ko)) {
+    return place.name.ko;
+  }
+  return naverKo[en] ?? (typeof place.name === "object" ? place.name.ko : "") ?? en;
 }
 
 function buildRegionSuffix(region, regionLabels) {
@@ -141,39 +144,6 @@ function mapGoogleReview(review) {
   };
 }
 
-async function resolveGoogleMapsUrl(page, queries) {
-  for (const query of queries) {
-    await page.goto(
-      `https://www.google.com/maps/search/${encodeURIComponent(query)}`,
-      { waitUntil: "domcontentloaded", timeout: 30000 }
-    );
-    await sleep(3000);
-
-    if (/!1s/.test(page.url())) {
-      return { url: page.url(), query };
-    }
-
-    const link = page.locator('a[href*="/maps/place"]').first();
-    if (await link.count()) {
-      const href = await link.getAttribute("href");
-      if (href?.includes("!1s")) {
-        const absolute = href.startsWith("http")
-          ? href
-          : `https://www.google.com${href}`;
-        return { url: absolute, query };
-      }
-
-      await link.click({ timeout: 8000 }).catch(() => undefined);
-      await sleep(2000);
-      if (/!1s/.test(page.url())) {
-        return { url: page.url(), query };
-      }
-    }
-  }
-
-  return null;
-}
-
 async function fetchGoogleReviews(googleMapsUrl) {
   const pages = Math.max(1, Math.ceil(REVIEWS_PER_PLACE / 10));
   const raw = await scraper({
@@ -239,12 +209,17 @@ async function scrapeAllReviews(options = {}) {
   let targets = places;
   if (slugs?.length) {
     targets = places.filter((place) => slugs.includes(place.slug));
-  } else {
-    targets = places.slice(offset, offset + limit);
   }
 
   if (!force) {
     targets = targets.filter((place) => !existing[place.slug]?.reviews?.length);
+  }
+
+  // Apply --limit/--offset after filtering so retries reach later failed places.
+  if (!slugs?.length) {
+    targets = targets.slice(offset, offset + limit);
+  } else if (Number.isFinite(limit)) {
+    targets = targets.slice(0, limit);
   }
 
   console.log(

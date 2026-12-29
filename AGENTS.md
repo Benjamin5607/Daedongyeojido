@@ -9,5 +9,6 @@ This version has breaking changes — APIs, conventions, and file structure may 
 - Single Next.js 16 (Turbopack) app named `daedongyeojido` — a Korean travel places directory. UI reads static JSON from `src/data/`, so the web app runs fully with no database, API keys, or external services.
 - Dev server: `npm run dev` (serves http://localhost:3000). Standard scripts in `package.json`: `lint`, `build`, `start`.
 - `npm run lint` currently reports pre-existing errors/warnings in `scraper/*.js` and `scripts/*.mjs` (e.g. `no-require-imports`); these are unrelated to app runtime.
+- Weekly ops: `npm run health:weekly` probes production, asks NVIDIA NIM to review the snapshot, and applies allowlisted data repairs. GitHub Action: `.github/workflows/weekly-self-heal.yml`.
 - The `scraper/` (`crawl`, `scrape`) pipeline enriches crawled places via NVIDIA NIM (with local fallback) and auto-attaches photos. Requires `NVIDIA_API_KEY` for LLM enrichment; photos are fetched even when LLM is unavailable.
 - No automated test suite exists.

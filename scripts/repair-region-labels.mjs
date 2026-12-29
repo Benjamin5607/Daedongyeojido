@@ -67,38 +67,59 @@ function isGoodLabel(label) {
   return label.ja !== label.en && label.ja !== label.ko && label.en !== label.ko;
 }
 
+function asAddress(place) {
+  const address = place?.address;
+  if (typeof address === "string") {
+    return { ko: address, en: address, ja: address, zh: address };
+  }
+  if (address && typeof address === "object") return address;
+  return {};
+}
+
 function splitEnParts(addressEn) {
-  return addressEn.split(",").map((part) => part.trim()).filter(Boolean);
+  return String(addressEn || "")
+    .split(",")
+    .map((part) => part.trim())
+    .filter(Boolean);
 }
 
 function splitJaParts(addressJa) {
-  return addressJa.split(/\s+/).map((part) => part.trim()).filter(Boolean);
+  return String(addressJa || "")
+    .split(/\s+/)
+    .map((part) => part.trim())
+    .filter(Boolean);
 }
 
 function splitZhParts(addressZh) {
-  if (addressZh.includes(" ")) return addressZh.split(/\s+/).filter(Boolean);
-  const match = addressZh.match(/^(.+?[市区郡])(.+)$/);
+  const zh = String(addressZh || "");
+  if (!zh) return [];
+  if (zh.includes(" ")) return zh.split(/\s+/).filter(Boolean);
+  const match = zh.match(/^(.+?[市区郡])(.+)$/);
   if (match) return [match[1], match[2]];
-  return [addressZh];
+  return [zh];
 }
 
 function zhCityLabel(zh) {
-  const match = zh.match(/^([\u4e00-\u9fff]+(?:市|道|郡|县))/);
+  const text = String(zh || "");
+  if (!text) return "";
+  const match = text.match(/^([\u4e00-\u9fff]+(?:市|道|郡|县))/);
   if (match) return match[1];
-  return splitZhParts(zh)[0] ?? zh;
+  return splitZhParts(text)[0] ?? text;
 }
 
 function zhDistrictLabel(zh, jaFallback) {
-  const guMatch = zh.match(/([\u4e00-\u9fff]{1,8}区)/);
+  const text = String(zh || "");
+  if (!text) return jaFallback || "";
+  const guMatch = text.match(/([\u4e00-\u9fff]{1,8}区)/);
   if (guMatch) return guMatch[1];
-  const parts = splitZhParts(zh);
+  const parts = splitZhParts(text);
   if (parts.length > 1) {
     const last = parts[parts.length - 1];
     if (!/[路街\d]/.test(last)) return last;
   }
-  const match = zh.match(/([\u4e00-\u9fff]+(?:洞|邑|面|里))$/);
+  const match = text.match(/([\u4e00-\u9fff]+(?:洞|邑|面|里))$/);
   if (match) return match[1];
-  return jaFallback || zh;
+  return jaFallback || text;
 }
 
 function pickJaDistrict(parts) {
@@ -161,15 +182,16 @@ function inferCityLabel(places, code) {
   const sample = places.find((place) => place.region?.city === code);
   if (!sample) return null;
 
-  const jaParts = splitJaParts(sample.address.ja);
-  const enParts = splitEnParts(sample.address.en);
+  const address = asAddress(sample);
+  const jaParts = splitJaParts(address.ja);
+  const enParts = splitEnParts(address.en);
   const enCity = pickEnCity(enParts) || codeToEnCity(code);
 
   return ml({
     ko: CITY_KO[code] ?? jaParts[0] ?? code,
     en: enCity,
     ja: jaParts[0] ?? enCity,
-    zh: zhCityLabel(sample.address.zh),
+    zh: zhCityLabel(address.zh) || enCity,
     vi: enCity,
     id: enCity,
   });
@@ -183,8 +205,9 @@ function inferDistrictLabel(places, code) {
   const sample = places.find((place) => place.region?.district === code);
   if (!sample) return null;
 
-  const enParts = splitEnParts(sample.address.en);
-  const jaParts = splitJaParts(sample.address.ja);
+  const address = asAddress(sample);
+  const enParts = splitEnParts(address.en);
+  const jaParts = splitJaParts(address.ja);
   const metro =
     sample.region.province === "seoul" || sample.region.province === "busan";
 
@@ -197,7 +220,7 @@ function inferDistrictLabel(places, code) {
     ko: koOverride ?? ja,
     en,
     ja,
-    zh: zhDistrictLabel(sample.address.zh, ja),
+    zh: zhDistrictLabel(address.zh, ja),
     vi: en,
     id: en,
   });

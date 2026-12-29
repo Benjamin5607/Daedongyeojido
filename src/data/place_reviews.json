@@ -1,24 +1,126 @@
 {
   "gwangjang-market-jongno": {
     "source": "google",
-    "totalCount": 0,
-    "reviews": [],
-    "fetchedAt": "2026-12-15T22:56:35.152Z",
-    "error": "Could not resolve Google Maps place URL"
+    "googleMapsUrl": "https://www.google.com/maps/place/%EA%B4%91%EC%9E%A5%EC%8B%9C%EC%9E%A5/data=!3m1!4b1!4m4!3m3!1s0x357ca2ed7e74759b:0xd656a34831089f44!16s%2Fm%2F012r1x6q!20s8Q98HXCX%2B2R9?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "searchQuery": "Gwangjang Market Jongno-gu, Seoul",
+    "totalCount": 3,
+    "reviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21WR1IyRktVR2QyV205Vk9FVjBaelZ1ZWtGMk5XYxAB",
+        "author": "Joe Tang",
+        "rating": 3,
+        "text": "Over rated. Food was so so, and wasn’t really  local market pricing. Would I go back? Very unlikely.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pOMmRHNXdaME5UVTA5cGRrRTVXakpuUzBoa1MyYxAB",
+        "author": "トシ",
+        "rating": 5,
+        "text": "韓国に来る度に訪れる場所かな!?",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pFME1HNUJXblpwVm1STE1qaDZjazlDYVRndFYyYxAB",
+        "author": "オックスフォード",
+        "rating": 4,
+        "text": "ノスタルジックな問屋街\n\n卸問屋がひしめき合ってる市場の中心に\n十字路沿いに屋台が並んでいます。\n入口と出口と現在地、都度確認しながら進んでくださいね\n\n市場全体どこも商売熱が高く、十字路に並ぶ屋台では、断れないタイプの方は、おばちゃんの呼び込みにいつの間にかスルッと座ることになるでしょう。\nそれでも、味の差異はないでしょうからね、\nInstagram情報だけにとらわれず、フィーリングで座ってしまっても良いと思います！\n\n古着屋さんでは、社長さんの人柄もあってか5着も買ってました笑\n写真に残したい干し鱈は、日本ではなかなか手に入らないため、良い出会いになりました。\nこれコチュジャンを甘辛く和えたら美味しいんです。\n\n日本では味わえない熱量や商売における太っ腹を感じることができます。\n是非みなさんの参考になればと☺️",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      }
+    ],
+    "fetchedAt": "2026-12-29T14:20:29.149Z"
   },
   "maple-tree-house-itaewon-yongsan": {
     "source": "google",
-    "totalCount": 0,
-    "reviews": [],
-    "fetchedAt": "2026-12-15T22:56:49.172Z",
-    "error": "Could not resolve Google Maps place URL"
+    "googleMapsUrl": "https://www.google.com/maps/place/%EB%8B%A8%ED%92%8D%EB%82%98%EB%AC%B4%EC%A7%91/data=!3m1!4b1!4m4!3m3!1s0x357ca24a5131523f:0x4b5134a6dd45d0d8!16s%2Fg%2F11cls_pbjy!20s8Q98GXPV%2B2H8?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "searchQuery": "Maple Tree House Itaewon Yongsan-gu, Seoul",
+    "totalCount": 5,
+    "reviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pFemIySmtRMDlFVW1SblJHczBNVzVXV21VNGJYYxAB",
+        "author": "김웅기",
+        "rating": 4,
+        "text": "음식의 수준이 정갈하고 높은 퀄리티의 재료로 많이 훌륭했어요.\n흙돼지와 돼지갈비 최고였어요.^^~",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2paQmFHSkpVMjVGVkZKWFVFRnNURll3VjNWSlJrRRAB",
+        "author": "suncheol yi",
+        "rating": 5,
+        "text": "한국에 사는 외국인 친구들이 어쩌다 초대해서\n가는집....\n한국인으로 이 집을 가긴 너무 특색이 없는\n느낌 이지만....\n\n사실 분위기 음식 친절함 많은 측면에서\n안갈 이유를 찾기도 힘들다\n\n오늘도 간만에 온 친구 덕에 몇명이 모임\n늦게가 많이 즐기지는 못했지만\n된장 찌게도 고기도 다 맘에들고\n\n또 친절하게들 구어주심",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25kUWFFTXhTMmRyVkRJeWRrTjNiRlJ4YTNCSE0zYxAB",
+        "author": "Ken, Wei Pin Tan",
+        "rating": 5,
+        "text": "Fantastic food, especially the grill beef.\nMusy visit",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25KUlJteFNjbEJSZERkcU1FdFZSRVp5YUVwd1JXYxAB",
+        "author": "Joe MacDonald",
+        "rating": 5,
+        "text": "A very nice choice for BBQ in Seoul. It is a little pricey compared with other places, but our server was excellent. She spoke Korean, Chinese and English. Cooked our Hanoo beef perfectly. The side dishes are much better than what you get at other places in this area. Tofu was really good. We will go again.",
+        "relativeTime": "2026년 11월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT20weGFYbDFjV05pZVdWTE1uUm9WVTVGWkRoNFZXYxAB",
+        "author": "M G",
+        "rating": 5,
+        "text": "Pyszne jedzenie polecam.",
+        "relativeTime": "2026년 11월",
+        "source": "google"
+      }
+    ],
+    "fetchedAt": "2026-12-29T14:20:38.471Z"
   },
   "tongin-market-mapo": {
     "source": "google",
-    "totalCount": 0,
-    "reviews": [],
-    "fetchedAt": "2026-12-15T22:57:03.220Z",
-    "error": "Could not resolve Google Maps place URL"
+    "googleMapsUrl": "https://www.google.com/maps/place/%ED%86%B5%EC%9D%B8%EC%8B%9C%EC%9E%A5/data=!3m1!4b1!4m4!3m3!1s0x357ca2be7c7a1763:0xc45101def326bccb!16s%2Fg%2F11f5dhk7fb!20s8Q98HXJC%2B873?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "searchQuery": "Tongin Market Jongno-gu, Seoul",
+    "totalCount": 4,
+    "reviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tkVVpHcHFTRVJOY2paM2JWRkdXbFF6T1RneFMyYxAB",
+        "author": "Qiqichilliqiqi",
+        "rating": 2,
+        "text": "Mmmm only 3 to 5 stores are open. dusty stores and just a handful of people there.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xOemRXZDBUMmhKV25sS1h5MU9la3N3TjJaV05WRRAB",
+        "author": "Hermosilla Franck",
+        "rating": 5,
+        "text": "Super marché vraiment top si on veut trouver de tout même pour manger et petit plus la boutique qui vend des couettes et coussin mesure votre nuque et vous fait choisir le meilleur pour vous top",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2poT2NtdFZUVlJPWVc5eU5uVnBibTV0WVY5bFFVRRAB",
+        "author": "SQD Poon",
+        "rating": 5,
+        "text": "A small market, main attracted for the Dosirak Cafe and yeopjeon brass-coin lunchbox system.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2paSWIyeEdURkUzTjBNeU0wbGpaWEJ0Wlc5ZlJsRRAB",
+        "author": "Trân",
+        "rating": 5,
+        "text": "I made a quick visit here on a weekday. It wasn't crowded and mainly consisted of food stalls and some fruit shops. However, most of the customers seemed to be tourists.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      }
+    ],
+    "fetchedAt": "2026-12-29T14:20:47.730Z"
   },
   "myeongdong-kyoja-jung-seoul": {
     "source": "google",
@@ -134,10 +236,52 @@
   },
   "hongdae-playground-mapo": {
     "source": "google",
-    "totalCount": 0,
-    "reviews": [],
-    "fetchedAt": "2026-12-15T22:58:08.643Z",
-    "error": "Could not resolve Google Maps place URL"
+    "googleMapsUrl": "https://www.google.com/maps/place/Hongdae+Playground/data=!3m1!4b1!4m4!3m3!1s0x357c99e61842901f:0xa0749bf3097c9b62!16s%2Fg%2F11fj5j1gp2!20s8Q98HW2F%2BV8F?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "searchQuery": "Hongdae Playground Mapo-gu, Seoul",
+    "totalCount": 5,
+    "reviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2t0SVZVWnhMV0pqVEV4c2NXYzJhSHBuV0ZkamFWRRAB",
+        "author": "Makhabbat Dvissova",
+        "rating": 5,
+        "text": "Very good store with respectable staff. Thanks so much, I adore your store!!",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25wV1p6QmhXa1ZDYURNNE1tMVJZMkpoY0VkNmVsRRAB",
+        "author": "Sean Quinn",
+        "rating": 5,
+        "text": "Nice play to watch some street performances.",
+        "relativeTime": "2026년 6월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pCUVNGODBXa00zV1dSYVkyVnpTSGxrYjJGV05IYxAB",
+        "author": "Dyseny Family",
+        "rating": 5,
+        "text": "7,80년대에는 놀이터, 90,2000년대에는 벼룩시장 등을 거쳐 최근(2025년) 그림동네로도 탈바꿈한, 홍대 앞 명소자리를 계속 지키고 있는 hot place",
+        "relativeTime": "2026년 3월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pWdGR6WXpiR0pyTkhRNVUzTnhRemM1TmsxdlUzYxAB",
+        "author": "JasonPorter1201",
+        "rating": 5,
+        "text": "It used to be an actual playground for children and there was a kindergarten like a decade ago. maybe two decades now...\n\nNow this field is remodeled for 'arts' and 'culture'.\nAnd it probably will be used as a public standing pub 2.0 version for the youth just as it always has been.\n\nIt's 2.0 because the public toilet has been remodeled and now there is a GS25 convenient store like 5 feet away. The previous CV store was suck to be honest.",
+        "relativeTime": "2026년 3월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2swME1tRk1XR1pVTm13MkxUSXlaVjlGVWxWTlkzYxAB",
+        "author": "HYUNYONG HWANG",
+        "rating": 3,
+        "text": "공연이나 팬미팅 같은 행사가 열리면 여기 아주 미어 터집니다.",
+        "relativeTime": "2026년 3월",
+        "source": "google"
+      }
+    ],
+    "fetchedAt": "2026-12-29T14:20:56.897Z"
   },
   "sulwhasoo-flagship-store-jung-seoul": {
     "source": "google",
@@ -320,10 +464,28 @@
   },
   "bukchon-hanok-village-jongno": {
     "source": "google",
-    "totalCount": 0,
-    "reviews": [],
-    "fetchedAt": "2026-12-15T22:59:20.485Z",
-    "error": "Could not resolve Google Maps place URL"
+    "googleMapsUrl": "https://www.google.com/maps/place/%EB%B6%81%EC%B4%8C+%ED%95%9C%EC%98%A5%EB%A7%88%EC%9D%84/data=!3m1!4b1!4m4!3m3!1s0x357ca2daaff8c14f:0xcdbcbaa9ffc9e59a!16s%2Fm%2F043pdws!20s8Q98HXJM%2BHXP?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "searchQuery": "Bukchon Hanok Village Jongno-gu, Seoul",
+    "totalCount": 2,
+    "reviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25sUWMwRTFUMVJFYWtGRGJtNWpjVVl3ZW1kRlkzYxAB",
+        "author": "かぼ",
+        "rating": 5,
+        "text": "素敵な建物が見れました。可愛いお土産屋さんもたくさんありました",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xSRFkwVTBka3RHWWxsU1JHVmZSWFZNVFdaUFlsRRAB",
+        "author": "Zek",
+        "rating": 1,
+        "text": "Sehr overrated. War wirklich nur diese eine kurze Straße, die man aus Fotos kennt. Mehr sieht man da nicht. Ist nett kurz zu sehen. Aber dafür würde ich nie wieder dahingehen.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      }
+    ],
+    "fetchedAt": "2026-12-29T14:21:06.227Z"
   },
   "national-museum-of-korea-yongsan": {
     "source": "google",
@@ -553,10 +715,36 @@
   },
   "gukje-market-jung-busan": {
     "source": "google",
-    "totalCount": 0,
-    "reviews": [],
-    "fetchedAt": "2026-12-15T23:01:18.314Z",
-    "error": "Could not resolve Google Maps place URL"
+    "googleMapsUrl": "https://www.google.com/maps/place/%EA%B5%AD%EC%A0%9C%EC%8B%9C%EC%9E%A5/data=!3m1!4b1!4m4!3m3!1s0x356893547acc827d:0xf0d4564e7e915016!16s%2Fm%2F012dtc4s!20s8Q7F422H%2BG7W?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "searchQuery": "Gukje Market Jung-gu, Busan",
+    "totalCount": 3,
+    "reviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25SaFdWQm5RMmxzUWtsRVRHOU1UbnA0VWpBMk5HYxAB",
+        "author": "310k mcs",
+        "rating": 4,
+        "text": "多種多様な物が売られている通りで\n街歩きが楽しめました!",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tGTWJrZEZlWG8wYTJ4NlZsQkdkVnBVYW1aU1ptYxAB",
+        "author": "美佳代エレン",
+        "rating": 5,
+        "text": "２０年ほど前に行った時より\n客引きがほどんどいなかったので周りやすかったです。",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2xoNVdWTnRSQzFhVG1KVWNWcExZVjgwTUhaZlZHYxAB",
+        "author": "김미진",
+        "rating": 5,
+        "text": "다양한쇼핑할게많아요",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      }
+    ],
+    "fetchedAt": "2026-12-29T14:21:15.585Z"
   },
   "millak-waterfront-cafe-street-suyeong": {
     "source": "google",
@@ -1463,10 +1651,52 @@
   },
   "seongsan-ilchulbong-seongsan": {
     "source": "google",
-    "totalCount": 0,
-    "reviews": [],
-    "fetchedAt": "2026-12-15T23:07:34.185Z",
-    "error": "Could not resolve Google Maps place URL"
+    "googleMapsUrl": "https://www.google.com/maps/place/%EC%84%B1%EC%82%B0+%EC%9D%BC%EC%B6%9C%EB%B4%89/data=!3m1!4b1!4m4!3m3!1s0x350d14b9f6e3789f:0x555132053a23b64b!16s%2Fm%2F0hhq99g!20s8Q58FW5V%2B62C?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "searchQuery": "Seongsan Ilchulbong Seongsan-ri, Seogwipo-si",
+    "totalCount": 5,
+    "reviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT21kbFVFbGxlSFpPTWs5bVpHTmhVMXB5UmtSRlQzYxAB",
+        "author": "Haroon Malik",
+        "rating": 5,
+        "text": "قمة سيونغسان إيلتشولبونغ في جزيرة جيجو بكوريا الجنوبية أشهر قمة شروق في كوريا وفوهة بركانية توفية على البحر منذ خمسة آلاف عام ومن أجمل المناظر على الأرض وتجربة لا تُنسى، فالفوهة الخضراء الضخمة كالتاج فوق البحر والصخور المسننة حولها وشروق الشمس الذهبي فوق المحيط وغواصات الهاينيو وعرضهن الشهير وإطلالة جزيرة أودو منظر يخطف الأنفاس، والصعود قبل الفجر لمشاهدة الشروق لحظة كورية أسطورية. أنصح بشراء التذاكر مسبقاً والزيارة قبل الشروق في يوم عمل وتخصيص ثلاث ساعات على الأقل للصعود والقمة معاً.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25SUFIzTlhYMWhUVVdoVlFUTjNaMnRvTVVaMU1rRRAB",
+        "author": "大嶋和樹",
+        "rating": 5,
+        "text": "晩秋の済州島、城山日出峰に週末の昼頃に訪れたところ、多くの人がいました。頂上に登るには少し苦労しましたが、頂上から見た太平洋と雪に覆われた山々は美しかったです。 陽射しに反射した海も美しかったです。",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKa1ExVTJkbGhVVGxaUGRERmlkRk5WU1daMWVIYxAB",
+        "author": "Ferdi",
+        "rating": 5,
+        "text": "Seongsan Ilchulbong was one of the highlights of our Jeju trip and a memorable family outing. The climb should be relatively manageable for younger, fitter visitors, but the many steps were a real challenge for our parents in their late 70s. With determination and plenty of breaks, they made it! We took roughly twice the usual time, though we also stopped for photos along the way.\n\nThe views were well worth the effort, with the green crater, open sea and sweeping coastline offering something beautiful in every direction. Reaching the top together made it even more rewarding.\n\nOn our way down, we spotted the haenyeo women divers going about their activities by the shore. I would have liked to explore down there, but our parents were tired and it was already past lunchtime, so we gave it a miss.\n\nIn hindsight, I’d suggest coming after breakfast and allowing a generous morning, especially with older family members, before heading for lunch. A late visit could be beautiful too, but factor in the drive back to your accommodation.\n\nThe large carpark made finding a lot easy during our visit. Separate routes for climbing and descending also helped keep things orderly. Tickets for the summit trail can be purchased at the entrance booth.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tsU1UyNDNRWGR2TVRORFZYcG5WREZ3V0ZKQ1ZsRRAB",
+        "author": "Wai T",
+        "rating": 5,
+        "text": "✨首次去到濟州旅遊，一定要到這個景點，這兒背山面海，景色優美❗️🤗由於假期關係，人流特別多，非常熱鬧呢❗️👍🏻",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT25WNldrcFZZM1F3TTNCWlJ6aG1ieTExWkRKR1gxRRAB",
+        "author": "JIN KIM",
+        "rating": 5,
+        "text": "경치가 좋고 주차장이 넓어서 이용하기 편해요.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      }
+    ],
+    "fetchedAt": "2026-12-29T14:21:24.734Z"
   },
   "yongduam-rock-jeju-si": {
     "source": "google",
@@ -1477,10 +1707,52 @@
   },
   "hallasan-national-park-jeju-si": {
     "source": "google",
-    "totalCount": 0,
-    "reviews": [],
-    "fetchedAt": "2026-12-15T23:08:02.225Z",
-    "error": "Could not resolve Google Maps place URL"
+    "googleMapsUrl": "https://www.google.com/maps/place/%ED%95%9C%EB%9D%BC%EC%82%B0+%EA%B5%AD%EB%A6%BD%EA%B3%B5%EC%9B%90/data=!3m1!4b1!4m4!3m3!1s0x350cf8ef4964d803:0x5966e3341f70475e!16s%2Fm%2F0ddgs5q!20s8Q589G6P%2B784?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "searchQuery": "Hallasan National Park Hallasan-ro, Jeju-si",
+    "totalCount": 5,
+    "reviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pORGNrYzNTREJsVFVOSVFYVmtWVGhuV21FMllsRRAB",
+        "author": "佳哥",
+        "rating": 5,
+        "text": "來濟州島挑戰漢拏山登頂，是這趟旅行最難忘的行程之一。漢拏山是韓國最高峰，步道維護得很好，沿途林相變化豐富，從樹林到高山草原，越往上視野越開闊。登頂那一刻看到火山口湖和整座濟州島的景色，之前的辛苦都值得了。提醒想來的人：登山需要事先預約入山，裝備要準備齊全，登山鞋、水和保暖衣物不能少，山上天氣變化快，要預留充足時間下山。體力門檻不低，平常有運動習慣的人比較適合。喜歡登山的人來濟州不要錯過，這是和海邊度假完全不同的體驗，成就感滿滿。",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pGdWN6ZFJTMUJQTFZCMFFXcDJRWGhCVEVSV1oxRRAB",
+        "author": "Alpha Abacus",
+        "rating": 5,
+        "text": "Hallasan National Park offers stunning scenery, fresh mountain air & breathtaking views. The surroundings are peaceful, with beautiful forests & natural landscapes. A wonderful place to enjoy nature & appreciate the beauty of Jeju Island. Definitely worth visiting.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tKTGQwZERYMVp5YVd0WGNFUmFXVXBaUjJad2VrRRAB",
+        "author": "김상기",
+        "rating": 5,
+        "text": "아직 안가봄? 왜?\n\n아...사진이 50개 까지밖에 안올라가서 아쉽...\n\n암튼 가서보세요",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2tONFFUTmxZV3hxTlUxeFZ6RkRSR3BSZURKdE1IYxAB",
+        "author": "나 오리 아님",
+        "rating": 5,
+        "text": "등산하기 좋은 산이에요. 길도 잘 닦여 있고 정상까지 4시⁠⁠⁠간 정도 걸려요.⁠⁠⁠⁠\n\nIt's a great mountain for hiking. The path is well-maintained, and it takes about 4 hours to reach the summit.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT213eFVFSXpjaTE0Wm1wU1NXMXhTVU4wUkhoMmNHYxAB",
+        "author": "이상준",
+        "rating": 5,
+        "text": "성판악 코스. 36,603걸음 생각하시면 됩니다.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      }
+    ],
+    "fetchedAt": "2026-12-29T14:21:34.113Z"
   },
   "manjanggul-cave-gujwa": {
     "source": "google",
@@ -9485,19 +9757,60 @@
   },
   "sanbong-ssambap-okpo-okpo": {
     "source": "google",
-    "googleMapsUrl": "https://www.google.com/maps/place/%EC%98%A5%ED%8F%AC%EB%8F%99/data=!4m5!3m4!1s0x35692da71a7eccf5:0x1ee0fffc772c8ba8!16zL20vMGQ2cDEz!19sChIJ9cx-GqctaTURqIssd_z_4B4!20s8Q6CVMWR%2B2PC?authuser=0&hl=ko&g_ep=EgoyMDI2MTIxNC4wIJJjKgBIAVAD&rclk=1",
+    "googleMapsUrl": "https://www.google.com/maps/place/%EC%98%A5%ED%8F%AC%EB%8F%99/data=!4m5!3m4!1s0x35692da71a7eccf5:0x1ee0fffc772c8ba8!16zL20vMGQ2cDEz!19sChIJ9cx-GqctaTURqIssd_z_4B4!20s8Q6CVMWR%2B2PC?authuser=0&hl=ko&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
     "searchQuery": "Sanbong Ssambap Okpo Geoje, Gyeongnam",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:48:06.519Z"
+    "fetchedAt": "2026-12-29T14:13:41.937Z"
   },
   "jangsu-oyster-gukbap-okpo": {
     "source": "google",
-    "googleMapsUrl": "https://www.google.com/maps/place/%EC%9E%A5%EC%88%98%EA%B5%B0/data=!4m5!3m4!1s0x356fc4507205374f:0x15289382e402ec3!16zL20vMDNzNWtk!19sChIJTzcFclDEbzURwy5ALjiJUgE!20s8Q79JGX9%2BMGQ?authuser=0&hl=ko&g_ep=EgoyMDI2MTIxNC4wIJJjKgBIAVAD&rclk=1",
-    "searchQuery": "Jangsu Oyster Gukbap Korea",
-    "totalCount": 0,
-    "reviews": [],
-    "fetchedAt": "2026-12-15T22:53:58.991Z"
+    "googleMapsUrl": "https://www.google.com/maps/place/GJ2+4U+%EB%AA%85%ED%92%88%EA%B2%8C%EC%9E%A5/data=!4m7!3m6!1s0x89b64d0041ebf9af:0x84d2c288607b38f2!8m2!3d38.8288283!4d-77.18897!16s%2Fg%2F11yr94zn_7!19sChIJr_nrQQBNtokR8jh7YIjC0oQ?authuser=0&hl=ko&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+    "searchQuery": "Jangsu Oyster Gukbap",
+    "totalCount": 5,
+    "reviews": [
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2swdFZGWXdhVkJHY0ZRMFpYSm9NRWQ1ZW5CR2NXYxAB",
+        "author": "Kelly Mai",
+        "rating": 5,
+        "text": "JISU IS AMAZING CRAB IS AMAZING PORTIONS ARE GENEROUS ANS DELICIOUS\nTHE BAN CHAN IS ALSO SOOO GOOD!!!!!! KIMCHI KALGUKSU IS WELL SEASONED. Soondooboo is also amazing! Overall FANTASTIC GEM in annandale highly reccomend",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1b1pqRmpMVzlRVGtodldFSldZbmhUTFhwNmQxRRAB",
+        "author": "Jiashen Li",
+        "rating": 5,
+        "text": "The food is so so so good, even the side dishes taste amazing.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pNM2QwNVBSVlJPU2pCVVZIUnRTVWwyUXpGR1lWRRAB",
+        "author": "Brandon Cho",
+        "rating": 5,
+        "text": "Their spicy raw crabs with the spicy raw salmon is really good for the price. Good portions and side Bandhan.",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2s1bVJEQTJiR0pPTW1aWVNuRm5Na2hOVHpkbWRsRRAB",
+        "author": "James Park",
+        "rating": 5,
+        "text": "Trying for the first time sautéed crab and it was very good.  Make sure to mix the rice with sauce to eat it.  Yummy in my tummy! My wife likes the chicken feet, but I don’t care for it too much. Apparently, they have good chicken feet so if you are a connoisseur of it, give it a try.  Also, had their seafood kalguksu, and I’ll give it 2 thumbs up!",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      },
+      {
+        "id": "Ci9DQUlRQUNvZENodHljRjlvT2pFNFFrZEdWV2QyTm5kdFEzVndkVTl4WDNnNGNFRRAB",
+        "author": "Tiffany Ta",
+        "rating": 5,
+        "text": "Absolutely loved everything about this place! We ordered the spicy marinated salmon, steamed dumplings, and LA beef galbi, and OMG, everything was SO delicious! Every dish was packed with flavor, and the portions of side dishes they provided were generous. I especially loved how flavorful everything was.\nOur server was also very friendly, attentive, and made sure we had everything we needed throughout our meal. Great food, great service, and an overall wonderful dining experience!\nThis place is easily becoming one of my new favorite Korean restaurants, and I can’t wait to come back to try more of their menu. Highly recommend!",
+        "relativeTime": "2026년 12월",
+        "source": "google"
+      }
+    ],
+    "fetchedAt": "2026-12-29T14:17:10.568Z"
   },
   "nanbada-haemul-kalguksu-okpo": {
     "source": "google",
@@ -11201,7 +11514,7 @@
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:49:39.517Z",
+    "fetchedAt": "2026-12-29T14:14:22.854Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "pow-camp-museum-gohyeon": {
@@ -11348,7 +11661,7 @@
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:50:26.502Z",
+    "fetchedAt": "2026-12-29T14:14:43.138Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "cheongma-memorial-hall-okpo": {
@@ -11544,7 +11857,7 @@
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:50:46.876Z",
+    "fetchedAt": "2026-12-29T14:15:03.546Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "sinseondae-cliff-nambugmyeon": {
@@ -11740,7 +12053,7 @@
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:51:07.277Z",
+    "fetchedAt": "2026-12-29T14:15:23.999Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "haegeumgang-nambugmyeon": {
@@ -15055,28 +15368,28 @@
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:52:28.116Z",
+    "fetchedAt": "2026-12-29T14:15:44.501Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "geoje-maengjong-bamboo-theme-park-hacheong": {
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:52:48.489Z",
+    "fetchedAt": "2026-12-29T14:16:04.949Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "maemiseong-fortress-gyeongnam": {
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:53:08.856Z",
+    "fetchedAt": "2026-12-29T14:16:25.445Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "geoje-pow-camp-historic-park-gyeongnam": {
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:53:29.245Z",
+    "fetchedAt": "2026-12-29T14:16:45.953Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "geoje-grilled-fish-soy-crab-geoje": {
@@ -15296,14 +15609,14 @@
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:54:59.558Z",
+    "fetchedAt": "2026-12-29T14:17:31.064Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "oedo-botania-gyeongnam": {
     "source": "google",
     "totalCount": 0,
     "reviews": [],
-    "fetchedAt": "2026-12-15T22:48:27.206Z",
+    "fetchedAt": "2026-12-29T14:14:02.556Z",
     "error": "Could not resolve Google Maps place URL"
   },
   "geoje-sea-world-gyeongnam": {

@@ -1,0 +1,107 @@
+name: Weekly health review and self-heal
+
+on:
+  schedule:
+    # Monday 04:00 UTC — after Sunday place crawl (KST 13:00 / MYT 12:00)
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+    inputs:
+      skip_network:
+        description: "Skip Playwright repairs (photos / reviews / maps)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  review-and-repair:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Playwright browsers
+        if: ${{ github.event.inputs.skip_network != 'true' }}
+        run: npx playwright install chromium --with-deps
+
+      - name: Weekly NVIDIA review and allowlisted repairs
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          SITE_URL: ${{ secrets.SITE_URL }}
+        run: |
+          ARGS=()
+          if [ "${{ github.event.inputs.skip_network }}" = "true" ]; then
+            ARGS+=(--skip-network)
+          fi
+          node scripts/ops/weekly-self-heal.mjs "${ARGS[@]}"
+
+      - name: Write job summary
+        if: always()
+        run: |
+          if [ -f docs/ops/health/latest.md ]; then
+            cat docs/ops/health/latest.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit and push repairs if data or report changed
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          MSG="chore(ops): weekly health review and self-heal"
+          FILES=(
+            src/data/crawled_places.json
+            src/data/place_reviews.json
+            src/data/place_map_links.json
+            src/data/region_labels.json
+            docs/ops/health/latest.json
+            docs/ops/health/latest.md
+            docs/ops/health/plan.json
+          )
+
+          TMPDIR_ART="$(mktemp -d)"
+          for file in "${FILES[@]}"; do
+            if [ -f "$file" ]; then
+              mkdir -p "$TMPDIR_ART/$(dirname "$file")"
+              cp "$file" "$TMPDIR_ART/$file"
+            fi
+          done
+
+          for attempt in 1 2 3 4 5; do
+            git fetch origin master
+            git reset --hard origin/master
+            for file in "${FILES[@]}"; do
+              if [ -f "$TMPDIR_ART/$file" ]; then
+                mkdir -p "$(dirname "$file")"
+                cp "$TMPDIR_ART/$file" "$file"
+              fi
+            done
+            git add "${FILES[@]}"
+            if git diff --cached --quiet; then
+              echo "Remote already has the same health artifacts; nothing to push."
+              exit 0
+            fi
+            git commit -m "$MSG"
+            if git push origin HEAD:master; then
+              echo "Pushed successfully (attempt ${attempt})"
+              exit 0
+            fi
+            echo "Push race (attempt ${attempt}); retrying..."
+            sleep $((attempt * 4))
+          done
+          echo "ERROR: failed to push after retries" >&2
+          exit 1

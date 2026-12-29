@@ -18,6 +18,8 @@
     "validate-images": "node scripts/validate-place-images.js",
     "normalize-places": "node scripts/normalize-places.js",
     "validate-places": "node scripts/validate-places-schema.js",
+    "health:collect": "node scripts/run-with-env.mjs scripts/ops/collect-health.mjs",
+    "health:weekly": "node scripts/run-with-env.mjs scripts/ops/weekly-self-heal.mjs",
     "build-map-links": "node scripts/build-map-links.mjs",
     "social:draft": "node scripts/run-with-env.mjs scripts/social/draft.js",
     "social:export": "node scripts/run-with-env.mjs scripts/social/exportPack.js",

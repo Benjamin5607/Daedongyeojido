@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-28T20:38:41.926Z",
+  "updatedAt": "2026-12-29T08:56:33.503Z",
   "items": [
+    {
+      "id": "sq_20261229085631_5192uc",
+      "status": "exported",
+      "slot": "morning",
+      "format": "series",
+      "slug": "juwangsan-hidden-waterfall-trail-cheongsong-eup",
+      "theme": "sanhaeng",
+      "caption": "Juwangsan Hidden Waterfall Trail\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/juwangsan-hidden-waterfall-trail-cheongsong-eup\n\nJuwangsan Hidden Waterfall Trail\nUnmarked waterfall path locals hike on weekdays — route on Naver hiking blogs, not Google trail apps.\n“2단으로 만들어진 폭포가 세워진 절구 처럼 옴폭한 깊이와 장구와 같은 둥그런 2단으로 되어 있는 폭포...... 작지만 나름의 멋을 가진 폭포이다. 폭포수의 양이 그리 크지 않아 폭포 바로 앞까지 위치해서 사진 찍고 구경하기에 적당한 곳입니다. 등산철 밥시간 에는 폭포아래 이쪽저쪽에서…”\nGuide: https://daedongyeojido-nine.vercel.app/places/juwangsan-hidden-waterfall-trail-cheongsong-eup\n\nTraveler note: 2단으로 만들어진 폭포가 세워진 절구 처럼 옴폭한 깊이와 장구와 같은 둥그런 2단으로 되어 있는 폭포...... 작지만 나름의 멋을 가진 폭포이다. 폭포수의 양이 그리 크지 않아 폭포 바로 앞까지 위치해서 사진 찍고 구경하기에 적당한 곳입니다. 등산철 밥시간 에는 폭포아래 이쪽저쪽에서…\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #gyeongbuk",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20150831_206/1440992279168UWwhw_JPEG/11491524_0.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/juwangsan-hidden-waterfall-trail-cheongsong-eup",
+      "score": 76,
+      "createdAt": "2026-12-29T08:56:31.727Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261229-juwangsan-hidden-waterfall-trail-cheongsong-eup",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-29T08:56:33.496Z",
+        "alt_text": "Juwangsan Hidden Waterfall Trail — cheongsong-eup, gyeongbuk — sanhaeng"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261229085631_6wsz37",
+      "status": "exported",
+      "slot": "morning",
+      "format": "trend",
+      "slug": "hybe-headquarters-yongsan",
+      "theme": "hallyu",
+      "caption": "하이브 본사 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/hybe-headquarters-yongsan\n\nHYBE Headquarters\nThe headquarters of HYBE, the global entertainment company behind BTS.\nGuide: https://daedongyeojido-nine.vercel.app/places/hybe-headquarters-yongsan\n🔥 Trend: 거제 야호!\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #Hallyu #KDrama #한류 #KoreaTravel #거제야호 #TravelTrend #seoul",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20260407_56/1775497357788XdT0R_JPEG/IMG_1252.jpeg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/hybe-headquarters-yongsan",
+      "score": 147,
+      "createdAt": "2026-12-29T08:56:31.665Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261229-hybe-headquarters-yongsan",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-29T08:56:33.105Z",
+        "alt_text": "하이브 본사 (HYBE Headquarters) — yongsan, seoul — hallyu"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261228203840_b67k1k",
       "status": "exported",

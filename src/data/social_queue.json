@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-29T08:56:33.503Z",
+  "updatedAt": "2026-12-29T17:45:32.079Z",
   "items": [
+    {
+      "id": "sq_20261229174529_cllbsn",
+      "status": "exported",
+      "slot": "evening",
+      "format": "series",
+      "slug": "arirang-hills-morning-mist-trail-jeongseon-eup",
+      "theme": "sanhaeng",
+      "caption": "아리랑 언덕 아침 안개길\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/arirang-hills-morning-mist-trail-jeongseon-eup\n\nArirang Hills Morning Mist Trail\nRidge walk through morning fog above rice terraces — route shared on Naver hiking blogs, not Google trails.\nGuide: https://daedongyeojido-nine.vercel.app/places/arirang-hills-morning-mist-trail-jeongseon-eup\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #gangwon",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20250410_286/1744265311779mwQg8_JPEG/IMG_0384.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/arirang-hills-morning-mist-trail-jeongseon-eup",
+      "score": 76,
+      "createdAt": "2026-12-29T17:45:29.363Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261229-arirang-hills-morning-mist-trail-jeongseon-eup",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-29T17:45:32.073Z",
+        "alt_text": "아리랑 언덕 아침 안개길 (Arirang Hills Morning Mist Trail) — jeongseon-eup, gangwon — sanhaeng"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261229174529_r73qjw",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "tongyeong-chungmu-kimbap-back-alley-bongpyeong",
+      "theme": "k-food",
+      "caption": "통영 충무김밥 골목\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/tongyeong-chungmu-kimbap-back-alley-bongpyeong\n\nTongyeong Chungmu Kimbap Back Alley\nRadish-heavy Chungmu kimbap locals eat dockside — pinned on Naver seafood blogs, not Google fish markets.\n“재래시장 특유의 못을 엿볼 수있습니다.”\nGuide: https://daedongyeojido-nine.vercel.app/places/tongyeong-chungmu-kimbap-back-alley-bongpyeong\n\nTraveler note: 재래시장 특유의 못을 엿볼 수있습니다.\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20150831_282/1441021614858MOy5P_JPEG/11694124_0.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/tongyeong-chungmu-kimbap-back-alley-bongpyeong",
+      "score": 82,
+      "createdAt": "2026-12-29T17:45:29.309Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261229-tongyeong-chungmu-kimbap-back-alley-bongpyeong",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-29T17:45:31.331Z",
+        "alt_text": "통영 충무김밥 골목 (Tongyeong Chungmu Kimbap Back Alley) — bongpyeong, gyeongnam — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261229085631_5192uc",
       "status": "exported",

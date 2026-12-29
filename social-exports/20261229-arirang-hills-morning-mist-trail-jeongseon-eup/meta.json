@@ -1,0 +1,45 @@
+{
+  "queueId": "sq_20261229174529_cllbsn",
+  "slug": "arirang-hills-morning-mist-trail-jeongseon-eup",
+  "theme": "sanhaeng",
+  "format": "series",
+  "slot": "evening",
+  "trend": null,
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-12-29 19:00",
+    "slot": "evening"
+  },
+  "alt_text": "아리랑 언덕 아침 안개길 (Arirang Hills Morning Mist Trail) — jeongseon-eup, gangwon — sanhaeng",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreaHiking",
+    "#Sanhaeng",
+    "#등산",
+    "#산행",
+    "#KoreaTrails",
+    "#gangwon"
+  ],
+  "imageFile": "image.jpg",
+  "imageSourceUrl": "https://ldb-phinf.pstatic.net/20250410_286/1744265311779mwQg8_JPEG/IMG_0384.jpg",
+  "imageContentType": "image/jpeg",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "아리랑 언덕 아침 안개길",
+    "en": "Arirang Hills Morning Mist Trail"
+  },
+  "descriptionEn": "Ridge walk through morning fog above rice terraces — route shared on Naver hiking blogs, not Google trails.",
+  "exportedAt": "2026-12-29T17:45:32.073Z"
+}

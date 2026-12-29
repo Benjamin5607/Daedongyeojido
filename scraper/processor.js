@@ -1,6 +1,8 @@
 const fs = require("fs");
 const path = require("path");
 const { crawlGoogleMaps, mergeAndCleanExisting } = require("./crawler");
+const { partitionIncoming, findOverlapIndex, mergePlaceRecords } = require("./placeIdentity");
+const { organizeCatalog } = require("../scripts/organize-catalog");
 const { nvidiaChatCompletion, DEFAULT_MODEL } = require("./llmClient");
 const { enrichPlaceLocally } = require("./localEnrich");
 const { attachMissingImages } = require("./placeImages");
@@ -246,13 +248,33 @@ async function runPipeline() {
 
   const taggedRaw = applyTrendTagsToIncoming(crawled, priorityQueries);
   const cleanedRaw = mergeAndCleanExisting([], taggedRaw);
-  console.log("Enriching crawled places...");
+  const partitioned = partitionIncoming(existing, cleanedRaw);
+  console.log(
+    `Overlap check: crawled=${cleanedRaw.length}, alreadyInCatalog=${partitioned.overlaps.length}, new=${partitioned.fresh.length}`
+  );
+  for (const hit of partitioned.overlaps.slice(0, 20)) {
+    console.log(
+      `[overlap] skip new row for "${hit.incoming.name}" — matches existing catalog place`
+    );
+  }
+
+  // Keep trend/image hints on overlapping catalog rows; do not insert duplicates.
+  let catalog = partitioned.mergedExisting;
+  const freshRaw = partitioned.fresh;
+  if (freshRaw.length === 0) {
+    console.log("No new places after overlap check. Organizing existing catalog...");
+    writePlaces(catalog);
+    const organized = organizeCatalog();
+    return { changed: true, count: organized.after };
+  }
+
+  console.log(`Enriching ${freshRaw.length} new places...`);
   const imageUrlByKey = new Map(
-    cleanedRaw
+    freshRaw
       .filter((place) => place.imageUrl)
       .map((place) => [`${place.theme}|${normalizeKey(place.name)}`, place.imageUrl])
   );
-  const enriched = await enrichPlaces(cleanedRaw);
+  const enriched = await enrichPlaces(freshRaw);
   for (const place of enriched) {
     const key = `${place.theme}|${normalizeKey(place.name)}`;
     if (!place.imageUrl && imageUrlByKey.has(key)) {
@@ -264,13 +286,13 @@ async function runPipeline() {
   const enrichedWithTrends = applyTrendTagsToIncoming(
     enriched.map((place, index) => ({
       ...place,
-      query: cleanedRaw[index]?.query,
-      trend: cleanedRaw[index]?.trend || place.trend,
+      query: freshRaw[index]?.query,
+      trend: freshRaw[index]?.trend || place.trend,
     })),
     priorityQueries
   );
 
-  const merged = mergeExistingCurated(existing, enrichedWithTrends);
+  const merged = mergeExistingCurated(catalog, enrichedWithTrends);
 
   // Sort so trend places are enriched/photographed first
   merged.sort((a, b) => {
@@ -298,13 +320,15 @@ async function runPipeline() {
     })
     .map((place) => normalizePlaceRecord(place));
 
-  const previous = JSON.stringify(existing, null, 2);
-  const next = JSON.stringify(cleaned, null, 2);
-
   writePlaces(cleaned);
-  console.log(`Wrote ${cleaned.length} places to ${OUTPUT_PATH}`);
+  const organized = organizeCatalog();
+  const previous = JSON.stringify(existing, null, 2);
+  const next = JSON.stringify(readExistingPlaces(), null, 2);
+  console.log(
+    `Wrote ${organized.after} places to ${OUTPUT_PATH} (removed ${organized.duplicatesRemoved} overlap(s))`
+  );
 
-  return { changed: previous !== next, count: cleaned.length };
+  return { changed: previous !== next, count: organized.after };
 }
 
 /**
@@ -317,19 +341,22 @@ function mergeExistingCurated(existing, incoming) {
     existing.map((place) => [`${place.theme}|${normalizeKey(place.name)}`, place])
   );
 
+  const merged = Array.from(map.values());
   for (const place of incoming) {
     const key = `${place.theme}|${normalizeKey(place.name)}`;
-    const previous = map.get(key);
-    map.set(key, {
-      ...previous,
-      ...place,
-      imageUrl: place.imageUrl ?? previous?.imageUrl,
-      trend: place.trend ?? previous?.trend,
-      forcePhotoRefresh: place.forcePhotoRefresh || previous?.forcePhotoRefresh,
-    });
+    const keyIndex = merged.findIndex(
+      (candidate) => `${candidate.theme}|${normalizeKey(candidate.name)}` === key
+    );
+    const overlapIndex = keyIndex >= 0 ? keyIndex : findOverlapIndex(merged, place);
+    if (overlapIndex >= 0) {
+      merged[overlapIndex] = mergePlaceRecords(merged[overlapIndex], place);
+      continue;
+    }
+    merged.push(place);
+    map.set(key, place);
   }
 
-  return Array.from(map.values());
+  return merged;
 }
 
 /**

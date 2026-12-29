@@ -1,0 +1,60 @@
+{
+  "generatedAt": "2026-12-29T14:52:27.459Z",
+  "dryRun": false,
+  "before": 506,
+  "after": 499,
+  "removedGarbage": 0,
+  "removedGarbageSamples": [],
+  "duplicatesRemoved": 7,
+  "duplicateSamples": [
+    {
+      "kept": "바람의언덕",
+      "dropped": "바람의 언덕",
+      "themeKept": "hallyu",
+      "themeDropped": "urban-nature"
+    },
+    {
+      "kept": "매미성",
+      "dropped": "매미성",
+      "themeKept": "k-culture",
+      "themeDropped": "urban-nature"
+    },
+    {
+      "kept": "매미성",
+      "dropped": "매미성",
+      "themeKept": "k-culture",
+      "themeDropped": "hallyu"
+    },
+    {
+      "kept": "거제씨월드",
+      "dropped": "거제씨월드",
+      "themeKept": "urban-nature",
+      "themeDropped": "hallyu"
+    },
+    {
+      "kept": "북촌한옥마을",
+      "dropped": "북촌 한옥마을",
+      "themeKept": "k-culture",
+      "themeDropped": "k-culture"
+    },
+    {
+      "kept": "하회마을 충효당",
+      "dropped": "하회마을 충효당(忠孝堂)",
+      "themeKept": "k-culture",
+      "themeDropped": "k-culture"
+    },
+    {
+      "kept": "서귀포매일올레시장",
+      "dropped": "서귀포 매일올레시장",
+      "themeKept": "k-food",
+      "themeDropped": "hallyu"
+    }
+  ],
+  "invalid": 0,
+  "reviewsBefore": 619,
+  "reviewsAfter": 492,
+  "mapsBefore": 609,
+  "mapsAfter": 488,
+  "droppedReviewKeys": 127,
+  "droppedMapKeys": 121
+}

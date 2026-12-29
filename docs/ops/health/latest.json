@@ -1,0 +1,373 @@
+{
+  "finishedAt": "2026-12-29T14:21:39.251Z",
+  "before": {
+    "generatedAt": "2026-12-29T14:21:38.855Z",
+    "siteUrl": "https://daedongyeojido-nine.vercel.app",
+    "counts": {
+      "places": 506,
+      "reviews": 619,
+      "maps": 609,
+      "missingImages": 2,
+      "reviewErrors": 79,
+      "emptyReviews": 134,
+      "staleReviews": 0,
+      "unresolvedMaps": 58,
+      "schemaFailures": 0
+    },
+    "freshness": {
+      "trendsUpdatedAt": "2026-12-27T08:12:32.294Z",
+      "trendAgeDays": 2,
+      "latestReviewFetch": "2026-12-29T14:21:34.113Z"
+    },
+    "coverage": {
+      "provinces": {
+        "gyeongnam": 134,
+        "seoul": 67,
+        "gyeongbuk": 48,
+        "jeonbuk": 45,
+        "gangwon": 43,
+        "gyeonggi": 40,
+        "jeju": 34,
+        "busan": 30,
+        "jeonnam": 23,
+        "chungbuk": 21,
+        "chungnam": 21
+      },
+      "topProvince": "gyeongnam",
+      "topShare": 0.2648221343873518
+    },
+    "probes": [
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/",
+        "ok": true,
+        "status": 200,
+        "bytes": 2146027,
+        "ms": 125
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/planner",
+        "ok": true,
+        "status": 200,
+        "bytes": 9372,
+        "ms": 37
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/regions",
+        "ok": true,
+        "status": 200,
+        "bytes": 22040,
+        "ms": 30
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/search",
+        "ok": true,
+        "status": 200,
+        "bytes": 8689,
+        "ms": 19
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/themes/k-food",
+        "ok": true,
+        "status": 200,
+        "bytes": 364614,
+        "ms": 32
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/themes/sanhaeng",
+        "ok": true,
+        "status": 200,
+        "bytes": 188595,
+        "ms": 28
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/places/gwangjang-market-jongno",
+        "ok": true,
+        "status": 200,
+        "bytes": 34806,
+        "ms": 18
+      }
+    ],
+    "findings": [
+      {
+        "id": "missing-images",
+        "severity": "high",
+        "summary": "2 place(s) missing imageUrl",
+        "detail": "킹로미마사지, 빌리프랩"
+      },
+      {
+        "id": "review-gaps",
+        "severity": "high",
+        "summary": "79 review scrape error(s), 134 empty review set(s)",
+        "detail": "oedo-botania-gyeongnam, geoje-pow-camp-park-gohyeon, haegeumgang-theme-museum-nambugmyeon, maemi-castle-jangmok, okpo-victory-memorial-hall-okpo, geoje-sea-world-ilwon, geoje-maengjong-bamboo-theme-park-hacheong, maemi-castle-jangmok-myeon"
+      },
+      {
+        "id": "map-gaps",
+        "severity": "medium",
+        "summary": "58 place(s) lack a verified Google place URL",
+        "detail": "oedo-botania-gyeongnam, geoje-pow-camp-park-gohyeon, haegeumgang-theme-museum-nambugmyeon, maemi-castle-jangmok, geoje-sea-world-ilwon, geoje-maengjong-bamboo-theme-park-hacheong, geoje-pow-camp-historic-park-gyeongnam, geoje-sea-world-gyeongnam"
+      },
+      {
+        "id": "region-skew",
+        "severity": "low",
+        "summary": "gyeongnam holds 26.5% of places",
+        "detail": "gyeongnam:134, seoul:67, gyeongbuk:48, jeonbuk:45, gangwon:43, gyeonggi:40"
+      }
+    ],
+    "retry": {
+      "missingImageSlugs": [
+        "king-romi-massage-gohyeon",
+        "belift-lab-yongsan"
+      ],
+      "emptyReviewSlugs": [
+        "clubd-oasis-spa-haeundae-haeundae",
+        "opeubyuti-myeongdongseukweeojeom-seoul",
+        "ahc-spa-gangnam-gangnam",
+        "belift-lab-yongsan",
+        "bucheon-jungdong-cosmetics-workshop-jung-dong",
+        "camellia-hill-jeju-si",
+        "camellia-hill-spa-garden-jeju-si",
+        "haenyeo-museum-jeju-si",
+        "hybe-headquarters-yongsan",
+        "hybe-insight-gangnam",
+        "hybe-insight-samseong-seoul",
+        "jahamunro-jeontongsijang-jongno",
+        "jeju-hill-house-facial-body-head-spa-massage-jeju",
+        "jeju-mer-beaute-facial-body-head-spa-massage-jeju",
+        "jejuolre-21koseu-hado-jongdal-olre-jeju",
+        "k-star-road-gangnam",
+        "national-museum-of-korea-yongsan",
+        "osulloc-tea-museum-jeju-si",
+        "peurimieomseupael-gangnam-gu",
+        "rabyuti-jeju-waksing-pibugwanri-jeju"
+      ],
+      "unresolvedMapSlugs": [
+        "oedo-botania-gyeongnam",
+        "geoje-pow-camp-park-gohyeon",
+        "haegeumgang-theme-museum-nambugmyeon",
+        "maemi-castle-jangmok",
+        "geoje-sea-world-ilwon",
+        "geoje-maengjong-bamboo-theme-park-hacheong",
+        "geoje-pow-camp-historic-park-gyeongnam",
+        "geoje-sea-world-gyeongnam",
+        "hybe-headquarters-yongsan",
+        "maple-tree-house-itaewon-yongsan",
+        "tongin-market-mapo",
+        "hybe-insight-gangnam",
+        "k-star-road-gangnam",
+        "ahc-spa-gangnam-gangnam",
+        "bukchon-hanok-village-jongno",
+        "national-museum-of-korea-yongsan",
+        "gukje-market-jung-busan",
+        "clubd-oasis-spa-haeundae-haeundae",
+        "haedong-yonggungsa-temple-gijang",
+        "seogwipo-maeil-olle-market-seogwipo-si"
+      ]
+    },
+    "status": "degraded"
+  },
+  "plan": {
+    "source": "rules",
+    "overall": "degraded",
+    "summary": "Deterministic fallback plan from health findings. NVIDIA review was unavailable.",
+    "recommendedRepairs": [
+      "attach-images",
+      "retry-reviews",
+      "refresh-map-links",
+      "normalize-places",
+      "repair-labels"
+    ],
+    "skip": [],
+    "notes": [
+      "high: 2 place(s) missing imageUrl",
+      "high: 79 review scrape error(s), 134 empty review set(s)",
+      "medium: 58 place(s) lack a verified Google place URL",
+      "low: gyeongnam holds 26.5% of places"
+    ]
+  },
+  "repairs": {
+    "applied": [
+      "normalize-places",
+      "repair-labels"
+    ],
+    "skipped": [
+      {
+        "id": "attach-images",
+        "reason": "network repairs disabled"
+      },
+      {
+        "id": "retry-reviews",
+        "reason": "network repairs disabled"
+      },
+      {
+        "id": "refresh-map-links",
+        "reason": "network repairs disabled"
+      }
+    ],
+    "failed": []
+  },
+  "after": {
+    "generatedAt": "2026-12-29T14:21:39.250Z",
+    "siteUrl": "https://daedongyeojido-nine.vercel.app",
+    "counts": {
+      "places": 506,
+      "reviews": 619,
+      "maps": 609,
+      "missingImages": 2,
+      "reviewErrors": 79,
+      "emptyReviews": 134,
+      "staleReviews": 0,
+      "unresolvedMaps": 58,
+      "schemaFailures": 0
+    },
+    "freshness": {
+      "trendsUpdatedAt": "2026-12-27T08:12:32.294Z",
+      "trendAgeDays": 2,
+      "latestReviewFetch": "2026-12-29T14:21:34.113Z"
+    },
+    "coverage": {
+      "provinces": {
+        "gyeongnam": 134,
+        "seoul": 67,
+        "gyeongbuk": 48,
+        "jeonbuk": 45,
+        "gangwon": 43,
+        "gyeonggi": 40,
+        "jeju": 34,
+        "busan": 30,
+        "jeonnam": 23,
+        "chungbuk": 21,
+        "chungnam": 21
+      },
+      "topProvince": "gyeongnam",
+      "topShare": 0.2648221343873518
+    },
+    "probes": [
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/",
+        "ok": true,
+        "status": 200,
+        "bytes": 2146027,
+        "ms": 38
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/planner",
+        "ok": true,
+        "status": 200,
+        "bytes": 9372,
+        "ms": 24
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/regions",
+        "ok": true,
+        "status": 200,
+        "bytes": 22040,
+        "ms": 21
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/search",
+        "ok": true,
+        "status": 200,
+        "bytes": 8689,
+        "ms": 25
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/themes/k-food",
+        "ok": true,
+        "status": 200,
+        "bytes": 364614,
+        "ms": 63
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/themes/sanhaeng",
+        "ok": true,
+        "status": 200,
+        "bytes": 188595,
+        "ms": 80
+      },
+      {
+        "url": "https://daedongyeojido-nine.vercel.app/places/gwangjang-market-jongno",
+        "ok": true,
+        "status": 200,
+        "bytes": 34806,
+        "ms": 23
+      }
+    ],
+    "findings": [
+      {
+        "id": "missing-images",
+        "severity": "high",
+        "summary": "2 place(s) missing imageUrl",
+        "detail": "킹로미마사지, 빌리프랩"
+      },
+      {
+        "id": "review-gaps",
+        "severity": "high",
+        "summary": "79 review scrape error(s), 134 empty review set(s)",
+        "detail": "oedo-botania-gyeongnam, geoje-pow-camp-park-gohyeon, haegeumgang-theme-museum-nambugmyeon, maemi-castle-jangmok, okpo-victory-memorial-hall-okpo, geoje-sea-world-ilwon, geoje-maengjong-bamboo-theme-park-hacheong, maemi-castle-jangmok-myeon"
+      },
+      {
+        "id": "map-gaps",
+        "severity": "medium",
+        "summary": "58 place(s) lack a verified Google place URL",
+        "detail": "oedo-botania-gyeongnam, geoje-pow-camp-park-gohyeon, haegeumgang-theme-museum-nambugmyeon, maemi-castle-jangmok, geoje-sea-world-ilwon, geoje-maengjong-bamboo-theme-park-hacheong, geoje-pow-camp-historic-park-gyeongnam, geoje-sea-world-gyeongnam"
+      },
+      {
+        "id": "region-skew",
+        "severity": "low",
+        "summary": "gyeongnam holds 26.5% of places",
+        "detail": "gyeongnam:134, seoul:67, gyeongbuk:48, jeonbuk:45, gangwon:43, gyeonggi:40"
+      }
+    ],
+    "retry": {
+      "missingImageSlugs": [
+        "king-romi-massage-gohyeon",
+        "belift-lab-yongsan"
+      ],
+      "emptyReviewSlugs": [
+        "clubd-oasis-spa-haeundae-haeundae",
+        "opeubyuti-myeongdongseukweeojeom-seoul",
+        "ahc-spa-gangnam-gangnam",
+        "belift-lab-yongsan",
+        "bucheon-jungdong-cosmetics-workshop-jung-dong",
+        "camellia-hill-jeju-si",
+        "camellia-hill-spa-garden-jeju-si",
+        "haenyeo-museum-jeju-si",
+        "hybe-headquarters-yongsan",
+        "hybe-insight-gangnam",
+        "hybe-insight-samseong-seoul",
+        "jahamunro-jeontongsijang-jongno",
+        "jeju-hill-house-facial-body-head-spa-massage-jeju",
+        "jeju-mer-beaute-facial-body-head-spa-massage-jeju",
+        "jejuolre-21koseu-hado-jongdal-olre-jeju",
+        "k-star-road-gangnam",
+        "national-museum-of-korea-yongsan",
+        "osulloc-tea-museum-jeju-si",
+        "peurimieomseupael-gangnam-gu",
+        "rabyuti-jeju-waksing-pibugwanri-jeju"
+      ],
+      "unresolvedMapSlugs": [
+        "oedo-botania-gyeongnam",
+        "geoje-pow-camp-park-gohyeon",
+        "haegeumgang-theme-museum-nambugmyeon",
+        "maemi-castle-jangmok",
+        "geoje-sea-world-ilwon",
+        "geoje-maengjong-bamboo-theme-park-hacheong",
+        "geoje-pow-camp-historic-park-gyeongnam",
+        "geoje-sea-world-gyeongnam",
+        "hybe-headquarters-yongsan",
+        "maple-tree-house-itaewon-yongsan",
+        "tongin-market-mapo",
+        "hybe-insight-gangnam",
+        "k-star-road-gangnam",
+        "ahc-spa-gangnam-gangnam",
+        "bukchon-hanok-village-jongno",
+        "national-museum-of-korea-yongsan",
+        "gukje-market-jung-busan",
+        "clubd-oasis-spa-haeundae-haeundae",
+        "haedong-yonggungsa-temple-gijang",
+        "seogwipo-maeil-olle-market-seogwipo-si"
+      ]
+    },
+    "status": "degraded"
+  }
+}

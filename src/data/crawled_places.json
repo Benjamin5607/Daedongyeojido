@@ -793,24 +793,26 @@
   {
     "theme": "urban-nature",
     "region": {
-      "province": "gyeongnam"
+      "province": "gyeongnam",
+      "city": "geoje",
+      "district": "jangmok-myeon"
     },
     "name": {
       "ko": "매미성",
-      "en": "Maemiseong Fortress",
-      "ja": "Maemiseong Fortress",
-      "zh": "Maemiseong Fortress",
-      "vi": "Maemiseong Fortress",
-      "id": "Maemiseong Fortress"
+      "en": "Maemi Castle",
+      "ja": "メミ城",
+      "zh": "蚂蚁城",
+      "vi": "Lâu đài Maemi",
+      "id": "Kastil Maemi"
     },
     "address": "경상남도 거제시 장목면 복항길",
-    "rating": 4,
+    "rating": 4.3,
     "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
+      "en": "A unique fortress built by a civilian, offering stunning ocean views and European-style stone architecture.",
+      "ja": "個人によって築かれたユニークな城で、素晴らしい海の景色とヨーロッパ風の石造り建築が楽しめます。",
+      "zh": "由个人建造的独特城堡，拥有壮丽的海景和欧式石造建筑。",
+      "vi": "Một pháo đài độc đáo do một cá nhân xây dựng, mang đến tầm nhìn ra biển tuyệt đẹp và kiến trúc đá kiểu Âu.",
+      "id": "Benteng unik yang dibangun oleh warga sipil, menawarkan pemandangan laut yang menakjubkan dan arsitektur batu gaya Eropa."
     },
     "trend": {
       "label": "거제 야호!",
@@ -1042,24 +1044,26 @@
   {
     "theme": "hallyu",
     "region": {
-      "province": "gyeongnam"
+      "province": "gyeongnam",
+      "city": "geoje",
+      "district": "jangmok-myeon"
     },
     "name": {
       "ko": "매미성",
-      "en": "Maemiseong Fortress",
-      "ja": "Maemiseong Fortress",
-      "zh": "Maemiseong Fortress",
-      "vi": "Maemiseong Fortress",
-      "id": "Maemiseong Fortress"
+      "en": "Maemi Castle",
+      "ja": "メミ城",
+      "zh": "蚂蚁城",
+      "vi": "Lâu đài Maemi",
+      "id": "Kastil Maemi"
     },
     "address": "경상남도 거제시 장목면 복항길",
-    "rating": 4,
+    "rating": 4.3,
     "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
+      "en": "A unique castle built by a civilian, offering stunning views of the ocean.",
+      "ja": "個人によって建てられたユニークな城で、素晴らしい海の景色が楽しめます。",
+      "zh": "由个人建造的独特城堡，可欣赏壮丽的海景。",
+      "vi": "Một tòa lâu đài độc đáo do một cá nhân xây dựng, mang đến tầm nhìn tuyệt đẹp ra biển.",
+      "id": "Kastil unik yang dibangun oleh warga sipil, menawarkan pemandangan laut yang menakjubkan."
     },
     "trend": {
       "label": "거제 야호!",
@@ -1096,68 +1100,6 @@
       "source": "trend-crawl",
       "updatedAt": "2026-08-23T03:55:29.361Z"
     }
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "gyeongnam",
-      "city": "geoje",
-      "district": "jangmok-myeon"
-    },
-    "name": {
-      "ko": "매미성",
-      "en": "Maemi Castle",
-      "ja": "メミ城",
-      "zh": "蚂蚁城",
-      "vi": "Lâu đài Maemi",
-      "id": "Kastil Maemi"
-    },
-    "address": "경상남도 거제시 장목면 복항길",
-    "rating": 4.3,
-    "description": {
-      "en": "A unique castle built by a civilian, offering stunning views of the ocean.",
-      "ja": "個人によって建てられたユニークな城で、素晴らしい海の景色が楽しめます。",
-      "zh": "由个人建造的独特城堡，可欣赏壮丽的海景。",
-      "vi": "Một tòa lâu đài độc đáo do một cá nhân xây dựng, mang đến tầm nhìn tuyệt đẹp ra biển.",
-      "id": "Kastil unik yang dibangun oleh warga sipil, menawarkan pemandangan laut yang menakjubkan."
-    },
-    "trend": {
-      "label": "거제 야호!",
-      "source": "리센느 / 원이·미나미 거제 콘텐츠 · 혼돈의 정치 속에서도 … K메모리·K컬처 저력 빛났다새 창 열림 · [2026 가요결산]신곡 밀어낸 옛 노래…가요계 '역주행 경제학'새 창  · 올해 대중음악 10대 뉴스, 1위 등극한 AI 노래·돌아온 K팝 전설…새 · '탈세 논란' 차은우·'성폭행' 남경주, 구설 오른 스타들...2026  · 리센느 원이-미나미 ‘거제 야~호’ [MK포토]새 창 열림",
-      "updatedAt": "2026-12-27T08:12:32.294Z"
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb41-Jv8xsaR7EJNvEF_LNA0CbR88sgfh3_4m1lamFaexPRkEQekixUU8xViV_jWQz-u5XZ-xc3xrNg_Kxv2as6Lprsdy0d75ZhGvBVRrHrP1iCFeEI79tnABEg38X4gy9k33hBl=w800-h600-k-no"
-  },
-  {
-    "theme": "urban-nature",
-    "region": {
-      "province": "gyeongnam",
-      "city": "geoje",
-      "district": "jangmok-myeon"
-    },
-    "name": {
-      "ko": "매미성",
-      "en": "Maemi Castle",
-      "ja": "メミ城",
-      "zh": "蚂蚁城",
-      "vi": "Lâu đài Maemi",
-      "id": "Kastil Maemi"
-    },
-    "address": "경상남도 거제시 장목면 복항길",
-    "rating": 4.3,
-    "description": {
-      "en": "A unique fortress built by a civilian, offering stunning ocean views and European-style stone architecture.",
-      "ja": "個人によって築かれたユニークな城で、素晴らしい海の景色とヨーロッパ風の石造り建築が楽しめます。",
-      "zh": "由个人建造的独特城堡，拥有壮丽的海景和欧式石造建筑。",
-      "vi": "Một pháo đài độc đáo do một cá nhân xây dựng, mang đến tầm nhìn ra biển tuyệt đẹp và kiến trúc đá kiểu Âu.",
-      "id": "Benteng unik yang dibangun oleh warga sipil, menawarkan pemandangan laut yang menakjubkan dan arsitektur batu gaya Eropa."
-    },
-    "trend": {
-      "label": "거제 야호!",
-      "source": "리센느 / 원이·미나미 거제 콘텐츠 · 혼돈의 정치 속에서도 … K메모리·K컬처 저력 빛났다새 창 열림 · [2026 가요결산]신곡 밀어낸 옛 노래…가요계 '역주행 경제학'새 창  · 올해 대중음악 10대 뉴스, 1위 등극한 AI 노래·돌아온 K팝 전설…새 · '탈세 논란' 차은우·'성폭행' 남경주, 구설 오른 스타들...2026  · 리센느 원이-미나미 ‘거제 야~호’ [MK포토]새 창 열림",
-      "updatedAt": "2026-12-27T08:12:32.294Z"
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb41-Jv8xsaR7EJNvEF_LNA0CbR88sgfh3_4m1lamFaexPRkEQekixUU8xViV_jWQz-u5XZ-xc3xrNg_Kxv2as6Lprsdy0d75ZhGvBVRrHrP1iCFeEI79tnABEg38X4gy9k33hBl=w800-h600-k-no"
   },
   {
     "theme": "hallyu",
@@ -1202,7 +1144,7 @@
       "zh": "广藏市场",
       "vi": "Chợ Gwangjang",
       "id": "Pasar Gwangjang",
-      "ko": "Gwangjang Market"
+      "ko": "광장시장"
     },
     "address": {
       "en": "88 Changgyeonggung-ro, Jongno-gu, Seoul",
@@ -1233,7 +1175,7 @@
       "zh": "Maple Tree House 梨泰院店",
       "vi": "Maple Tree House Itaewon",
       "id": "Maple Tree House Itaewon",
-      "ko": "Maple Tree House Itaewon"
+      "ko": "메이플트리하우스 이태원"
     },
     "address": {
       "en": "49 Itaewon-ro 27-gil, Yongsan-gu, Seoul",
@@ -1264,7 +1206,7 @@
       "zh": "通仁市场",
       "vi": "Chợ Tongin",
       "id": "Pasar Tongin",
-      "ko": "Tongin Market"
+      "ko": "통인시장"
     },
     "address": {
       "en": "18 Tongin-dong, Jongno-gu, Seoul",
@@ -1295,7 +1237,7 @@
       "zh": "明洞饺子",
       "vi": "Myeongdong Kyoja",
       "id": "Myeongdong Kyoja",
-      "ko": "Myeongdong Kyoja"
+      "ko": "명동교자"
     },
     "address": {
       "en": "29 Myeongdong 10-gil, Jung-gu, Seoul",
@@ -1351,7 +1293,7 @@
       "zh": "SMTOWN COEX Artium",
       "vi": "SMTOWN COEX Artium",
       "id": "SMTOWN COEX Artium",
-      "ko": "SMTOWN COEX Artium"
+      "ko": "SM타운 COEX 아티움"
     },
     "address": {
       "en": "513 Yeongdong-daero, Gangnam-gu, Seoul",
@@ -1382,7 +1324,7 @@
       "zh": "K-STAR ROAD",
       "vi": "K-Star Road",
       "id": "K-Star Road",
-      "ko": "K-Star Road"
+      "ko": "K스타로드"
     },
     "address": {
       "en": "407 Apgujeong-ro, Gangnam-gu, Seoul",
@@ -1413,7 +1355,7 @@
       "zh": "弘大 Playground",
       "vi": "Hongdae Playground",
       "id": "Hongdae Playground",
-      "ko": "Hongdae Playground"
+      "ko": "홍대 놀이터"
     },
     "address": {
       "en": "Hongik University area, Mapo-gu, Seoul",
@@ -1444,7 +1386,7 @@
       "zh": "雪花秀旗舰店",
       "vi": "Cửa hàng flagship Sulwhasoo",
       "id": "Toko Flagship Sulwhasoo",
-      "ko": "Sulwhasoo Flagship Store"
+      "ko": "설화수 플래그십 스토어"
     },
     "address": {
       "en": "18 Dosan-daero 45-gil, Jung-gu, Seoul",
@@ -1500,7 +1442,7 @@
       "zh": "AHC Spa 江南",
       "vi": "AHC Spa Gangnam",
       "id": "AHC Spa Gangnam",
-      "ko": "AHC Spa Gangnam"
+      "ko": "AHC 스파 강남"
     },
     "address": {
       "en": "Teheran-ro, Gangnam-gu, Seoul",
@@ -1531,7 +1473,7 @@
       "zh": "Innisfree 弘大旗舰店",
       "vi": "Innisfree Flagship Hongdae",
       "id": "Innisfree Flagship Hongdae",
-      "ko": "Innisfree Flagship Hongdae"
+      "ko": "이니스프리 플래그십 홍대"
     },
     "address": {
       "en": "Hongdae shopping street, Mapo-gu, Seoul",
@@ -1562,7 +1504,7 @@
       "zh": "景福宫",
       "vi": "Cung Gyeongbokgung",
       "id": "Istana Gyeongbokgung",
-      "ko": "Gyeongbokgung Palace"
+      "ko": "경복궁"
     },
     "address": {
       "en": "161 Sajik-ro, Jongno-gu, Seoul",
@@ -1593,7 +1535,7 @@
       "zh": "北村韩屋村",
       "vi": "Làng Hanok Bukchon",
       "id": "Desa Hanok Bukchon",
-      "ko": "Bukchon Hanok Village"
+      "ko": "북촌한옥마을"
     },
     "address": {
       "en": "Gyedong-gil, Jongno-gu, Seoul",
@@ -1624,7 +1566,7 @@
       "zh": "国立中央博物馆",
       "vi": "Bảo tàng Quốc gia Hàn Quốc",
       "id": "Museum Nasional Korea",
-      "ko": "National Museum of Korea"
+      "ko": "국립중앙박물관"
     },
     "address": {
       "en": "137 Seobinggo-ro, Yongsan-gu, Seoul",
@@ -1655,7 +1597,7 @@
       "zh": "昌德宫",
       "vi": "Cung Changdeokgung",
       "id": "Istana Changdeokgung",
-      "ko": "Changdeokgung Palace"
+      "ko": "창덕궁"
     },
     "address": {
       "en": "99 Yulgok-ro, Jongno-gu, Seoul",
@@ -1686,7 +1628,7 @@
       "zh": "清溪川",
       "vi": "Suối Cheonggyecheon",
       "id": "Aliran Cheonggyecheon",
-      "ko": "Cheonggyecheon Stream"
+      "ko": "청계천"
     },
     "address": {
       "en": "Cheonggyecheon-ro, Jung-gu, Seoul",
@@ -1717,7 +1659,7 @@
       "zh": "南山公园",
       "vi": "Công viên Namsan",
       "id": "Taman Namsan",
-      "ko": "Namsan Park"
+      "ko": "남산공원"
     },
     "address": {
       "en": "231 Samil-daero, Jung-gu, Seoul",
@@ -1748,7 +1690,7 @@
       "zh": "汉江公园 汝矣岛",
       "vi": "Công viên Hangang Yeouido",
       "id": "Taman Hangang Yeouido",
-      "ko": "Hangang Park Yeouido"
+      "ko": "한강공원 여의도"
     },
     "address": {
       "en": "Yeouido Hangang Park, Yeongdeungpo-gu, Seoul",
@@ -1779,7 +1721,7 @@
       "zh": "北汉山国立公园",
       "vi": "Vườn quốc gia Bukhansan",
       "id": "Taman Nasional Bukhansan",
-      "ko": "Bukhansan National Park"
+      "ko": "북한산국립공원"
     },
     "address": {
       "en": "Bukhansan-ro, Seodaemun-gu, Seoul",
@@ -1835,7 +1777,7 @@
       "zh": "札嘎其市场",
       "vi": "Chợ cá Jagalchi",
       "id": "Pasar Ikan Jagalchi",
-      "ko": "Jagalchi Fish Market"
+      "ko": "자갈치시장"
     },
     "address": {
       "en": "52 Jagalchihaean-ro, Jung-gu, Busan",
@@ -1866,7 +1808,7 @@
       "zh": "BIFF广场",
       "vi": "Quảng trường BIFF",
       "id": "Alun-alun BIFF",
-      "ko": "BIFF Square"
+      "ko": "BIFF광장"
     },
     "address": {
       "en": "40 BIFF-gil, Jung-gu, Busan",
@@ -1897,7 +1839,7 @@
       "zh": "国际市场",
       "vi": "Chợ Gukje",
       "id": "Pasar Gukje",
-      "ko": "Gukje Market"
+      "ko": "국제시장"
     },
     "address": {
       "en": "38 Gukje Market-ro, Jung-gu, Busan",
@@ -1928,7 +1870,7 @@
       "zh": "Millak 水边咖啡街",
       "vi": "Phố cafe ven biển Millak",
       "id": "Jalan Kafe Tepi Laut Millak",
-      "ko": "Millak Waterfront Cafe Street"
+      "ko": "밀락변 카페거리"
     },
     "address": {
       "en": "Millak-dong, Suyeong-gu, Busan",
@@ -1959,7 +1901,7 @@
       "zh": "釜山电影中心",
       "vi": "Trung tâm Điện ảnh Busan",
       "id": "Busan Cinema Center",
-      "ko": "Busan Cinema Center"
+      "ko": "부산영화의전당"
     },
     "address": {
       "en": "1467 U-dong, Haeundae-gu, Busan",
@@ -1990,7 +1932,7 @@
       "zh": "海云台 Blueline 公园",
       "vi": "Haeundae Blueline Park",
       "id": "Haeundae Blueline Park",
-      "ko": "Haeundae Blueline Park Beach Train"
+      "ko": "해운대블루라인파크"
     },
     "address": {
       "en": "Haeundae Beach, Busan",
@@ -2021,7 +1963,7 @@
       "zh": "甘川文化村",
       "vi": "Làng văn hóa Gamcheon",
       "id": "Desa Budaya Gamcheon",
-      "ko": "Gamcheon Culture Village"
+      "ko": "감천문화마을"
     },
     "address": {
       "en": "203 Gamnae 2-ro, Saha-gu, Busan",
@@ -2052,7 +1994,7 @@
       "zh": "40台阶文化街",
       "vi": "Phố văn hóa 40 bậc thang",
       "id": "Jalan Budaya 40 Tangga",
-      "ko": "40 Steps Culture Street"
+      "ko": "40계단문화거리"
     },
     "address": {
       "en": "40 Steps area, Jung-gu, Busan",
@@ -2108,7 +2050,7 @@
       "zh": "新世界 Centum 美妆层",
       "vi": "Tầng mỹ phẩm Shinsegae Centum",
       "id": "Lantai Kecantikan Shinsegae Centum",
-      "ko": "Shinsegae Centum City Beauty Floor"
+      "ko": "신세계센텀시티 뷰티플로어"
     },
     "address": {
       "en": "Shinsegae Centum City, Haeundae-gu, Busan",
@@ -2139,7 +2081,7 @@
       "zh": "Olive Young 南浦",
       "vi": "Olive Young Nampo",
       "id": "Olive Young Nampo",
-      "ko": "Olive Young Nampo"
+      "ko": "올리브영 남포"
     },
     "address": {
       "en": "Nampo-dong, Jung-gu, Busan",
@@ -2170,7 +2112,7 @@
       "zh": "ClubD Oasis Spa 海云台",
       "vi": "ClubD Oasis Spa Haeundae",
       "id": "ClubD Oasis Spa Haeundae",
-      "ko": "ClubD Oasis Spa Haeundae"
+      "ko": "클럽D 오아시스 스파 해운대"
     },
     "address": {
       "en": "Haeundae-ro, Haeundae-gu, Busan",
@@ -2201,7 +2143,7 @@
       "zh": "梵鱼寺",
       "vi": "Chùa Beomeosa",
       "id": "Kuil Beomeosa",
-      "ko": "Beomeosa Temple"
+      "ko": "범어사"
     },
     "address": {
       "en": "546 Cheongnyong-dong, Geumjeong-gu, Busan",
@@ -2232,7 +2174,7 @@
       "zh": "海东龙宫寺",
       "vi": "Chùa Haedong Yonggungsa",
       "id": "Kuil Haedong Yonggungsa",
-      "ko": "Haedong Yonggungsa Temple"
+      "ko": "해동용궁사"
     },
     "address": {
       "en": "86 Yonggung-gil, Gijang-eup, Busan",
@@ -2263,7 +2205,7 @@
       "zh": "甘川文化村博物馆巷",
       "vi": "Hẻm bảo tàng Gamcheon",
       "id": "Gang Museum Gamcheon",
-      "ko": "Gamcheon Culture Village Museum Alley"
+      "ko": "감천문화마을 미술관 골목"
     },
     "address": {
       "en": "Gamcheon-dong, Saha-gu, Busan",
@@ -2294,7 +2236,7 @@
       "zh": "釜山近代历史馆",
       "vi": "Bảo tàng Lịch sử Hiện đại Busan",
       "id": "Museum Sejarah Modern Busan",
-      "ko": "Busan Modern History Museum"
+      "ko": "부산근대역사관"
     },
     "address": {
       "en": "104 Sinseon-ro, Yeongdo-gu, Busan",
@@ -2325,7 +2267,7 @@
       "zh": "海云台海水浴场",
       "vi": "Bãi biển Haeundae",
       "id": "Pantai Haeundae",
-      "ko": "Haeundae Beach"
+      "ko": "해운대해수욕장"
     },
     "address": {
       "en": "264 Haeundaehaebyeon-ro, Haeundae-gu, Busan",
@@ -2356,7 +2298,7 @@
       "zh": "太宗台",
       "vi": "Công viên Taejongdae",
       "id": "Taman Taejongdae",
-      "ko": "Taejongdae Resort Park"
+      "ko": "태종대"
     },
     "address": {
       "en": "24 Jeonmang-ro, Yeongdo-gu, Busan",
@@ -2387,7 +2329,7 @@
       "zh": "冬柏岛",
       "vi": "Đảo Dongbaekseom",
       "id": "Pulau Dongbaekseom",
-      "ko": "Dongbaekseom Island"
+      "ko": "동백섬"
     },
     "address": {
       "en": "Dongbaek-ro, Haeundae-gu, Busan",
@@ -2444,7 +2386,7 @@
       "zh": "东门市场",
       "vi": "Chợ Dongmun",
       "id": "Pasar Dongmun",
-      "ko": "Dongmun Market"
+      "ko": "동문시장"
     },
     "address": {
       "en": "20 Gwandeok-ro, Jeju-si",
@@ -2475,7 +2417,7 @@
       "zh": "黑猪街",
       "vi": "Phố thịt heo đen",
       "id": "Jalan Daging Babi Hitam",
-      "ko": "Black Pork Street"
+      "ko": "흑돼지거리"
     },
     "address": {
       "en": "Geonip-dong, Jeju-si",
@@ -2506,7 +2448,7 @@
       "zh": "西归浦每日偶来市场",
       "vi": "Chợ Maeil Olle Seogwipo",
       "id": "Pasar Maeil Olle Seogwipo",
-      "ko": "Seogwipo Maeil Olle Market"
+      "ko": "서귀포매일올레시장"
     },
     "address": {
       "en": "Seogwipo-si, Jeju",
@@ -2538,7 +2480,7 @@
       "zh": "涯月翰林海岸咖啡街",
       "vi": "Phố cafe ven biển Aewol Handam",
       "id": "Jalan Kafe Pesisir Aewol Handam",
-      "ko": "Aewol Handam Coastal Cafe Street"
+      "ko": "애월 한담 해안 카페거리"
     },
     "address": {
       "en": "Aewol-eup, Jeju-si",
@@ -2569,7 +2511,7 @@
       "zh": "Camellia Hill",
       "vi": "Camellia Hill",
       "id": "Camellia Hill",
-      "ko": "Camellia Hill"
+      "ko": "카멜리아힐"
     },
     "address": {
       "en": "166 Byeongak-ro, Jeju-si",
@@ -2601,7 +2543,7 @@
       "zh": "涯月彩虹海岸路",
       "vi": "Đường ven biển Rainbow Aewol",
       "id": "Jalan Pesisir Rainbow Aewol",
-      "ko": "Aewol Rainbow Coastal Road"
+      "ko": "애월 무지개 해안도로"
     },
     "address": {
       "en": "Aewol-eup, Jeju-si",
@@ -2632,7 +2574,7 @@
       "zh": "Spirited Garden",
       "vi": "Spirited Garden",
       "id": "Spirited Garden",
-      "ko": "Spirited Garden"
+      "ko": "스피릿 가든"
     },
     "address": {
       "en": "645 Seogwang-ro, Jeju-si",
@@ -2664,7 +2606,7 @@
       "zh": "涉地可支",
       "vi": "Seopjikoji",
       "id": "Seopjikoji",
-      "ko": "Seopjikoji"
+      "ko": "섭지코지"
     },
     "address": {
       "en": "Seopjikoji, Seogwipo-si",
@@ -2695,7 +2637,7 @@
       "zh": "Innisfree 济州 House",
       "vi": "Innisfree Jeju House",
       "id": "Innisfree Jeju House",
-      "ko": "Innisfree Jeju House"
+      "ko": "이니스프리 제주하우스"
     },
     "address": {
       "en": "1235 Seogwang-ro, Jeju-si",
@@ -2726,7 +2668,7 @@
       "zh": "Osulloc 茶博物馆",
       "vi": "Bảo tàng Trà Osulloc",
       "id": "Museum Teh Osulloc",
-      "ko": "Osulloc Tea Museum"
+      "ko": "오설록티뮤지엄"
     },
     "address": {
       "en": "Andeok-myeon, Jeju-si",
@@ -2757,7 +2699,7 @@
       "zh": "山房山 碳酸温泉",
       "vi": "Suối nước nóng Sanbangsan",
       "id": "Pemandian Air Panas Sanbangsan",
-      "ko": "Sanbangsan Carbonated Hot Spring"
+      "ko": "산방산탄산온천"
     },
     "address": {
       "en": "Sanbangsan-ro, Seogwipo-si",
@@ -2788,7 +2730,7 @@
       "zh": "Camellia Hill Spa Garden",
       "vi": "Camellia Hill Spa Garden",
       "id": "Camellia Hill Spa Garden",
-      "ko": "Camellia Hill Spa Garden"
+      "ko": "카멜리아힐 스파 가든"
     },
     "address": {
       "en": "166 Byeongak-ro, Jeju-si",
@@ -2820,7 +2762,7 @@
       "zh": "济州民俗村",
       "vi": "Làng dân gian Jeju",
       "id": "Desa Rakyat Jeju",
-      "ko": "Jeju Folk Village"
+      "ko": "제주민속촌"
     },
     "address": {
       "en": "Pyoseon-ri, Seogwipo-si",
@@ -2851,7 +2793,7 @@
       "zh": "海女博物馆",
       "vi": "Bảo tàng Haenyeo",
       "id": "Museum Haenyeo",
-      "ko": "Haenyeo Museum"
+      "ko": "해녀박물관"
     },
     "address": {
       "en": "Haenyeo-ro, Jeju-si",
@@ -2883,7 +2825,7 @@
       "zh": "城山日出峰",
       "vi": "Seongsan Ilchulbong",
       "id": "Seongsan Ilchulbong",
-      "ko": "Seongsan Ilchulbong"
+      "ko": "성산일출봉"
     },
     "address": {
       "en": "Seongsan-ri, Seogwipo-si",
@@ -2914,7 +2856,7 @@
       "zh": "龙头岩",
       "vi": "Đá Yongduam",
       "id": "Batu Yongduam",
-      "ko": "Yongduam Rock"
+      "ko": "용두암"
     },
     "address": {
       "en": "Yongdam-ro, Jeju-si",
@@ -2945,7 +2887,7 @@
       "zh": "汉拿山国立公园",
       "vi": "Vườn quốc gia Hallasan",
       "id": "Taman Nasional Hallasan",
-      "ko": "Hallasan National Park"
+      "ko": "한라산국립공원"
     },
     "address": {
       "en": "Hallasan-ro, Jeju-si",
@@ -3002,7 +2944,7 @@
       "zh": "万丈窟",
       "vi": "Hang Manjanggul",
       "id": "Gua Manjanggul",
-      "ko": "Manjanggul Cave"
+      "ko": "만장굴"
     },
     "address": {
       "en": "Gujwa-eup, Jeju-si",
@@ -3033,7 +2975,7 @@
       "zh": "天地渊瀑布",
       "vi": "Thác Cheonjiyeon",
       "id": "Air Terjun Cheonjiyeon",
-      "ko": "Cheonjiyeon Waterfall"
+      "ko": "천지연폭포"
     },
     "address": {
       "en": "Cheonji-dong, Seogwipo-si",
@@ -3064,7 +3006,7 @@
       "zh": "西归浦 Olle 步道",
       "vi": "Đoạn Olle Seogwipo",
       "id": "Jalur Olle Seogwipo",
-      "ko": "Seogwipo Olle Trail Section"
+      "ko": "서귀포 올레길"
     },
     "address": {
       "en": "Seogwipo Olle, Seogwipo-si",
@@ -3113,7 +3055,7 @@
       "zh": "水原排骨街",
       "vi": "Phố galbi Suwon",
       "id": "Jalan Galbi Suwon",
-      "ko": "Suwon Galbi Street"
+      "ko": "수원갈비거리"
     },
     "address": {
       "en": "Paldal-gu, Suwon",
@@ -3144,7 +3086,7 @@
       "zh": "坡州长湍大豆村",
       "vi": "Làng đậu nành Jangdan Paju",
       "id": "Desa Kedelai Jangdan Paju",
-      "ko": "Paju Jangdan Soybean Village"
+      "ko": "파주 장단콩마을"
     },
     "address": {
       "en": "Jangdan-myeon, Paju",
@@ -3175,7 +3117,7 @@
       "zh": "加平辣炒鸡街",
       "vi": "Phố dakgalbi Gapyeong",
       "id": "Jalan Dakgalbi Gapyeong",
-      "ko": "Gapyeong Dakgalbi Street"
+      "ko": "가평닭갈비거리"
     },
     "address": {
       "en": "Gapyeong-eup, Gapyeong",
@@ -3206,7 +3148,7 @@
       "zh": "利川米文化馆",
       "vi": "Trung tâm Văn hóa Gạo Icheon",
       "id": "Pusat Budaya Beras Icheon",
-      "ko": "Icheon Rice Cultural Center"
+      "ko": "이천쌀문화관"
     },
     "address": {
       "en": "Icheon-si, Gyeonggi",
@@ -3237,7 +3179,7 @@
       "zh": "韩国民俗村",
       "vi": "Làng Dân gian Hàn Quốc",
       "id": "Desa Rakyat Korea",
-      "ko": "Korean Folk Village"
+      "ko": "한국민속촌"
     },
     "address": {
       "en": "90 Minsokchon-ro, Yongin",
@@ -3268,7 +3210,7 @@
       "zh": "爱宝乐园",
       "vi": "Công viên Everland",
       "id": "Taman Everland",
-      "ko": "Everland Theme Park"
+      "ko": "에버랜드"
     },
     "address": {
       "en": "199 Everland-ro, Yongin",
@@ -3299,7 +3241,7 @@
       "zh": "Heyri 艺术村",
       "vi": "Thung lũng nghệ thuật Heyri",
       "id": "Lembah Seni Heyri",
-      "ko": "Heyri Art Valley"
+      "ko": "헤이리예술마을"
     },
     "address": {
       "en": "Heyri-ro, Paju",
@@ -3330,7 +3272,7 @@
       "zh": "小法国",
       "vi": "Petite France",
       "id": "Petite France",
-      "ko": "Petite France"
+      "ko": "쁘띠프랑스"
     },
     "address": {
       "en": "1063 Hoban-ro, Gapyeong",
@@ -3361,7 +3303,7 @@
       "zh": "爱茉莉太平洋 Beauty Park",
       "vi": "Amore Pacific Beauty Park",
       "id": "Amore Pacific Beauty Park",
-      "ko": "Amore Pacific Beauty Park"
+      "ko": "아모레퍼시픽 뷰티파크"
     },
     "address": {
       "en": "Yongin-si, Gyeonggi",
@@ -3393,7 +3335,7 @@
       "zh": "Olive Young 水原站",
       "vi": "Olive Young Ga Suwon",
       "id": "Olive Young Stasiun Suwon",
-      "ko": "Olive Young Suwon Station"
+      "ko": "올리브영 수원역"
     },
     "address": {
       "en": "Paldal-gu, Suwon",
@@ -3424,7 +3366,7 @@
       "zh": "利川陶瓷 Spa 体验",
       "vi": "Trải nghiệm Spa Gốm Icheon",
       "id": "Pengalaman Spa Keramik Icheon",
-      "ko": "Icheon Ceramics Spa Experience"
+      "ko": "이천도자기 스파 체험"
     },
     "address": {
       "en": "Icheon-si, Gyeonggi",
@@ -3455,7 +3397,7 @@
       "zh": "坡州奥特莱斯美妆区",
       "vi": "Khu mỹ phẩm Outlet Paju",
       "id": "Distrik Kecantikan Outlet Paju",
-      "ko": "Paju Outlet Beauty District"
+      "ko": "파주아울렛 뷰티거리"
     },
     "address": {
       "en": "Paju-si, Gyeonggi",
@@ -3487,7 +3429,7 @@
       "zh": "水原华城",
       "vi": "Pháo đài Hwaseong Suwon",
       "id": "Benteng Hwaseong Suwon",
-      "ko": "Suwon Hwaseong Fortress"
+      "ko": "수원화성"
     },
     "address": {
       "en": "910 Jeongjo-ro, Paldal-gu, Suwon",
@@ -3518,7 +3460,7 @@
       "zh": "龙仁民俗村 演出",
       "vi": "Biểu diễn Làng Dân gian Yongin",
       "id": "Pertunjukan Desa Rakyat Yongin",
-      "ko": "Yongin Korean Folk Village Performances"
+      "ko": "한국민속촌 용인 공연"
     },
     "address": {
       "en": "90 Minsokchon-ro, Yongin",
@@ -3549,7 +3491,7 @@
       "zh": "利川陶瓷村",
       "vi": "Làng Gốm Icheon",
       "id": "Desa Keramik Icheon",
-      "ko": "Icheon Ceramics Village"
+      "ko": "이천도자기마을"
     },
     "address": {
       "en": "Sindun-myeon, Icheon",
@@ -3581,7 +3523,7 @@
       "zh": "临津阁和平公园",
       "vi": "Công viên Hòa bình Imjingak",
       "id": "Taman Perdamaian Imjingak",
-      "ko": "Imjingak Peace Park"
+      "ko": "임진각평화누리"
     },
     "address": {
       "en": "Imjingak-ro, Paju",
@@ -3612,7 +3554,7 @@
       "zh": "南怡岛",
       "vi": "Đảo Nami",
       "id": "Pulau Nami",
-      "ko": "Nami Island"
+      "ko": "남이섬"
     },
     "address": {
       "en": "1 Namisum-gil, Gapyeong",
@@ -3643,7 +3585,7 @@
       "zh": "晨静树木园",
       "vi": "Vườn Morning Calm",
       "id": "Garden of Morning Calm",
-      "ko": "Garden of Morning Calm"
+      "ko": "아침고요수목원"
     },
     "address": {
       "en": "432 Sumogwon-ro, Gapyeong",
@@ -3674,7 +3616,7 @@
       "zh": "清平湖",
       "vi": "Hồ Cheongpyeong",
       "id": "Danau Cheongpyeong",
-      "ko": "Cheongpyeong Lake"
+      "ko": "청평호"
     },
     "address": {
       "en": "Cheongpyeong-myeon, Gapyeong",
@@ -3705,7 +3647,7 @@
       "zh": "爱宝乐园玫瑰园",
       "vi": "Vườn hồng Everland",
       "id": "Taman Mawar Everland",
-      "ko": "Everland Rose Garden"
+      "ko": "에버랜드 장미원"
     },
     "address": {
       "en": "199 Everland-ro, Yongin",
@@ -3736,7 +3678,7 @@
       "zh": "江陵草堂纯豆腐村",
       "vi": "Làng soondubu Chodang Gangneung",
       "id": "Desa Soondubu Chodang Gangneung",
-      "ko": "Gangneung Chodang Soondubu Village"
+      "ko": "강릉초당순두부마을"
     },
     "address": {
       "en": "Chodang-dong, Gangneung",
@@ -3767,7 +3709,7 @@
       "zh": "春川辣炒鸡街",
       "vi": "Phố dakgalbi Chuncheon",
       "id": "Jalan Dakgalbi Chuncheon",
-      "ko": "Chuncheon Dakgalbi Street"
+      "ko": "춘천닭갈비거리"
     },
     "address": {
       "en": "Myeongdong-gil, Chuncheon",
@@ -3798,7 +3740,7 @@
       "zh": "束草 Abai 纯豆腐村",
       "vi": "Làng sundubu Abai Sokcho",
       "id": "Desa Sundubu Abai Sokcho",
-      "ko": "Sokcho Abai Sundubu Village"
+      "ko": "속초아바이순두부마을"
     },
     "address": {
       "en": "Abai Village, Sokcho",
@@ -3829,7 +3771,7 @@
       "zh": "平昌韩牛市集",
       "vi": "Chợ hanwoo Pyeongchang",
       "id": "Pasar Hanwoo Pyeongchang",
-      "ko": "Pyeongchang Hanwoo Market"
+      "ko": "평창한우시장"
     },
     "address": {
       "en": "Pyeongchang-eup, Pyeongchang",
@@ -3860,7 +3802,7 @@
       "zh": "BTS 公交站 马房浦",
       "vi": "Trạm xe buýt BTS Maengbang",
       "id": "Halte Bus BTS Maengbang",
-      "ko": "BTS Bus Stop Maengbang Beach"
+      "ko": "망상해변 BTS 버스정류장"
     },
     "address": {
       "en": "Maengbang Beach, Gangneung",
@@ -3891,7 +3833,7 @@
       "zh": "注文津防波堤",
       "vi": "Đê chắn sóng Jumunjin",
       "id": "Pemecah Gelombang Jumunjin",
-      "ko": "Jumunjin Beach Breakwater"
+      "ko": "주문진방파제"
     },
     "address": {
       "en": "Jumunjin, Gangneung",
@@ -3922,7 +3864,7 @@
       "zh": "安木咖啡街",
       "vi": "Phố cafe Anmok",
       "id": "Jalan Kafe Anmok",
-      "ko": "Anmok Coffee Street"
+      "ko": "안목해변 커피거리"
     },
     "address": {
       "en": "Anmok-dong, Gangneung",
@@ -3953,7 +3895,7 @@
       "zh": "Alpensia 度假村",
       "vi": "Alpensia Resort",
       "id": "Alpensia Resort",
-      "ko": "Alpensia Resort"
+      "ko": "알펜시아리조트"
     },
     "address": {
       "en": "325 Solbong-ro, Pyeongchang",
@@ -3984,7 +3926,7 @@
       "zh": "O2 Resort Spa 平昌",
       "vi": "O2 Resort Spa Pyeongchang",
       "id": "O2 Resort Spa Pyeongchang",
-      "ko": "O2 Resort Spa Pyeongchang"
+      "ko": "O2리조트스파 평창"
     },
     "address": {
       "en": "O2 Valley, Pyeongchang",
@@ -4015,7 +3957,7 @@
       "zh": "安木 Spa 街",
       "vi": "Phố spa Anmok",
       "id": "Jalan Spa Anmok",
-      "ko": "Anmok Spa Street"
+      "ko": "안목 스파거리"
     },
     "address": {
       "en": "Anmok-dong, Gangneung",
@@ -4046,7 +3988,7 @@
       "zh": "春川美妆街",
       "vi": "Phố mỹ phẩm Chuncheon",
       "id": "Jalan Kecantikan Chuncheon",
-      "ko": "Chuncheon Beauty Street"
+      "ko": "춘천 뷰티거리"
     },
     "address": {
       "en": "Jungang-ro, Chuncheon",
@@ -4077,7 +4019,7 @@
       "zh": "雪岳山 温泉 Spa",
       "vi": "Spa suối nóng Seoraksan",
       "id": "Spa Pemandian Seoraksan",
-      "ko": "Seoraksan Hot Springs Spa"
+      "ko": "설악산 온천 스파"
     },
     "address": {
       "en": "Seoraksan-ro, Sokcho",
@@ -4108,7 +4050,7 @@
       "zh": "乌竹轩",
       "vi": "Nhà Ojukheon",
       "id": "Rumah Ojukheon",
-      "ko": "Ojukheon House"
+      "ko": "오죽헌"
     },
     "address": {
       "en": "24 Yulgok-ro, Gangneung",
@@ -4139,7 +4081,7 @@
       "zh": "船桥庄",
       "vi": "Nhà Seongyojang",
       "id": "Rumah Seongyojang",
-      "ko": "Seongyojang House"
+      "ko": "선교장"
     },
     "address": {
       "en": "Gangneung-si, Gangwon",
@@ -4170,7 +4112,7 @@
       "zh": "春川木偶剧场",
       "vi": "Nhà hát múa rối Chuncheon",
       "id": "Teater Boneka Chuncheon",
-      "ko": "Chuncheon Puppet Theater"
+      "ko": "춘천인형극단"
     },
     "address": {
       "en": "Jungang-ro, Chuncheon",
@@ -4201,7 +4143,7 @@
       "zh": "洛山寺",
       "vi": "Chùa Naksansa",
       "id": "Kuil Naksansa",
-      "ko": "Naksansa Temple"
+      "ko": "낙산사"
     },
     "address": {
       "en": "100 Naksansa-ro, Yangyang",
@@ -4232,7 +4174,7 @@
       "zh": "雪岳山国立公园",
       "vi": "Vườn quốc gia Seoraksan",
       "id": "Taman Nasional Seoraksan",
-      "ko": "Seoraksan National Park"
+      "ko": "설악산국립공원"
     },
     "address": {
       "en": "Seoraksan-ro, Sokcho",
@@ -4280,7 +4222,7 @@
       "zh": "五台山国立公园",
       "vi": "Vườn quốc gia Odaesan",
       "id": "Taman Nasional Odaesan",
-      "ko": "Odaesan National Park"
+      "ko": "오대산국립공원"
     },
     "address": {
       "en": "Jinbu-myeon, Pyeongchang",
@@ -4311,7 +4253,7 @@
       "zh": "镜浦海水浴场",
       "vi": "Bãi biển Gyeongpo",
       "id": "Pantai Gyeongpo",
-      "ko": "Gyeongpo Beach"
+      "ko": "경포해수욕장"
     },
     "address": {
       "en": "Gyeongpo-ro, Gangneung",
@@ -4342,7 +4284,7 @@
       "zh": "大关岭羊牧场",
       "vi": "Trang trại cừu Daegwallyeong",
       "id": "Peternakan Domba Daegwallyeong",
-      "ko": "Daegwallyeong Sheep Farm"
+      "ko": "대관령양떼목장"
     },
     "address": {
       "en": "Daegwallyeong-myeon, Pyeongchang",
@@ -4373,7 +4315,7 @@
       "zh": "安东炖鸡街",
       "vi": "Phố jjimdak Andong",
       "id": "Jalan Jjimdak Andong",
-      "ko": "Andong Jjimdak Alley"
+      "ko": "안동찜닭골목"
     },
     "address": {
       "en": "Andong Old Market, Andong",
@@ -4404,7 +4346,7 @@
       "zh": "庆州黄南面包街",
       "vi": "Phố bánh Hwangnam Gyeongju",
       "id": "Jalan Roti Hwangnam Gyeongju",
-      "ko": "Gyeongju Hwangnam Bread Street"
+      "ko": "경주 황남빵거리"
     },
     "address": {
       "en": "Hwangnam-dong, Gyeongju",
@@ -4435,7 +4377,7 @@
       "zh": "竹岛市场",
       "vi": "Chợ Jukdo Pohang",
       "id": "Pasar Jukdo Pohang",
-      "ko": "Jukdo Market Pohang"
+      "ko": "포항 죽도시장"
     },
     "address": {
       "en": "Jukdo-dong, Pohang",
@@ -4466,7 +4408,7 @@
       "zh": "庆州传统酒街",
       "vi": "Phố rượu truyền thống Gyeongju",
       "id": "Jalan Minuman Tradisional Gyeongju",
-      "ko": "Gyeongju Traditional Liquor Street"
+      "ko": "경주 전통주거리"
     },
     "address": {
       "en": "Gyeongju-si, Gyeongbuk",
@@ -4498,7 +4440,7 @@
       "zh": "河回面具节会场",
       "vi": "Sân lễ hội mặt nạ Hahoe",
       "id": "Lokasi Festival Topeng Hahoe",
-      "ko": "Andong Hahoe Mask Festival Site"
+      "ko": "안동국제탈춤페스티벌"
     },
     "address": {
       "en": "Hahoe Folk Village, Andong",
@@ -4529,7 +4471,7 @@
       "zh": "佛国寺 韩剧取景地",
       "vi": "Khu quay phim Bulguksa",
       "id": "Lokasi Syuting Bulguksa",
-      "ko": "Bulguksa Drama Filming Grounds"
+      "ko": "불국사 드라마 촬영지"
     },
     "address": {
       "en": "Bulguksa-ro, Gyeongju",
@@ -4560,7 +4502,7 @@
       "zh": "善德女王取景村",
       "vi": "Làng quay phim Queen Seondeok",
       "id": "Desa Syuting Queen Seondeok",
-      "ko": "Queen Seondeok Filming Village"
+      "ko": "선덕여왕 촬영마을"
     },
     "address": {
       "en": "Gyeongju-si, Gyeongbuk",
@@ -4579,37 +4521,6 @@
     "imageUrl": "https://ldb-phinf.pstatic.net/20230728_168/1690521790502Fr9Qa_JPEG/143.jpg"
   },
   {
-    "theme": "hallyu",
-    "region": {
-      "province": "gyeongbuk",
-      "city": "andong"
-    },
-    "rating": 4.4,
-    "name": {
-      "en": "Andong International Maskdance Festival",
-      "ja": "安東国際マスクダンスフェスティバル",
-      "zh": "安东国际面具舞节",
-      "vi": "Lễ hội múa mặt nạ quốc tế Andong",
-      "id": "Festival Tarian Topeng Internasional Andong",
-      "ko": "Andong International Maskdance Festival"
-    },
-    "address": {
-      "en": "Andong-si, Gyeongbuk",
-      "ja": "安東市",
-      "zh": "安东市",
-      "vi": "Andong-si, Gyeongbuk",
-      "id": "Andong-si, Gyeongbuk"
-    },
-    "description": {
-      "en": "Global folk performance festival drawing artists and K-culture tourists to Andong.",
-      "ja": "世界の民俗芸能が集うKカルチャー観光イベント。",
-      "zh": "汇聚全球民间表演的艺术与 K-culture 旅游盛会。",
-      "vi": "Lễ hội biểu diễn dân gian toàn cầu thu hút nghệ sĩ và du khách K-culture đến Andong.",
-      "id": "Festival pertunjukan rakyat global menarik artis dan turis K-culture ke Andong."
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20160429_22/1461898375409jqbfQ_JPEG/25.jpg"
-  },
-  {
     "theme": "k-beauty",
     "region": {
       "province": "gyeongbuk",
@@ -4622,7 +4533,7 @@
       "zh": "庆州希尔顿 Spa",
       "vi": "Spa Hilton Gyeongju",
       "id": "Spa Hilton Gyeongju",
-      "ko": "Gyeongju Spa Hilton"
+      "ko": "경주힐튼호텔 스파"
     },
     "address": {
       "en": "644 Sinpyeong-dong, Gyeongju",
@@ -4653,7 +4564,7 @@
       "zh": "安东韩纸美容工坊",
       "vi": "Xưởng làm đẹp giấy Hanji Andong",
       "id": "Workshop Kecantikan Hanji Andong",
-      "ko": "Andong Hanji Beauty Workshop"
+      "ko": "안동 한지 뷰티 공방"
     },
     "address": {
       "en": "Andong Hanji Theme Park, Andong",
@@ -4684,7 +4595,7 @@
       "zh": "浦项 Spa Valley",
       "vi": "Pohang Spa Valley",
       "id": "Pohang Spa Valley",
-      "ko": "Pohang Spa Valley"
+      "ko": "포항 스파밸리"
     },
     "address": {
       "en": "Pohang-si, Gyeongbuk",
@@ -4715,7 +4626,7 @@
       "zh": "庆州韩方美容",
       "vi": "Làm đẹp y học cổ truyền Gyeongju",
       "id": "Kecantikan Pengobatan Oriental Gyeongju",
-      "ko": "Gyeongju Oriental Medicine Beauty"
+      "ko": "경주 한방 뷰티"
     },
     "address": {
       "en": "Gyeongju-si, Gyeongbuk",
@@ -4772,7 +4683,7 @@
       "zh": "佛国寺",
       "vi": "Chùa Bulguksa",
       "id": "Kuil Bulguksa",
-      "ko": "Bulguksa Temple"
+      "ko": "불국사"
     },
     "address": {
       "en": "385 Bulguksa-ro, Gyeongju",
@@ -4803,7 +4714,7 @@
       "zh": "石窟庵",
       "vi": "Hang Seokguram",
       "id": "Gua Seokguram",
-      "ko": "Seokguram Grotto"
+      "ko": "석굴암"
     },
     "address": {
       "en": "874-1 Bulguksa-ro, Gyeongju",
@@ -4835,7 +4746,7 @@
       "zh": "良洞民俗村",
       "vi": "Làng dân gian Yangdong",
       "id": "Desa Rakyat Yangdong",
-      "ko": "Yangdong Folk Village"
+      "ko": "양동마을"
     },
     "address": {
       "en": "Yangdong-myeon, Gyeongju",
@@ -4867,7 +4778,7 @@
       "zh": "普门湖度假村",
       "vi": "Khu nghỉ dưỡng hồ Bomun",
       "id": "Resort Danau Bomun",
-      "ko": "Bomun Lake Resort"
+      "ko": "보문관광단지"
     },
     "address": {
       "en": "544 Bomun-ro, Gyeongju",
@@ -4898,7 +4809,7 @@
       "zh": "瞻星台",
       "vi": "Đài thiên văn Cheomseongdae",
       "id": "Observatorium Cheomseongdae",
-      "ko": "Cheomseongdae Observatory"
+      "ko": "첨성대"
     },
     "address": {
       "en": "839-1 Inwang-dong, Gyeongju",
@@ -4960,7 +4871,7 @@
       "zh": "周王山国立公园",
       "vi": "Vườn quốc gia Juwangsan",
       "id": "Taman Nasional Juwangsan",
-      "ko": "Juwangsan National Park"
+      "ko": "주왕산국립공원"
     },
     "address": {
       "en": "Juwangsan-ro, Cheongsong",
@@ -4992,7 +4903,7 @@
       "zh": "全州拌饭街",
       "vi": "Phố Bibimbap Jeonju",
       "id": "Jalan Bibimbap Jeonju",
-      "ko": "Jeonju Bibimbap Street"
+      "ko": "전주비빔밥거리"
     },
     "address": {
       "en": "Gyeonggijeon-gil, Wansan-gu, Jeonju",
@@ -5024,7 +4935,7 @@
       "zh": "全州南部市场",
       "vi": "Chợ Nambu Jeonju",
       "id": "Pasar Nambu Jeonju",
-      "ko": "Jeonju Nambu Market"
+      "ko": "전주 남부시장"
     },
     "address": {
       "en": "Nambu Market, Jeonju",
@@ -5055,7 +4966,7 @@
       "zh": "全州豆芽汤饭街",
       "vi": "Phố kongnamul gukbap Jeonju",
       "id": "Jalan Kongnamul Gukbap Jeonju",
-      "ko": "Jeonju Kongnamul Gukbap Alley"
+      "ko": "전주 콩나물국밥골목"
     },
     "address": {
       "en": "Jeonju-si, Jeonbuk",
@@ -5086,7 +4997,7 @@
       "zh": "全州马格利 Town",
       "vi": "Jeonju Makgeolli Town",
       "id": "Jeonju Makgeolli Town",
-      "ko": "Jeonju Makgeolli Town"
+      "ko": "전주막걸리타운"
     },
     "address": {
       "en": "Hanok Village area, Jeonju",
@@ -5117,7 +5028,7 @@
       "zh": "全州电影街",
       "vi": "Phố phim Jeonju",
       "id": "Jalan Film Jeonju",
-      "ko": "Jeonju Film Commission Street"
+      "ko": "전주 영화거리"
     },
     "address": {
       "en": "Film Street, Jeonju",
@@ -5148,7 +5059,7 @@
       "zh": "庆基殿 韩剧取景地",
       "vi": "Địa điểm quay phim Gyeonggijeon",
       "id": "Lokasi Syuting Gyeonggijeon",
-      "ko": "Gyeonggijeon Shrine Drama Site"
+      "ko": "경기전 드라마 촬영지"
     },
     "address": {
       "en": "Gyeonggijeon-gil, Jeonju",
@@ -5180,7 +5091,7 @@
       "zh": "全州韩屋村 韩剧巷",
       "vi": "Hẻm drama Hanok Jeonju",
       "id": "Gang Drama Hanok Jeonju",
-      "ko": "Jeonju Hanok Village Drama Alley"
+      "ko": "전주한옥마을 드라마골목"
     },
     "address": {
       "en": "Gyodong Hanok Village, Jeonju",
@@ -5211,7 +5122,7 @@
       "zh": "Jaman 壁画村",
       "vi": "Làng bích họa Jaman",
       "id": "Desa Mural Jaman",
-      "ko": "Jaman Mural Village"
+      "ko": "자만벽화마을"
     },
     "address": {
       "en": "Jaman-dong, Jeonju",
@@ -5242,7 +5153,7 @@
       "zh": "全州韩方博物馆",
       "vi": "Bảo tàng Y học Cổ truyền Jeonju",
       "id": "Museum Pengobatan Oriental Jeonju",
-      "ko": "Jeonju Oriental Medicine Museum"
+      "ko": "전주한방박물관"
     },
     "address": {
       "en": "Jeonju-si, Jeonbuk",
@@ -5273,7 +5184,7 @@
       "zh": "全州韩纸化妆品工坊",
       "vi": "Xưởng mỹ phẩm giấy Hanji Jeonju",
       "id": "Workshop Kosmetik Hanji Jeonju",
-      "ko": "Jeonju Hanji Cosmetic Workshop"
+      "ko": "전주 한지 화장품 공방"
     },
     "address": {
       "en": "Hanok Village, Jeonju",
@@ -5305,7 +5216,7 @@
       "zh": "德津公园 Spa 区",
       "vi": "Khu spa Công viên Deokjin",
       "id": "Distrik Spa Taman Deokjin",
-      "ko": "Deokjin Park Spa District"
+      "ko": "덕진공원 스파거리"
     },
     "address": {
       "en": "Deokjin-gu, Jeonju",
@@ -5336,7 +5247,7 @@
       "zh": "Olive Young 全州",
       "vi": "Olive Young Jeonju",
       "id": "Olive Young Jeonju",
-      "ko": "Olive Young Jeonju"
+      "ko": "올리브영 전주"
     },
     "address": {
       "en": "Jeonju-si, Jeonbuk",
@@ -5368,7 +5279,7 @@
       "zh": "全州韩屋村",
       "vi": "Làng Hanok Jeonju",
       "id": "Desa Hanok Jeonju",
-      "ko": "Jeonju Hanok Village"
+      "ko": "전주한옥마을"
     },
     "address": {
       "en": "99 Girin-daero, Wansan-gu, Jeonju",
@@ -5399,7 +5310,7 @@
       "zh": "庆基殿",
       "vi": "Đền thờ Gyeonggijeon",
       "id": "Kuil Gyeonggijeon",
-      "ko": "Gyeonggijeon Shrine"
+      "ko": "경기전"
     },
     "address": {
       "en": "Gyeonggijeon-gil, Jeonju",
@@ -5430,7 +5341,7 @@
       "zh": "全州传统酒博物馆",
       "vi": "Bảo tàng Rượu Truyền thống Jeonju",
       "id": "Museum Minuman Tradisional Jeonju",
-      "ko": "Jeonju Traditional Wine Museum"
+      "ko": "전주전통술박물관"
     },
     "address": {
       "en": "Jeonju-si, Jeonbuk",
@@ -5461,7 +5372,7 @@
       "zh": "全州史库",
       "vi": "Lưu trữ Sago Jeonju",
       "id": "Arsip Sago Jeonju",
-      "ko": "Jeonju Sago Archives"
+      "ko": "전주 사고"
     },
     "address": {
       "en": "Jeonju-si, Jeonbuk",
@@ -5493,7 +5404,7 @@
       "zh": "德津公园",
       "vi": "Công viên Deokjin",
       "id": "Taman Deokjin",
-      "ko": "Deokjin Park"
+      "ko": "덕진공원"
     },
     "address": {
       "en": "Deokjin-gu, Jeonju",
@@ -5524,7 +5435,7 @@
       "zh": "马耳山道立公园",
       "vi": "Công viên Maisan",
       "id": "Taman Maisan",
-      "ko": "Maisan Provincial Park"
+      "ko": "마이산도립공원"
     },
     "address": {
       "en": "Jinan-gun, Jeonbuk",
@@ -5556,7 +5467,7 @@
       "zh": "完山公园",
       "vi": "Công viên Wansan",
       "id": "Taman Wansan",
-      "ko": "Wansan Park"
+      "ko": "완산공원"
     },
     "address": {
       "en": "Wansan-gu, Jeonju",
@@ -5587,7 +5498,7 @@
       "zh": "茂朱九千洞溪谷",
       "vi": "Thung lũng Gucheondong Muju",
       "id": "Lembah Gucheondong Muju",
-      "ko": "Muju Gucheondong Valley"
+      "ko": "무주 구천동계곡"
     },
     "address": {
       "en": "Gucheondong, Muju",
@@ -5619,7 +5530,7 @@
       "zh": "旺谷奶奶海鲜面巷",
       "vi": "Hẻm mì jjambbong Halmae Wongok",
       "id": "Gang Jjambbong Halmae Wongok",
-      "ko": "Wongok Halmae Jjambbong Alley"
+      "ko": "왕곡 할매 짬뽉골목"
     },
     "address": {
       "en": "Wongok-dong, Danwon-gu, Ansan",
@@ -5651,7 +5562,7 @@
       "zh": "乌耳岛清晨鱼市巷",
       "vi": "Hẻm chợ cá bình minh Oido",
       "id": "Gang Pasar Ikan Fajar Oido",
-      "ko": "Oido Dawn Fish Market Alley"
+      "ko": "오이도 새벽 수산시장 골목"
     },
     "address": {
       "en": "Oido-dong, Siheung",
@@ -5683,7 +5594,7 @@
       "zh": "别内石锅拌饭家",
       "vi": "Quán bibimbap nồi đá Byeollae",
       "id": "Rumah Bibimbap Dolsot Byeollae",
-      "ko": "Byeollae Dolsot Bibimbap House"
+      "ko": "별내 돌솥비빔밥집"
     },
     "address": {
       "en": "Byeollae-dong, Namyangju",
@@ -5715,7 +5626,7 @@
       "zh": "大野味肉汁饭晨巷",
       "vi": "Hẻm gukbap sáng Daeyami",
       "id": "Gang Gukbap Pagi Daeyami",
-      "ko": "Daeyami Gukbap Morning Alley"
+      "ko": "대야미 국밥 새벽 골목"
     },
     "address": {
       "en": "Daeyami-dong, Gunpo",
@@ -5747,7 +5658,7 @@
       "zh": "东滩独立电影咖啡馆街",
       "vi": "Dãy cafe phim indie Dongtan",
       "id": "Deretan Kafe Film Indie Dongtan",
-      "ko": "Dongtan Indie Film Cafe Row"
+      "ko": "동탄 인디영화 카페거리"
     },
     "address": {
       "en": "Bongdam-eup, Hwaseong",
@@ -5779,7 +5690,7 @@
       "zh": "一山网漫巷工作室",
       "vi": "Xưởng webtoon hẻm Ilsan",
       "id": "Studio Webtoon Gang Ilsan",
-      "ko": "Ilsan Webtoon Alley Studios"
+      "ko": "일산 웹툰골목 스튜디오"
     },
     "address": {
       "en": "Ilsan-dong, Goyang",
@@ -5811,7 +5722,7 @@
       "zh": "议政府部队锅取景后巷",
       "vi": "Ngõ quay phim budaejjigae Uijeongbu",
       "id": "Gang Lokasi Syuting Budaejjigae Uijeongbu",
-      "ko": "Uijeongbu Budaejjigae Backlot Lane"
+      "ko": "의정부 부대찌개 촬영골목"
     },
     "address": {
       "en": "Uijeongbu-dong, Uijeongbu",
@@ -5843,7 +5754,7 @@
       "zh": "杨平江畔剧集取景点",
       "vi": "Điểm chụp phim bên sông Yangpyeong",
       "id": "Spot Foto Drama Tepi Sungai Yangpyeong",
-      "ko": "Yangpyeong Riverside Drama Photo Spot"
+      "ko": "양평 강변 드라마 촬영지"
     },
     "address": {
       "en": "Yangpyeong-eup, Yangpyeong",
@@ -5875,7 +5786,7 @@
       "zh": "骊州陶土面部护理沙龙",
       "vi": "Salon facial đất sét Yeoju",
       "id": "Salon Facial Tanah Liat Yeoju",
-      "ko": "Yeoju Ceramic Clay Facial Salon"
+      "ko": "여주 도자기 클레이 페이셜"
     },
     "address": {
       "en": "Yeoju-si, Gyeonggi",
@@ -5907,7 +5818,7 @@
       "zh": "抱川香草谷护肤实验室",
       "vi": "Phòng lab da thung lũng thảo mộc Pocheon",
       "id": "Lab Kulit Lembah Herbal Pocheon",
-      "ko": "Pocheon Herb Valley Skin Lab"
+      "ko": "포천 허브밸리 스킨랩"
     },
     "address": {
       "en": "Soheul-myeon, Pocheon",
@@ -5939,7 +5850,7 @@
       "zh": "富川中洞化妆品工坊",
       "vi": "Xưởng mỹ phẩm Jungdong Bucheon",
       "id": "Workshop Kosmetik Jungdong Bucheon",
-      "ko": "Bucheon Jungdong Cosmetics Workshop"
+      "ko": "부천 중동 화장품 공방"
     },
     "address": {
       "en": "Jung-dong, Bucheon",
@@ -5971,7 +5882,7 @@
       "zh": "光明洞窟街 Spa 面部吧",
       "vi": "Quầy facial spa khu hang động Gwangmyeong",
       "id": "Bar Facial Spa Distrik Gua Gwangmyeong",
-      "ko": "Gwangmyeong Cave District Spa Facial Bar"
+      "ko": "광명동굴 스파 페이셜바"
     },
     "address": {
       "en": "Gwangmyeong-dong, Gwangmyeong",
@@ -6003,7 +5914,7 @@
       "zh": "鲁谷韩屋工艺工坊",
       "vi": "Xưởng thủ công hanok Nogok",
       "id": "Workshop Kerajinan Hanok Nogok",
-      "ko": "Nogok Hanok Craft Workshop"
+      "ko": "녹오 한옥 공예공방"
     },
     "address": {
       "en": "Nogok-myeon, Yangju",
@@ -6035,7 +5946,7 @@
       "zh": "地下市场文化漫步",
       "vi": "Đi bộ văn hóa chợ ngầm Jiha",
       "id": "Jalan Budaya Pasar Bawah Tanah Jiha",
-      "ko": "Jiha Underground Market Culture Walk"
+      "ko": "지하시장 문화거리"
     },
     "address": {
       "en": "Jiha-dong, Dongducheon",
@@ -6067,7 +5978,7 @@
       "zh": "义旺铁道村手工艺市集",
       "vi": "Hội chợ thủ công làng đường sắt Uiwang",
       "id": "Pasar Kerajinan Desa Rel Uiwang",
-      "ko": "Uiwang Rail Village Handicraft Fair"
+      "ko": "의왕 철도마을 수공예장터"
     },
     "address": {
       "en": "Burim-dong, Uiwang",
@@ -6099,7 +6010,7 @@
       "zh": "爱妓峰农乐圈子庭院",
       "vi": "Sân tròn trống dân gian Aegibong",
       "id": "Halaman Lingkaran Drum Rakyat Aegibong",
-      "ko": "Aegibong Folk Drum Circle Yard"
+      "ko": "애기봉 농악마당"
     },
     "address": {
       "en": "Tongjin-dong, Gimpo",
@@ -6131,7 +6042,7 @@
       "zh": "松山社区绿道",
       "vi": "Đường mòn xanh khu phố Songsan",
       "id": "Jalur Hijau Lingkungan Songsan",
-      "ko": "Songsan Neighborhood Green Trail"
+      "ko": "송산동 마을 녹색길"
     },
     "address": {
       "en": "Songsan-dong, Hwaseong",
@@ -6163,7 +6074,7 @@
       "zh": "汉滩江隐秘江畔步道",
       "vi": "Đường ven sông ẩn Hantan",
       "id": "Jalur Tepi Sungai Tersembunyi Hantan",
-      "ko": "Hantan River Hidden Riverside Trail"
+      "ko": "한탄강 숨은 강변길"
     },
     "address": {
       "en": "Yeoncheon-eup, Yeoncheon",
@@ -6195,7 +6106,7 @@
       "zh": "峨嵯山山脊社区步道",
       "vi": "Đường đồi Achasan khu dân cư",
       "id": "Jalur Lingkungan Punggung Achasan",
-      "ko": "Achasan Ridge Neighborhood Path"
+      "ko": "아차산 능선 마을길"
     },
     "address": {
       "en": "Guri-dong, Guri",
@@ -6229,7 +6140,7 @@
       "zh": "设城水库晨间步道",
       "vi": "Đường đi sáng hồ chứa Seolseong",
       "id": "Jalan Pagi Waduk Seolseong",
-      "ko": "Seolseong Reservoir Morning Walk"
+      "ko": "설성저수지 아침 산책로"
     },
     "address": {
       "en": "Seolseong-dong, Icheon",
@@ -6261,7 +6172,7 @@
       "zh": "武石血肠巷",
       "vi": "Hẻm sundae Musil",
       "id": "Gang Sundae Musil",
-      "ko": "Musil Sundae Alley"
+      "ko": "무실 순대골목"
     },
     "address": {
       "en": "Musil-dong, Wonju",
@@ -6293,7 +6204,7 @@
       "zh": "洪川土当归锅家",
       "vi": "Quán lẩu củ deodeok Hongcheon",
       "id": "Rumah Rebus Akar Deodeok Hongcheon",
-      "ko": "Hongcheon Deodeok Root Stew House"
+      "ko": "홍천 더덕국 집"
     },
     "address": {
       "en": "Hongcheon-eup, Hongcheon",
@@ -6325,7 +6236,7 @@
       "zh": "太白煤矿工人汤饭店",
       "vi": "Quán gukbap thợ mỏ Taebaek",
       "id": "Warung Gukbap Penambang Taebaek",
-      "ko": "Taebaek Coal Miner Gukbap Shop"
+      "ko": "태백 탄광 국밥집"
     },
     "address": {
       "en": "Cheoram-dong, Taebaek",
@@ -6357,7 +6268,7 @@
       "zh": "宁越荞麦切面角",
       "vi": "Góc makguksu kiều mạch Yeongwol",
       "id": "Sudut Makguksu Sobyeok Yeongwol",
-      "ko": "Yeongwol Buckwheat Makguksu Corner"
+      "ko": "영월 메밀 막국수 골목"
     },
     "address": {
       "en": "Yeongwol-eup, Yeongwol",
@@ -6389,7 +6300,7 @@
       "zh": "旌善阿里郎民俗舞台后院",
       "vi": "Sân sau sân khấu dân gian Arirang Jeongseon",
       "id": "Halaman Belakang Panggung Rakyat Arirang Jeongseon",
-      "ko": "Jeongseon Arirang Folk Stage Backyard"
+      "ko": "정선 아리랑 민속무대"
     },
     "address": {
       "en": "Jeongseon-eup, Jeongseon",
@@ -6421,7 +6332,7 @@
       "zh": "麟蹄白桦林剧集取景地",
       "vi": "Khu rừng bạch dương quay phim Inje",
       "id": "Area Syuting Drama Hutan Birch Inje",
-      "ko": "Inje Birch Forest Drama Clearing"
+      "ko": "인제 자작나무숲 드라마 촬영지"
     },
     "address": {
       "en": "Inje-eup, Inje",
@@ -6453,7 +6364,7 @@
       "zh": "高城 DMZ 展望独立电影露台",
       "vi": "Sàn phim indie ngắm DMZ Goseong",
       "id": "Dek Film Indie Pemandangan DMZ Goseong",
-      "ko": "Goseong DMZ View Indie Film Deck"
+      "ko": "고성 DMZ 전망 인디영화 데크"
     },
     "address": {
       "en": "Goseong-eup, Goseong",
@@ -6485,7 +6396,7 @@
       "zh": "义岩湖湖畔网络剧码头",
       "vi": "Bến web-drama bên hồ Uiamho",
       "id": "Dermaga Web-Drama Tepi Danau Uiamho",
-      "ko": "Uiamho Lakeside Web Drama Pier"
+      "ko": "의암호 호숫가 웹드라마 부두"
     },
     "address": {
       "en": "Dongmyeong-dong, Chuncheon",
@@ -6517,7 +6428,7 @@
       "zh": "平昌松林桑拿面部护理",
       "vi": "Facial sauna rừng thông Pyeongchang",
       "id": "Facial Sauna Hutan Pinus Pyeongchang",
-      "ko": "Pyeongchang Pine Forest Sauna Facial"
+      "ko": "평창 송림 사우나 페이셜"
     },
     "address": {
       "en": "Mitan-myeon, Pyeongchang",
@@ -6549,7 +6460,7 @@
       "zh": "镜浦香草足浴沙龙",
       "vi": "Salon ngâm chân thảo mộc Gyeongpo",
       "id": "Salon Rendam Kaki Herbal Gyeongpo",
-      "ko": "Gyeongpo Herb Foot Bath Salon"
+      "ko": "경포 허브족욕 살롱"
     },
     "address": {
       "en": "Gyeongpo-dong, Gangneung",
@@ -6581,7 +6492,7 @@
       "zh": "束草鱼市场海藻面膜吧",
       "vi": "Quầy mặt nạ rong biển chợ cá Sokcho",
       "id": "Bar Masker Rumput Laut Pasar Ikan Sokcho",
-      "ko": "Sokcho Fish Market Seaweed Mask Bar"
+      "ko": "속초 수산시장 해초마스크바"
     },
     "address": {
       "en": "Dongmyeong-dong, Sokcho",
@@ -6613,7 +6524,7 @@
       "zh": "襄阳冲浪用氧化锌防晒棒工坊",
       "vi": "Xưởng kem chống nắng kẽm cho lướt sóng Yangyang",
       "id": "Workshop Stik Tabir Surya Seng Surf Yangyang",
-      "ko": "Yangyang Surf Zinc Sun Stick Workshop"
+      "ko": "양양 서핑 선스틱 공방"
     },
     "address": {
       "en": "Yangyang-eup, Yangyang",
@@ -6645,7 +6556,7 @@
       "zh": "原州韩纸村造纸工坊",
       "vi": "Xưởng giấy hanji làng Wonju",
       "id": "Workshop Kertas Desa Hanji Wonju",
-      "ko": "Wonju Hanji Village Paper Workshop"
+      "ko": "원주한지마을 종이공방"
     },
     "address": {
       "en": "Panbu-myeon, Wonju",
@@ -6677,7 +6588,7 @@
       "zh": "洪川河畔岩石雕刻院",
       "vi": "Sân điêu khắc đá ven sông Hongcheon",
       "id": "Halaman Ukir Batu Tepi Sungai Hongcheon",
-      "ko": "Hongcheon River Rock Carving Yard"
+      "ko": "홍천강 바위조각 마당"
     },
     "address": {
       "en": "Namcheon-myeon, Hongcheon",
@@ -6709,7 +6620,7 @@
       "zh": "太白煤矿博物馆后台参观",
       "vi": "Tour hậu trường bảo tàng than Taebaek",
       "id": "Tur Belakang Panggung Museum Batubara Taebaek",
-      "ko": "Taebaek Coal Museum Backroom Tour"
+      "ko": "태백석탄박물관"
     },
     "address": {
       "en": "Cheoram-dong, Taebaek",
@@ -6741,7 +6652,7 @@
       "zh": "宁越东江诗歌朗读露台",
       "vi": "Sàn đọc thơ sông Dong Yeongwol",
       "id": "Dek Membaca Puisi Sungai Dong Yeongwol",
-      "ko": "Yeongwol Dong River Poetry Reading Deck"
+      "ko": "영월 동강 시 낭독 데크"
     },
     "address": {
       "en": "Yeongwol-eup, Yeongwol",
@@ -6773,7 +6684,7 @@
       "zh": "阿里郎丘陵晨雾步道",
       "vi": "Đường sương sáng đồi Arirang",
       "id": "Jalur Kabut Pagi Bukit Arirang",
-      "ko": "Arirang Hills Morning Mist Trail"
+      "ko": "아리랑 언덕 아침 안개길"
     },
     "address": {
       "en": "Jeongseon-eup, Jeongseon",
@@ -6831,7 +6742,7 @@
       "zh": "内麟川隐秘溪谷漫步",
       "vi": "Đi bộ thung lũng ẩn Naerincheon",
       "id": "Jalan Lembah Tersembunyi Naerincheon",
-      "ko": "Naerincheon Hidden Valley Walk"
+      "ko": "내린천 숨은 계곡길"
     },
     "address": {
       "en": "Buk-myeon, Inje",
@@ -6863,7 +6774,7 @@
       "zh": "松池湖芦苇木栈道",
       "vi": "Ván sàn lau sậy hồ Songjiho",
       "id": "Boardwalk Alang-alang Danau Songjiho",
-      "ko": "Songjiho Lakeside Reed Boardwalk"
+      "ko": "송지호 갈대 보드워크"
     },
     "address": {
       "en": "Geonbuk-myeon, Goseong",
@@ -6895,7 +6806,7 @@
       "zh": "义岩湖黎明骑行环线",
       "vi": "Vòng đạp xe bình minh Uiamho",
       "id": "Loop Bersepeda Fajar Uiamho",
-      "ko": "Uiamho Dawn Cycling Loop"
+      "ko": "의암호 새벽 자전거길"
     },
     "address": {
       "en": "Dongmyeong-dong, Chuncheon",
@@ -6927,7 +6838,7 @@
       "zh": "上党烤肥肠巷",
       "vi": "Hẻm gopchang Sangdang",
       "id": "Gang Gopchang Sangdang",
-      "ko": "Sangdang Gopchang Alley"
+      "ko": "상당 곱창골목"
     },
     "address": {
       "en": "Sangdang-gu, Cheongju",
@@ -6959,7 +6870,7 @@
       "zh": "忠州柿饼零食巷",
       "vi": "Ngõ snack hồng khô Chungju",
       "id": "Gang Camilan Kesemek Kering Chungju",
-      "ko": "Chungju Dried Persimmon Snack Lane"
+      "ko": "충주 곶감 간식 골목"
     },
     "address": {
       "en": "Yongtan-myeon, Chungju",
@@ -6991,7 +6902,7 @@
       "zh": "堤川药草白灼家",
       "vi": "Quán baeksuk thảo dược Jecheon",
       "id": "Rumah Baeksuk Herbal Jecheon",
-      "ko": "Jecheon Medicinal Herb Baeksuk House"
+      "ko": "제천 약초백숙집"
     },
     "address": {
       "en": "Jecheon-si, Chungbuk",
@@ -7023,7 +6934,7 @@
       "zh": "丹阳滑翔伞飞行员面馆",
       "vi": "Quán mì phi công dù lượn Danyang",
       "id": "Warung Mie Pilot Paragliding Danyang",
-      "ko": "Danyang Paragliding Pilot Noodle Shop"
+      "ko": "단양 패러글라이더 식당"
     },
     "address": {
       "en": "Danyang-eup, Danyang",
@@ -7055,7 +6966,7 @@
       "zh": "法住寺参道剧集取景路",
       "vi": "Đường quay phim lối vào chùa Beopjusa",
       "id": "Jalan Syuting Drama Jalan Kuil Beopjusa",
-      "ko": "Beopjusa Temple Road Drama Path"
+      "ko": "법주사 가람길 드라마 촬영로"
     },
     "address": {
       "en": "Boeun-eup, Boeun",
@@ -7087,7 +6998,7 @@
       "zh": "槐山辣椒节后台巷",
       "vi": "Hẻm hậu trường lễ hội ớt Goesan",
       "id": "Gang Belakang Panggung Festival Cabai Goesan",
-      "ko": "Goesan Red Pepper Festival Backstage Alley"
+      "ko": "괴산 고추축제 골목"
     },
     "address": {
       "en": "Goesan-eup, Goesan",
@@ -7119,7 +7030,7 @@
       "zh": "曾坪乡村综艺取景棚",
       "vi": "Set quay show variety nông thôn Jeungpyeong",
       "id": "Set Syuting Variety Pedesaan Jeungpyeong",
-      "ko": "Jeungpyeong Countryside Variety Show Set"
+      "ko": "증평 농촌 예능 촬영지"
     },
     "address": {
       "en": "Jeungpyeong-eup, Jeungpyeong",
@@ -7151,7 +7062,7 @@
       "zh": "沃川站言情剧站台",
       "vi": "Sân ga phim melodrama Ga Okcheon",
       "id": "Peron Melodrama Stasiun Okcheon",
-      "ko": "Okcheon Train Station Melodrama Platform"
+      "ko": "옥천역 멜로 촬영 승강장"
     },
     "address": {
       "en": "Okcheon-eup, Okcheon",
@@ -7183,7 +7094,7 @@
       "zh": "清州乌松生物护肤诊所巷",
       "vi": "Hẻm phòng khám da biotech Osong Cheongju",
       "id": "Gang Klinik Kulit Biotech Osong Cheongju",
-      "ko": "Cheongju Osong Biotech Skin Clinic Alley"
+      "ko": "청주 오송 바이오 스킨클리닉 골목"
     },
     "address": {
       "en": "Osong-eup, Cheongju",
@@ -7215,7 +7126,7 @@
       "zh": "阴城大蒜精华面部吧",
       "vi": "Quầy facial tinh chất tỏi Eumseong",
       "id": "Bar Facial Esensi Bawang Eumseong",
-      "ko": "Eumseong Garlic Essence Facial Bar"
+      "ko": "음성 마늘 에센스 페이셜"
     },
     "address": {
       "en": "Eumseong-eup, Eumseong",
@@ -7247,7 +7158,7 @@
       "zh": "堤川温泉足部去角质沙龙",
       "vi": "Salon peel chân suối nước nóng Jecheon",
       "id": "Salon Peel Kaki Pemandian Air Panas Jecheon",
-      "ko": "Jecheon Hot Spring Foot Peel Salon"
+      "ko": "제천 온천 발 관리샵"
     },
     "address": {
       "en": "Ungok-dong, Jecheon",
@@ -7279,7 +7190,7 @@
       "zh": "丹阳洞穴矿物泥膜工坊",
       "vi": "Xưởng mặt nạ bùn khoáng hang động Danyang",
       "id": "Studio Masker Lumpur Mineral Gua Danyang",
-      "ko": "Danyang Cave Mineral Mud Mask Studio"
+      "ko": "단양 동굴 광물 진흙팩 공방"
     },
     "address": {
       "en": "Danyang-eup, Danyang",
@@ -7311,7 +7222,7 @@
       "zh": "俗离山梵钟工艺院",
       "vi": "Sân đúc chuông chùa Songnisan",
       "id": "Halaman Kerajinan Lonceng Kuil Songnisan",
-      "ko": "Songnisan Temple Bell Craft Yard"
+      "ko": "속리산 범종 공예마당"
     },
     "address": {
       "en": "Naeseong-myeon, Boeun",
@@ -7343,7 +7254,7 @@
       "zh": "槐山辣椒酱发酵地下室",
       "vi": "Hầm lên men gochujang Goesan",
       "id": "Ruang Fermentasi Gochujang Goesan",
-      "ko": "Goesan Chili Paste Fermentation Cellar"
+      "ko": "괴산 고추장 발효지하실"
     },
     "address": {
       "en": "Chilbo-myeon, Goesan",
@@ -7375,7 +7286,7 @@
       "zh": "曾坪稻草漆器工坊",
       "vi": "Xưởng sơn mài rơm Jeungpyeong",
       "id": "Workshop Pernis Rotan Jeungpyeong",
-      "ko": "Jeungpyeong Straw Lacquerware Workshop"
+      "ko": "증평 초칠 공예공방"
     },
     "address": {
       "en": "Jeungpyeong-eup, Jeungpyeong",
@@ -7407,7 +7318,7 @@
       "zh": "沃川铁道遗产摄影院",
       "vi": "Sân chụp ảnh di sản đường sắt Okcheon",
       "id": "Halaman Foto Warisan Rel Okcheon",
-      "ko": "Okcheon Railroad Heritage Photo Yard"
+      "ko": "옥천 철도유산 사진마당"
     },
     "address": {
       "en": "Okcheon-eup, Okcheon",
@@ -7439,7 +7350,7 @@
       "zh": "大清湖隐秘湖岸步道",
       "vi": "Đường bờ hồ ẩn Daecheongho",
       "id": "Jalur Pantai Tersembunyi Daecheongho",
-      "ko": "Daecheongho Hidden Shoreline Trail"
+      "ko": "대청호 숨은 호반길"
     },
     "address": {
       "en": "Munui-myeon, Cheongju",
@@ -7471,7 +7382,7 @@
       "zh": "忠州弹琴台江畔黎明漫步",
       "vi": "Đi bộ bình minh ven sông Tangeumdae Chungju",
       "id": "Jalan Fajar Tepi Sungai Tangeumdae Chungju",
-      "ko": "Chungju Tangeumdae Riverside Dawn Walk"
+      "ko": "충주 탄금대 강변 산책로"
     },
     "address": {
       "en": "Yongtan-myeon, Chungju",
@@ -7503,7 +7414,7 @@
       "zh": "义林池水库森林环线",
       "vi": "Vòng rừng hồ chứa Uirimji",
       "id": "Loop Hutan Waduk Uirimji",
-      "ko": "Uirimji Reservoir Forest Loop"
+      "ko": "의림지 수림 둘레길"
     },
     "address": {
       "en": "Bongbang-dong, Jecheon",
@@ -7535,7 +7446,7 @@
       "zh": "道头三峰雾岩漫步",
       "vi": "Đi bộ đá sương Dodamsambong",
       "id": "Jalan Batu Kabut Dodamsambong",
-      "ko": "Dodamsambong Misty Rock Walk"
+      "ko": "도담삼봉 안개 바위길"
     },
     "address": {
       "en": "Danyang-eup, Danyang",
@@ -7599,7 +7510,7 @@
       "zh": "温阳温泉煮蛋巷",
       "vi": "Ngõ trứng luộc suối nước nóng Onyang",
       "id": "Gang Telur Rebus Pemandian Onyang",
-      "ko": "Onyang Hot Spring Hard-Boiled Egg Lane"
+      "ko": "온양온천 삶은달걀골목"
     },
     "address": {
       "en": "Oncheon-dong, Asan",
@@ -7631,7 +7542,7 @@
       "zh": "瑞山干黄花鱼巷",
       "vi": "Hẻm cá đù khô Seosan",
       "id": "Gang Ikan Kuning Kering Seosan",
-      "ko": "Seosan Dried Croaker Alley"
+      "ko": "서산 건민어 골목"
     },
     "address": {
       "en": "Seosan-si, Chungnam",
@@ -7663,7 +7574,7 @@
       "zh": "公州菊亭糕店街",
       "vi": "Dãy tiệm bánh gạo Gukhwajeong Gongju",
       "id": "Deretan Toko Kue Beras Gukhwajeong Gongju",
-      "ko": "Gongju Gukhwajeong Rice Cake Shop Row"
+      "ko": "공주 국화정떡집거리"
     },
     "address": {
       "en": "Ungjin-dong, Gongju",
@@ -7695,7 +7606,7 @@
       "zh": "唐津港渔民纪录片码头",
       "vi": "Bến tài liệu ngư dân Cảng Dangjin",
       "id": "Dermaga Dokumenter Nelayan Pelabuhan Dangjin",
-      "ko": "Dangjin Port Fishermen Documentary Pier"
+      "ko": "당진항 어민 다큐 부두"
     },
     "address": {
       "en": "Sinjang-dong, Dangjin",
@@ -7727,7 +7638,7 @@
       "zh": "扶余百济剧集村后台",
       "vi": "Backlot làng drama Baekje Buyeo",
       "id": "Backlot Desa Drama Baekje Buyeo",
-      "ko": "Buyeo Baekje Drama Village Backlot"
+      "ko": "부여 백제 드라마마을"
     },
     "address": {
       "en": "Gungnam-myeon, Buyeo",
@@ -7759,7 +7670,7 @@
       "zh": "论山训练所剧集山丘",
       "vi": "Đồi drama trại huấn luyện Nonsan",
       "id": "Bukit Drama Kamp Pelatihan Nonsan",
-      "ko": "Nonsan Army Training Camp Drama Hill"
+      "ko": "논산훈련소 드라마 촬영지"
     },
     "address": {
       "en": "Nonsan-si, Chungnam",
@@ -7791,7 +7702,7 @@
       "zh": "泰安西海岸独立电影海滩",
       "vi": "Bãi biển phim indie bờ tây Taean",
       "id": "Pantai Film Indie Pantai Barat Taean",
-      "ko": "Taean West Coast Indie Film Beach"
+      "ko": "태안 서해 인디영화 해변"
     },
     "address": {
       "en": "Mallipo-myeon, Taean",
@@ -7823,7 +7734,7 @@
       "zh": "天安汗蒸去角质巷",
       "vi": "Hẻm scrub jjimjilbang Cheonan",
       "id": "Gang Scrub Jjimjilbang Cheonan",
-      "ko": "Cheonan Jjimjilbang Scrub Alley"
+      "ko": "천안 찜질방 스크럽골목"
     },
     "address": {
       "en": "Seongjeong-dong, Seobuk-gu, Cheonan",
@@ -7855,7 +7766,7 @@
       "zh": "温阳温泉米糠面部护理",
       "vi": "Facial cám gạo suối nước nóng Onyang",
       "id": "Facial Bekas Beras Pemandian Onyang",
-      "ko": "Onyang Hot Spring Rice Bran Facial"
+      "ko": "온양온천 미강 페이셜"
     },
     "address": {
       "en": "Oncheon-dong, Asan",
@@ -7887,7 +7798,7 @@
       "zh": "锦山人参精华护肤吧",
       "vi": "Quầy da tinh chất nhân sâm Geumsan",
       "id": "Bar Kulit Esensi Ginseng Geumsan",
-      "ko": "Geumsan Ginseng Essence Skin Bar"
+      "ko": "금산 인삼 에센스 스킨바"
     },
     "address": {
       "en": "Geumsan-eup, Geumsan",
@@ -7919,7 +7830,7 @@
       "zh": "舒川盐田矿物足浴",
       "vi": "Spa chân khoáng ruộng muối Seocheon",
       "id": "Spa Kaki Mineral Tambak Garam Seocheon",
-      "ko": "Seocheon Salt Flat Mineral Foot Spa"
+      "ko": "서천 갯벌 미네랄 족욕"
     },
     "address": {
       "en": "Seocheon-eup, Seocheon",
@@ -7951,7 +7862,7 @@
       "zh": "公州麻谷寺手工艺市集",
       "vi": "Hội chợ thủ công chùa Magoksa Gongju",
       "id": "Pasar Kerajinan Kuil Magoksa Gongju",
-      "ko": "Gongju Magoksa Temple Craft Fair"
+      "ko": "공주 마곡사 공예장터"
     },
     "address": {
       "en": "Ungjin-dong, Gongju",
@@ -7983,7 +7894,7 @@
       "zh": "扶余莲花灯笼工坊",
       "vi": "Xưởng đèn lồng sen Buyeo",
       "id": "Workshop Lampion Teratai Buyeo",
-      "ko": "Buyeo Lotus Lantern Workshop"
+      "ko": "부여 연꽃 등 공방"
     },
     "address": {
       "en": "Dongnam-ri, Buyeo",
@@ -8015,7 +7926,7 @@
       "zh": "唐津盐田遗产漫步",
       "vi": "Đi bộ di sản ruộng muối Dangjin",
       "id": "Jalan Warisan Tambak Garam Dangjin",
-      "ko": "Dangjin Salt Farm Heritage Walk"
+      "ko": "당진 염전 유산길"
     },
     "address": {
       "en": "Songak-myeon, Dangjin",
@@ -8047,7 +7958,7 @@
       "zh": "论山草鞋编织小屋",
       "vi": "Lều đan dép rơm Nonsan",
       "id": "Gubuk Anyaman Sandal Jerami Nonsan",
-      "ko": "Nonsan Straw Shoe Weaving Shed"
+      "ko": "논산 짚신 짜기 작업장"
     },
     "address": {
       "en": "Nonsan-si, Chungnam",
@@ -8079,7 +7990,7 @@
       "zh": "万里浦沙丘晨间步道",
       "vi": "Đường sáng cồn cát bãi Halli",
       "id": "Jalur Pagi Bukit Pasir Pantai Halli",
-      "ko": "Halli Beach Dune Morning Trail"
+      "ko": "만리포 사구 아침길"
     },
     "address": {
       "en": "Mallipo-myeon, Taean",
@@ -8111,7 +8022,7 @@
       "zh": "间月庵滩涂观鸟步道",
       "vi": "Đi bộ ngắm chim bãi bồi Ganwolam",
       "id": "Jalan Birdwatching Tambak Ganwolam",
-      "ko": "Ganwolam Tidal Flat Bird Walk"
+      "ko": "간월암 갯벌 새탐방길"
     },
     "address": {
       "en": "Palbong-myeon, Seosan",
@@ -8143,7 +8054,7 @@
       "zh": "人参田山脊日落漫步",
       "vi": "Đi bộ hoàng hôn đồi ruộng nhân sâm",
       "id": "Jalan Matahari Terbenam Punggung Ladang Ginseng",
-      "ko": "Ginseng Field Ridge Sunset Walk"
+      "ko": "인삼밭 능선 노을길"
     },
     "address": {
       "en": "Geumsan-eup, Geumsan",
@@ -8193,7 +8104,7 @@
       "zh": "舒川芦苇湿地木栈道",
       "vi": "Ván sàn đầm lau sậy Seocheon",
       "id": "Boardwalk Rawa Alang-alang Seocheon",
-      "ko": "Seocheon Reed Marsh Boardwalk"
+      "ko": "서천 갈대습지 보드워크"
     },
     "address": {
       "en": "Seocheon-eup, Seocheon",
@@ -8225,7 +8136,7 @@
       "zh": "群山近代史红豆粥巷",
       "vi": "Hẻm cháo đậu đỏ lịch sử hiện đại Gunsan",
       "id": "Gang Bubur Kacang Merah Sejarah Modern Gunsan",
-      "ko": "Gunsan Modern History Red Bean Porridge Alley"
+      "ko": "군산 근대역사 팥죽골목"
     },
     "address": {
       "en": "Haemang-dong, Gunsan",
@@ -8257,7 +8168,7 @@
       "zh": "益山王宫拌饭角",
       "vi": "Góc bibimbap Wanggung Iksan",
       "id": "Sudut Bibimbap Wanggung Iksan",
-      "ko": "Iksan Wanggung Bibimbap Corner"
+      "ko": "익산 왕궁 비빔밥 골목"
     },
     "address": {
       "en": "Wanggung-myeon, Iksan",
@@ -8321,7 +8232,7 @@
       "zh": "南原春香汤饭后街",
       "vi": "Ngõ gukbap Chunhyang Namwon",
       "id": "Gang Belakang Gukbap Chunhyang Namwon",
-      "ko": "Namwon Chunhyang Gukbap Backstreet"
+      "ko": "남원 춘향 국밥 골목"
     },
     "address": {
       "en": "Namwon-si, Jeonbuk",
@@ -8353,7 +8264,7 @@
       "zh": "全州西学洞独立电影巷",
       "vi": "Hẻm phim indie Seohak-dong Jeonju",
       "id": "Gang Film Indie Seohak-dong Jeonju",
-      "ko": "Jeonju Seohak-dong Indie Film Alley"
+      "ko": "전주 서학동 인디영화 골목"
     },
     "address": {
       "en": "Seohak-dong, Wansan-gu, Jeonju",
@@ -8385,7 +8296,7 @@
       "zh": "群山日式房屋剧集取景地",
       "vi": "Địa điểm drama nhà kiểu Nhật Gunsan",
       "id": "Lokasi Drama Rumah Jepang Gunsan",
-      "ko": "Gunsan Japanese House Drama Location"
+      "ko": "군산 일본식 가옥 촬영지"
     },
     "address": {
       "en": "Haemang-dong, Gunsan",
@@ -8449,7 +8360,7 @@
       "zh": "淳昌辣椒酱村综艺布景",
       "vi": "Set variety làng gochujang Sunchang",
       "id": "Set Variety Desa Gochujang Sunchang",
-      "ko": "Sunchang Gochujang Village Variety Set"
+      "ko": "순창 고추장마을 예능 촬영지"
     },
     "address": {
       "en": "Sunchang-eup, Sunchang",
@@ -8481,7 +8392,7 @@
       "zh": "全州韩纸面膜工坊",
       "vi": "Xưởng mặt nạ giấy hanji Jeonju",
       "id": "Workshop Sheet Mask Hanji Jeonju",
-      "ko": "Jeonju Hanji Sheet Mask Workshop"
+      "ko": "전주 한지 마스크 공방"
     },
     "address": {
       "en": "Pungnam-dong, Wansan-gu, Jeonju",
@@ -8513,7 +8424,7 @@
       "zh": "益山百济粘土面部护理",
       "vi": "Studio facial đất sét Baekje Iksan",
       "id": "Studio Facial Tanah Liat Baekje Iksan",
-      "ko": "Iksan Baekje Clay Facial Studio"
+      "ko": "익산 백제 점토 페이셜"
     },
     "address": {
       "en": "Wanggung-myeon, Iksan",
@@ -8545,7 +8456,7 @@
       "zh": "金堤平原米糠护肤吧",
       "vi": "Quầy da cám gạo đồng bằng Gimje",
       "id": "Bar Kulit Bekas Beras Dataran Gimje",
-      "ko": "Gimje Plain Rice Bran Skin Bar"
+      "ko": "김제평야 미강 스킨바"
     },
     "address": {
       "en": "Gimje-si, Jeonbuk",
@@ -8577,7 +8488,7 @@
       "zh": "任实奶酪副产品护肤实验室",
       "vi": "Lab kem da phụ phẩm phô mai Imsil",
       "id": "Lab Krim Kulit Byproduk Keju Imsil",
-      "ko": "Imsil Cheese Byproduct Skin Cream Lab"
+      "ko": "임실 치즈 부산물 크림랩"
     },
     "address": {
       "en": "Imsil-eup, Imsil",
@@ -8609,7 +8520,7 @@
       "zh": "南原广寒楼月夜诗会",
       "vi": "Đêm thơ trăng Gwanghallu Namwon",
       "id": "Malam Puisi Bulan Gwanghallu Namwon",
-      "ko": "Namwon Gwanghallu Moonlight Poetry Night"
+      "ko": "남원 광한루 달빛 시낭독회"
     },
     "address": {
       "en": "Namwon-si, Jeonbuk",
@@ -8641,7 +8552,7 @@
       "zh": "内藏寺敲钟体验",
       "vi": "Lớp gõ chuông chùa Naejangsa",
       "id": "Kelas Membunyikan Lonceng Kuil Naejangsa",
-      "ko": "Naejangsa Temple Bell Ringing Class"
+      "ko": "내장사 범종 체험"
     },
     "address": {
       "en": "Jeongeup-si, Jeonbuk",
@@ -8673,7 +8584,7 @@
       "zh": "扶安边山渔民民谣露台",
       "vi": "Sàn dân ca ngư dân Byeonsan Buan",
       "id": "Dek Lagu Rakyat Nelayan Byeonsan Buan",
-      "ko": "Buan Byeonsan Fishermen Folk Song Deck"
+      "ko": "부안 변산 어민 민요 데크"
     },
     "address": {
       "en": "Buan-gun, Jeonbuk",
@@ -8705,7 +8616,7 @@
       "zh": "淳昌辣椒酱发酵场参观",
       "vi": "Tour sân lên men gochujang Sunchang",
       "id": "Tur Halaman Fermentasi Gochujang Sunchang",
-      "ko": "Sunchang Gochujang Fermentation Yard Tour"
+      "ko": "순창 고추장 발효장 견학"
     },
     "address": {
       "en": "Sunchang-eup, Sunchang",
@@ -8737,7 +8648,7 @@
       "zh": "马耳山塔寺经幡山脊道",
       "vi": "Đường cờ cầu nguyện đồi Tapsa Maisan",
       "id": "Jalur Bendera Doa Punggung Tapsa Maisan",
-      "ko": "Maisan Tapsa Ridge Prayer Flag Trail"
+      "ko": "마이산 탑사 기도깃발 능선길"
     },
     "address": {
       "en": "Jinan-gun, Jeonbuk",
@@ -8771,7 +8682,7 @@
       "zh": "茂朱求仁洞溪谷隐秘水潭",
       "vi": "Hồ bí mật thung lũng Gucheondong Muju",
       "id": "Kolam Rahasia Lembah Gucheondong Muju",
-      "ko": "Muju Gucheondong Valley Secret Pool"
+      "ko": "무주 구천동 숨은 풀"
     },
     "address": {
       "en": "Muju-gun, Jeonbuk",
@@ -8835,7 +8746,7 @@
       "zh": "德津公园莲池晨间环线",
       "vi": "Vòng sáng ao sen Công viên Deokjin",
       "id": "Loop Pagi Kolam Teratai Taman Deokjin",
-      "ko": "Deokjin Park Lotus Pond Morning Loop"
+      "ko": "덕진공원 연못 아침 둘레길"
     },
     "address": {
       "en": "Deokjin-gu, Jeonju",
@@ -8867,7 +8778,7 @@
       "zh": "丽水突山大桥黎明刺身巷",
       "vi": "Hẻm sashimi bình minh cầu Dolsan Yeosu",
       "id": "Gang Sashimi Fajar Jembatan Dolsan Yeosu",
-      "ko": "Yeosu Dolsan Bridge Dawn Raw Fish Alley"
+      "ko": "여수 돌산대교 새벽 회골목"
     },
     "address": {
       "en": "Dolsan-dong, Yeosu",
@@ -8899,7 +8810,7 @@
       "zh": "木浦港干海鲜后巷",
       "vi": "Ngõ hải sản khô cảng Mokpo",
       "id": "Gang Belakang Seafood Kering Pelabuhan Mokpo",
-      "ko": "Mokpo Harbor Dried Seafood Back Alley"
+      "ko": "목포항 말린해물 골목"
     },
     "address": {
       "en": "Yudal-dong, Mokpo",
@@ -8931,7 +8842,7 @@
       "zh": "顺天湾虾酱粥店",
       "vi": "Quán cháo tôm muối Vịnh Suncheon",
       "id": "Warung Bubur Udang Asin Teluk Suncheon",
-      "ko": "Suncheon Bay Salted Shrimp Porridge Shop"
+      "ko": "순천만 새우젓 죽집"
     },
     "address": {
       "en": "Suncheon-si, Jeonnam",
@@ -8963,7 +8874,7 @@
       "zh": "潭阳竹熏鸭巷",
       "vi": "Hẻm vịt hun tre Damyang",
       "id": "Gang Bebek Asap Bambu Damyang",
-      "ko": "Damyang Bamboo Smoked Duck Alley"
+      "ko": "담양 죽통오리골목"
     },
     "address": {
       "en": "Damyang-eup, Damyang",
@@ -8995,7 +8906,7 @@
       "zh": "光阳梅花剧集果园山丘",
       "vi": "Đồi vườn cây drama mai Gwangyang",
       "id": "Bukit Kebun Drama Bunga Plum Gwangyang",
-      "ko": "Gwangyang Maehwa Drama Orchard Hill"
+      "ko": "광양 매화 드라마 과수원"
     },
     "address": {
       "en": "Daap-myeon, Gwangyang",
@@ -9027,7 +8938,7 @@
       "zh": "罗州龟岩剧集江畔布景",
       "vi": "Set ven sông drama Gomtu Naju",
       "id": "Set Tepi Sungai Drama Gomtu Naju",
-      "ko": "Naju Gomtu Drama Riverside Set"
+      "ko": "나주 곰투 드라마 강변 촬영지"
     },
     "address": {
       "en": "Naju-si, Jeonnam",
@@ -9059,7 +8970,7 @@
       "zh": "海南天涯海角独立电影展望台",
       "vi": "Sàn phim indie chân trời Ttangkkeut Haenam",
       "id": "Dek Film Indie Cakrawala Ttangkkeut Haenam",
-      "ko": "Haenam Ttangkkeut Indie Film Horizon Deck"
+      "ko": "해남 땅끝 인디영화 전망데크"
     },
     "address": {
       "en": "Songji-myeon, Haenam",
@@ -9091,7 +9002,7 @@
       "zh": "珍岛海拆节后台海滩",
       "vi": "Bãi biển hậu trường lễ hội biển chia Jindo",
       "id": "Pantai Belakang Panggung Festival Laut Terbelah Jindo",
-      "ko": "Jindo Sea Parting Festival Backstage Beach"
+      "ko": "진도 신비의 바닷길 축제 해변"
     },
     "address": {
       "en": "Uisin-myeon, Jindo",
@@ -9123,7 +9034,7 @@
       "zh": "丽水海藻胶原蛋白面部吧",
       "vi": "Quầy facial collagen rong biển Yeosu",
       "id": "Bar Facial Kolagen Rumput Laut Yeosu",
-      "ko": "Yeosu Seaweed Collagen Facial Bar"
+      "ko": "여수 해초 콜라겐 페이셜"
     },
     "address": {
       "en": "Jungang-dong, Yeosu",
@@ -9155,7 +9066,7 @@
       "zh": "木浦盐田足部去角质沙龙",
       "vi": "Salon peel chân ruộng muối Mokpo",
       "id": "Salon Peel Kaki Tambak Garam Mokpo",
-      "ko": "Mokpo Salt Flat Foot Peel Salon"
+      "ko": "목포 염전 발 관리샵"
     },
     "address": {
       "en": "Samhak-dong, Mokpo",
@@ -9187,7 +9098,7 @@
       "zh": "高兴绿茶精华护肤实验室",
       "vi": "Lab da tinh chất trà xanh Goheung",
       "id": "Lab Kulit Esensi Teh Hijau Goheung",
-      "ko": "Goheung Green Tea Essence Skin Lab"
+      "ko": "고흥 녹차 에센스 스킨랩"
     },
     "address": {
       "en": "Goheung-eup, Goheung",
@@ -9219,7 +9130,7 @@
       "zh": "莞岛鲍鱼壳粉面部护理",
       "vi": "Facial bột vỏ bào ngư Wando",
       "id": "Facial Bubuk Cangkang Abalone Wando",
-      "ko": "Wando Abalone Shell Powder Facial"
+      "ko": "완도 전복 껍데기 페이셜"
     },
     "address": {
       "en": "Wando-eup, Wando",
@@ -9251,7 +9162,7 @@
       "zh": "潭阳竹细工村工坊",
       "vi": "Xưởng làng mây tre Damyang",
       "id": "Workshop Desa Kerajinan Bambu Damyang",
-      "ko": "Damyang Bamboo Craft Village Workshop"
+      "ko": "담양 대나무공예마을"
     },
     "address": {
       "en": "Damyang-eup, Damyang",
@@ -9283,7 +9194,7 @@
       "zh": "罗州龟岩传说故事露台",
       "vi": "Sàn kể chuyện truyền thuyết Gomtu Naju",
       "id": "Dek Bercerita Legenda Gomtu Naju",
-      "ko": "Naju Gomtu Legend Storytelling Deck"
+      "ko": "나주 곰투 전설 이야기 데크"
     },
     "address": {
       "en": "Naju-si, Jeonnam",
@@ -9315,7 +9226,7 @@
       "zh": "白云山梵钟工艺院",
       "vi": "Sân đúc chuông chùa Baegunsan",
       "id": "Halaman Kerajinan Lonceng Kuil Baegunsan",
-      "ko": "Baegunsan Temple Bell Craft Yard"
+      "ko": "백운사 범종 공예마당"
     },
     "address": {
       "en": "Gwangyang-si, Jeonnam",
@@ -9347,7 +9258,7 @@
       "zh": "海南最南端日出经幡院",
       "vi": "Sân cờ cầu nguyện bình minh Ttangkkeut Haenam",
       "id": "Halaman Bendera Doa Matahari Terbit Ttangkkeut Haenam",
-      "ko": "Haenam Ttangkkeut Sunrise Prayer Flag Yard"
+      "ko": "해남 땅끝 해맞이 기도깃발마당"
     },
     "address": {
       "en": "Songji-myeon, Haenam",
@@ -9379,7 +9290,7 @@
       "zh": "顺天湾芦苇隐秘木栈道",
       "vi": "Ván sàn lau sậy ẩn Vịnh Suncheon",
       "id": "Boardwalk Alang-alang Tersembunyi Teluk Suncheon",
-      "ko": "Suncheon Bay Reed Hidden Boardwalk"
+      "ko": "순천만 갈대 숨은 보드워크"
     },
     "address": {
       "en": "Suncheon-si, Jeonnam",
@@ -9411,7 +9322,7 @@
       "zh": "高兴罗老航天中心海岸漫步",
       "vi": "Đi bộ bờ biển Trung tâm Vũ trụ Naro Goheung",
       "id": "Jalan Pantai Pusat Antariksa Naro Goheung",
-      "ko": "Goheung Naro Space Center Shore Walk"
+      "ko": "고흥 나로우주센터 해안길"
     },
     "address": {
       "en": "Goheung-eup, Goheung",
@@ -9443,7 +9354,7 @@
       "zh": "莞岛青山岛慢道环线",
       "vi": "Vòng đường chậm Cheongsando Wando",
       "id": "Loop Jalur Lambat Cheongsando Wando",
-      "ko": "Wando Cheongsando Slow Path Loop"
+      "ko": "완도 청산도 슬로우패스"
     },
     "address": {
       "en": "Wando-eup, Wando",
@@ -9475,7 +9386,7 @@
       "zh": "珍岛蔚珍茂浦潮流展望步道",
       "vi": "Đường ngắm hải lưu Uldolmok Jindo",
       "id": "Jalur Pemandangan Arus Pasang Uldolmok Jindo",
-      "ko": "Jindo Uldolmok Tidal Current View Trail"
+      "ko": "진도 울돌목 조류전망길"
     },
     "address": {
       "en": "Uisin-myeon, Jindo",
@@ -9507,7 +9418,7 @@
       "zh": "龟尾工业区深夜烤肥肠街",
       "vi": "Dãy gopchang đêm khu công nghiệp Gumi",
       "id": "Deretan Gopchang Malam Distrik Industri Gumi",
-      "ko": "Gumi Industrial District Night Gopchang Row"
+      "ko": "구미 공단 밤 곱창거리"
     },
     "address": {
       "en": "Gwonseon-dong, Gumi",
@@ -9539,7 +9450,7 @@
       "zh": "庆山大学城血肠巷",
       "vi": "Hẻm sundae phố đại học Gyeongsan",
       "id": "Gang Sundae Kota Kampus Gyeongsan",
-      "ko": "Gyeongsan College Town Sundae Alley"
+      "ko": "경산 대학가 순대골목"
     },
     "address": {
       "en": "Jinryang-eup, Gyeongsan",
@@ -9571,7 +9482,7 @@
       "zh": "荣州丰基人参鸡白灼家",
       "vi": "Quán baeksuk gà nhân sâm Punggi Yeongju",
       "id": "Rumah Baeksuk Ayam Ginseng Punggi Yeongju",
-      "ko": "Yeongju Punggi Ginseng Chicken Baeksuk House"
+      "ko": "영주 풍기 인삼백숙집"
     },
     "address": {
       "en": "Punggi-eup, Yeongju",
@@ -9603,7 +9514,7 @@
       "zh": "闻庆五味子溪谷糖浆店",
       "vi": "Quán siro omija thung lũng Mungyeong",
       "id": "Toko Sirup Omija Lembah Mungyeong",
-      "ko": "Mungyeong Omija Valley Syrup Shop"
+      "ko": "문경 오미자 계곡 시럽집"
     },
     "address": {
       "en": "Mungyeong-si, Gyeongbuk",
@@ -9635,7 +9546,7 @@
       "zh": "安东河回假面剧后台巷",
       "vi": "Hẻm backlot drama mặt nạ Hahoe Andong",
       "id": "Gang Backlot Drama Topeng Hahoe Andong",
-      "ko": "Andong Hahoe Mask Drama Backlot Lane"
+      "ko": "안동 하회 탈연극 촬영골목"
     },
     "address": {
       "en": "Pungcheon-myeon, Andong",
@@ -9667,7 +9578,7 @@
       "zh": "庆州普门湖独立剧集码头",
       "vi": "Bến drama indie Hồ Bomun Gyeongju",
       "id": "Dermaga Drama Indie Danau Bomun Gyeongju",
-      "ko": "Gyeongju Bomun Lake Indie Drama Pier"
+      "ko": "경주 보문호 인디드라마 부두"
     },
     "address": {
       "en": "Bomun-dong, Gyeongju",
@@ -9699,7 +9610,7 @@
       "zh": "浦项制铁所工人剧集巷",
       "vi": "Hẻm drama công nhân nhà máy thép Pohang",
       "id": "Gang Drama Pekerja Pabrik Baja Pohang",
-      "ko": "Pohang Steel Mill Worker Drama Alley"
+      "ko": "포항 제철소 드라마골목"
     },
     "address": {
       "en": "Daejam-dong, Pohang",
@@ -9731,7 +9642,7 @@
       "zh": "蔚珍东海独立电影悬崖露台",
       "vi": "Sàn phim indie vách đá biển Đông Uljin",
       "id": "Dek Film Indie Tebing Laut Timur Uljin",
-      "ko": "Uljin East Sea Indie Film Cliff Deck"
+      "ko": "울진 동해 인디영화 절벽데크"
     },
     "address": {
       "en": "Uljin-eup, Uljin",
@@ -9763,7 +9674,7 @@
       "zh": "安东韩纸面膜工作室",
       "vi": "Xưởng mặt nạ giấy hanji Andong",
       "id": "Atelier Sheet Mask Hanji Andong",
-      "ko": "Andong Hanji Sheet Mask Atelier"
+      "ko": "안동 한지 마스크 아틀리에"
     },
     "address": {
       "en": "Pungcheon-myeon, Andong",
@@ -9795,7 +9706,7 @@
       "zh": "庆州新罗粘土面部护理",
       "vi": "Studio facial đất sét Silla Gyeongju",
       "id": "Studio Facial Tanah Liat Silla Gyeongju",
-      "ko": "Gyeongju Silla Clay Facial Studio"
+      "ko": "경주 신라 점토 페이셜"
     },
     "address": {
       "en": "Hwango-dong, Gyeongju",
@@ -9827,7 +9738,7 @@
       "zh": "浦项海藻 Spa 面部巷",
       "vi": "Hẻm facial spa rong biển Pohang",
       "id": "Gang Facial Spa Rumput Laut Pohang",
-      "ko": "Pohang Seaweed Spa Facial Alley"
+      "ko": "포항 해초 스파페이셜 골목"
     },
     "address": {
       "en": "Daebo-myeon, Pohang",
@@ -9859,7 +9770,7 @@
       "zh": "青松苹果醋化妆水实验室",
       "vi": "Lab toner giấm táo Cheongsong",
       "id": "Lab Toner Cuka Apel Cheongsong",
-      "ko": "Cheongsong Apple Vinegar Skin Toner Lab"
+      "ko": "청송 사과식초 스킨토너랩"
     },
     "address": {
       "en": "Cheongsong-eup, Cheongsong",
@@ -9891,7 +9802,7 @@
       "zh": "安东烧酒博物馆后台品饮",
       "vi": "Nếm thử hậu trường Bảo tàng Soju Andong",
       "id": "Pencicipan Belakang Panggung Museum Soju Andong",
-      "ko": "Andong Soju Museum Backroom Tasting"
+      "ko": "안동 소주박물관 시음"
     },
     "address": {
       "en": "Pungcheon-myeon, Andong",
@@ -9923,7 +9834,7 @@
       "zh": "庆州月城观星故事会",
       "vi": "Đêm kể chuyện ngắm sao Wolseong Gyeongju",
       "id": "Malam Bercerita Mengamati Bintang Wolseong Gyeongju",
-      "ko": "Gyeongju Wolseong Star-Gazing Story Night"
+      "ko": "경주 월성 별빛 이야기 밤"
     },
     "address": {
       "en": "Inwang-dong, Gyeongju",
@@ -9955,7 +9866,7 @@
       "zh": "尚州柿饼工艺工坊",
       "vi": "Xưởng thủ công hồng khô Sangju",
       "id": "Workshop Kerajinan Kesemek Kering Sangju",
-      "ko": "Sangju Dried Persimmon Craft Workshop"
+      "ko": "상주 곶감 공예공방"
     },
     "address": {
       "en": "Sangju-si, Gyeongbuk",
@@ -9987,7 +9898,7 @@
       "zh": "大加耶王国陶窑参观",
       "vi": "Tour lò gốm Vương quốc Daegaya",
       "id": "Tur Kiln Keramik Kerajaan Daegaya",
-      "ko": "Daegaya Kingdom Pottery Kiln Tour"
+      "ko": "대가야 왕국 도자기 가마 견학"
     },
     "address": {
       "en": "Daegaya-eup, Goryeong",
@@ -10019,7 +9930,7 @@
       "zh": "周王山隐秘瀑布步道",
       "vi": "Đường thác ẩn Juwangsan",
       "id": "Jalur Air Terjun Tersembunyi Juwangsan",
-      "ko": "Juwangsan Hidden Waterfall Trail"
+      "ko": "주왕산 숨은 폭포길"
     },
     "address": {
       "en": "Cheongsong-eup, Cheongsong",
@@ -10069,7 +9980,7 @@
       "zh": "虎尾台日出社区漫步",
       "vi": "Đi bộ cộng đồng bình minh Homigot",
       "id": "Jalan Lingkungan Matahari Terbit Homigot",
-      "ko": "Homigot Sunrise Neighborhood Walk"
+      "ko": "호미곶 일출 마을길"
     },
     "address": {
       "en": "Daebo-myeon, Pohang",
@@ -10101,7 +10012,7 @@
       "zh": "闻庆鸟岭关山脊环线",
       "vi": "Vòng đồi đèo Saejae Mungyeong",
       "id": "Loop Punggung Tanah Saejae Mungyeong",
-      "ko": "Mungyeong Saejae Pass Ridge Loop"
+      "ko": "문경새재 능선 둘레길"
     },
     "address": {
       "en": "Mungyeong-si, Gyeongbuk",
@@ -10135,7 +10046,7 @@
       "zh": "蔚珍望皮浜黎明贝壳漫步",
       "vi": "Đi bộ vỏ sò bình minh bãi Wangpi Uljin",
       "id": "Jalan Cangkang Fajar Pantai Wangpi Uljin",
-      "ko": "Uljin Wangpi Beach Dawn Shell Walk"
+      "ko": "울진 왕피천 새벽 조개산책"
     },
     "address": {
       "en": "Uljin-eup, Uljin",
@@ -10167,7 +10078,7 @@
       "zh": "云洞鳗鱼巷",
       "vi": "Hẻm lươn Ungdong",
       "id": "Gang Belut Ungdong",
-      "ko": "Ungdong Eel Alley"
+      "ko": "웅동 장어골목"
     },
     "address": {
       "en": "Ungdong, Changwon",
@@ -10199,7 +10110,7 @@
       "zh": "晋州南江夜市汤饭街",
       "vi": "Dãy gukbap chợ đêm Namgang Jinju",
       "id": "Deretan Gukbap Pasar Malam Namgang Jinju",
-      "ko": "Jinju Namgang Night Market Gukbap Row"
+      "ko": "진주 남강 야시장 국밥거리"
     },
     "address": {
       "en": "Geumseong-myeon, Jinju",
@@ -10231,7 +10142,7 @@
       "zh": "统营忠武紫菜包饭后巷",
       "vi": "Ngõ kimbap Chungmu Tongyeong",
       "id": "Gang Belakang Kimbap Chungmu Tongyeong",
-      "ko": "Tongyeong Chungmu Kimbap Back Alley"
+      "ko": "통영 충무김밥 골목"
     },
     "address": {
       "en": "Bongpyeong-dong, Tongyeong",
@@ -10295,7 +10206,7 @@
       "zh": "泗川航空航天剧集机库后台",
       "vi": "Backlot hangar drama hàng không Sacheon",
       "id": "Backlot Hanggar Drama Dirgantara Sacheon",
-      "ko": "Sacheon Aerospace Drama Hangar Backlot"
+      "ko": "사천 항공우주 드라마 격납고"
     },
     "address": {
       "en": "Sacheon-si, Gyeongnam",
@@ -10327,7 +10238,7 @@
       "zh": "金海伽倻王国剧集村角落",
       "vi": "Góc làng drama Vương quốc Gaya Gimhae",
       "id": "Sudut Desa Drama Kerajaan Gaya Gimhae",
-      "ko": "Gimhae Gaya Kingdom Drama Village Corner"
+      "ko": "김해 가야 드라마마을"
     },
     "address": {
       "en": "Gimhae-si, Gyeongnam",
@@ -10359,7 +10270,7 @@
       "zh": "梁山网漫巷地下室工作室",
       "vi": "Studio tầng hầm hẻm webtoon Yangsan",
       "id": "Studio Basement Gang Webtoon Yangsan",
-      "ko": "Yangsan Webtoon Alley Basement Studios"
+      "ko": "양산 웹툰골목 지하 스튜디오"
     },
     "address": {
       "en": "Yangsan-si, Gyeongnam",
@@ -10391,7 +10302,7 @@
       "zh": "密阳密阳阿里郎剧场后院",
       "vi": "Sân sau sân khấu drama Arirang Miryang",
       "id": "Halaman Belakang Panggung Drama Arirang Miryang",
-      "ko": "Miryang Miryang Arirang Drama Stage Backyard"
+      "ko": "밀양 밀양아리랑 공연장"
     },
     "address": {
       "en": "Miryang-si, Gyeongnam",
@@ -10423,7 +10334,7 @@
       "zh": "昌原汗蒸去角质名师巷",
       "vi": "Hẻm thầy scrub jjimjilbang Changwon",
       "id": "Gang Master Scrub Jjimjilbang Changwon",
-      "ko": "Changwon Jjimjilbang Scrub Master Alley"
+      "ko": "창원 찜질방 스크럽골목"
     },
     "address": {
       "en": "Palyong-dong, Changwon",
@@ -10455,7 +10366,7 @@
       "zh": "晋州丝蛋白护发沙龙",
       "vi": "Salon điều trị tóc protein tơ tằm Jinju",
       "id": "Salon Perawatan Rambut Protein Sutra Jinju",
-      "ko": "Jinju Silk Protein Hair Treatment Salon"
+      "ko": "진주 실크 단백질 헤어살롱"
     },
     "address": {
       "en": "Jinju-si, Gyeongnam",
@@ -10487,7 +10398,7 @@
       "zh": "统营海藻胶原蛋白港口面部护理",
       "vi": "Facial collagen rong biển bến cảng Tongyeong",
       "id": "Facial Kolagen Rumput Laut Dermaga Tongyeong",
-      "ko": "Tongyeong Seaweed Collagen Facial Dock"
+      "ko": "통영 해초 콜라겐 페이셜 부두"
     },
     "address": {
       "en": "Bongpyeong-dong, Tongyeong",
@@ -10519,7 +10430,7 @@
       "zh": "河东绿茶精华护肤吧",
       "vi": "Quầy da tinh chất trà xanh Hadong",
       "id": "Bar Kulit Esensi Teh Hijau Hadong",
-      "ko": "Hadong Green Tea Essence Skin Bar"
+      "ko": "하동 녹차 에센스 스킨바"
     },
     "address": {
       "en": "Hadong-eup, Hadong",
@@ -10583,7 +10494,7 @@
       "zh": "泗川陶瓷村窑烧演示",
       "vi": "Demo nung lò làng gốm Sacheon",
       "id": "Demo Pembakaran Kiln Desa Keramik Sacheon",
-      "ko": "Sacheon Pottery Village Kiln Firing Demo"
+      "ko": "사천도자기마을 가마 시연"
     },
     "address": {
       "en": "Sacheon-si, Gyeongnam",
@@ -10615,7 +10526,7 @@
       "zh": "金海伽倻古坟群故事漫步",
       "vi": "Đi bộ kể chuyện cánh đồng mộ Gaya Gimhae",
       "id": "Jalan Bercerita Ladang Makam Gaya Gimhae",
-      "ko": "Gimhae Gaya Tomb Field Storytelling Walk"
+      "ko": "김해 가야 고분군 이야기길"
     },
     "address": {
       "en": "Gimhae-si, Gyeongnam",
@@ -10647,7 +10558,7 @@
       "zh": "咸安花开市场民俗工艺市集",
       "vi": "Hội chợ thủ công dân gian chợ Hwagae Haman",
       "id": "Pasar Kerajinan Rakyat Pasar Hwagae Haman",
-      "ko": "Haman Hwagae Market Folk Craft Fair"
+      "ko": "함안 화개장터 민속공예장"
     },
     "address": {
       "en": "Haman-eup, Haman",
@@ -10679,7 +10590,7 @@
       "zh": "弥勒岛隐秘山脊步道",
       "vi": "Đường đồi ẩn đảo Mireukdo",
       "id": "Jalur Punggung Tersembunyi Pulau Mireukdo",
-      "ko": "Mireukdo Island Hidden Ridge Trail"
+      "ko": "거제 미륵도 숨은 능선길"
     },
     "address": {
       "en": "Bongpyeong-dong, Tongyeong",
@@ -10761,7 +10672,7 @@
       "zh": "花开溪谷樱花秘道",
       "vi": "Đường bí mật hoa anh đào thung lũng Hwagae",
       "id": "Jalan Rahasia Bunga Sakura Lembah Hwagae",
-      "ko": "Hwagae Valley Cherry Blossom Secret Path"
+      "ko": "화개골 벚꽃길"
     },
     "address": {
       "en": "Hadong-eup, Hadong",
@@ -10793,7 +10704,7 @@
       "zh": "梁山通度寺森林晨间环线",
       "vi": "Vòng sáng rừng chùa Tongdosa Yangsan",
       "id": "Loop Pagi Hutan Kuil Tongdosa Yangsan",
-      "ko": "Yangsan Tongdosa Temple Forest Morning Loop"
+      "ko": "양산 통도사 숲 아침 둘레길"
     },
     "address": {
       "en": "Yangsan-si, Gyeongnam",
@@ -13953,30 +13864,6 @@
       "province": "seoul"
     },
     "name": {
-      "ko": "올리브영 명동 타운",
-      "en": "Olribeuyeong Myeongdong Taun",
-      "ja": "Olribeuyeong Myeongdong Taun",
-      "zh": "Olribeuyeong Myeongdong Taun",
-      "vi": "Olribeuyeong Myeongdong Taun",
-      "id": "Olribeuyeong Myeongdong Taun"
-    },
-    "address": "서울특별시 중구 명동길 53",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb61weAZhmTlTIuwKI3mF4H3PgTF7obUOLLcfdm2OIEeQK-ZsF3jNm7fmW76HUCmXGAO_HHVKiEins1j_cso_i5EA8Cv6szDpFabFwdSjzRKXPVWUjD_JHOwgABzjIV2bKV9AeYPwOIVUQ4=w800-h600-k-no"
-  },
-  {
-    "theme": "k-beauty",
-    "region": {
-      "province": "seoul"
-    },
-    "name": {
       "ko": "케이뷰티샵 K-Beauty Shop",
       "en": "Keibyutisyap K-Beauty Shop",
       "ja": "Keibyutisyap K-Beauty Shop",
@@ -13998,26 +13885,27 @@
   {
     "theme": "k-beauty",
     "region": {
-      "province": "seoul"
+      "province": "seoul",
+      "district": "junggu"
     },
     "name": {
       "ko": "올리브영 센트럴 명동 타운",
-      "en": "Olribeuyeong Senteureol Myeongdong Taun",
-      "ja": "Olribeuyeong Senteureol Myeongdong Taun",
-      "zh": "Olribeuyeong Senteureol Myeongdong Taun",
-      "vi": "Olribeuyeong Senteureol Myeongdong Taun",
-      "id": "Olribeuyeong Senteureol Myeongdong Taun"
+      "en": "Olive Young Central Myeongdong Town",
+      "ja": "オリーブヤング セントラル明洞タウン",
+      "zh": "Olive Young 明洞中央店",
+      "vi": "Olive Young Central Myeongdong Town",
+      "id": "Olive Young Central Myeongdong Town"
     },
     "address": "서울특별시 중구 명동8길 27",
-    "rating": 4,
+    "rating": 4.5,
     "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
+      "en": "A large-scale health and beauty store featuring the latest K-beauty trends and brands.",
+      "ja": "最新のKビューティートレンドとブランドを集めた大規模なヘルス＆ビューティストアです。",
+      "zh": "一家大型健康美容店，汇集了最新的K-Beauty趋势和品牌。",
+      "vi": "Cửa hàng sức khỏe và sắc đẹp quy mô lớn với các xu hướng và thương hiệu K-beauty mới nhất.",
+      "id": "Toko kesehatan dan kecantikan skala besar yang menampilkan tren dan merek K-beauty terbaru."
     },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6ADgy6SZzzHFJqUl25j_NfiqlZNlc1SngeDQ5rHOAy0_ZWYKYIV1QiugeOa9zsbop00rfcr87Lbk_w9zfgYVIohFvalxduVGbVZLBQ9votT4YhjTwc7Xhd9rcQnUN4Nw99WAcajZ6wcD6P=w800-h600-k-no"
+    "imageUrl": "https://ldb-phinf.pstatic.net/20260906_278/1788621944490HAmde_JPEG/%BB%EA%B8%AE%BF%C0kv.jpg"
   },
   {
     "theme": "k-beauty",
@@ -14631,31 +14519,6 @@
     "theme": "k-beauty",
     "region": {
       "province": "seoul",
-      "district": "junggu"
-    },
-    "name": {
-      "ko": "올리브영 센트럴 명동 타운",
-      "en": "Olive Young Central Myeongdong Town",
-      "ja": "オリーブヤング セントラル明洞タウン",
-      "zh": "Olive Young 明洞中央店",
-      "vi": "Olive Young Central Myeongdong Town",
-      "id": "Olive Young Central Myeongdong Town"
-    },
-    "address": "서울특별시 중구 명동8길 27",
-    "rating": 4.5,
-    "description": {
-      "en": "A large-scale health and beauty store featuring the latest K-beauty trends and brands.",
-      "ja": "最新のKビューティートレンドとブランドを集めた大規模なヘルス＆ビューティストアです。",
-      "zh": "一家大型健康美容店，汇集了最新的K-Beauty趋势和品牌。",
-      "vi": "Cửa hàng sức khỏe và sắc đẹp quy mô lớn với các xu hướng và thương hiệu K-beauty mới nhất.",
-      "id": "Toko kesehatan dan kecantikan skala besar yang menampilkan tren dan merek K-beauty terbaru."
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20260906_278/1788621944490HAmde_JPEG/%BB%EA%B8%AE%BF%C0kv.jpg"
-  },
-  {
-    "theme": "k-beauty",
-    "region": {
-      "province": "seoul",
       "city": "seoul",
       "district": "junggu"
     },
@@ -14836,26 +14699,27 @@
     "theme": "sanhaeng",
     "region": {
       "province": "jeonnam",
-      "city": "jangseong"
+      "city": "jangseong",
+      "district": "bukha-myeon"
     },
     "name": {
       "ko": "내장산국립공원 백양사 지구",
-      "en": "Naejangsan National Park Baegyangsa District",
+      "en": "Naejangsan National Park Baegyangsa Temple Area",
       "ja": "内蔵山国立公園 白陽寺地区",
-      "zh": "内藏山国立公园 白阳寺地区",
+      "zh": "内藏山国立公园 白羊寺区域",
       "vi": "Khu vực chùa Baegyangsa Vườn quốc gia Naejangsan",
-      "id": "Distrik Baegyangsa Taman Nasional Naejangsan"
+      "id": "Area Kuil Baegyangsa Taman Nasional Naejangsan"
     },
     "address": "전라남도 장성군 북하면 약수리 148-2",
     "rating": 4.5,
     "description": {
       "en": "A serene area within Naejangsan National Park featuring the historic Baegyangsa Temple.",
       "ja": "歴史ある白陽寺がある内蔵山国立公園内の静かなエリアです。",
-      "zh": "内藏山国立公园内一个宁静的区域，拥有历史悠久的白阳寺。",
+      "zh": "内藏山国立公园内一个宁静的区域，拥有历史悠久的白羊寺。",
       "vi": "Một khu vực yên bình trong Vườn quốc gia Naejangsan với ngôi chùa Baegyangsa lịch sử.",
       "id": "Area tenang di dalam Taman Nasional Naejangsan yang menampilkan Kuil Baegyangsa yang bersejarah."
     },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SNQcZe3zJQtvSIro-g50vKZ6eUgBkDLZ5wctAJeW8J_wRzwC4dsar-TvLBz_oLORjQHwjnwutM0kMmpVrcVXHFB1aEq8XorxgpMuWVpfKs1SzxnC4_HOiaZ3QJbRj5jen_y16w=w800-h600-k-no"
+    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R-74kJz0ehi8jZS1KHu6z3BW0Evq1NKCW106DD3rwU3L3hM5UdhtOML9q1Ds6fQV-uCrjgknpeq4q1b8YR0MM067CFyPR8c6rznOUDau1Z-fEoGl4L2bk83Fdvzd5NBAP8dQ6Wtw=w800-h600-k-no"
   },
   {
     "theme": "sanhaeng",
@@ -15083,30 +14947,6 @@
     "imageUrl": "https://ldb-phinf.pstatic.net/20210513_222/16208680644751e7vd_JPEG/banner_x.jpg"
   },
   {
-    "theme": "urban-nature",
-    "region": {
-      "province": "busan"
-    },
-    "name": {
-      "ko": "이기대",
-      "en": "Igidae",
-      "ja": "Igidae",
-      "zh": "Igidae",
-      "vi": "Igidae",
-      "id": "Igidae"
-    },
-    "address": "부산광역시 남구 용호동 이기대공원로 105-20",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6rp0nAG7hJefE4XWJ9fg5P-tw4oiokJdEhdeWoP34j_lT5Z-9NoJHQghDDCDlnYczYrfiYTjaJH8tPSfdEFwtC454tBU9GqLUNW9lk5ee6VWMToO-hMEpoxyGxbuB4GiQPVqJx=w800-h600-k-no"
-  },
-  {
     "theme": "sanhaeng",
     "region": {
       "province": "jeonbuk",
@@ -15180,31 +15020,6 @@
       "vi": "Một công ty giải trí thuộc HYBE, nơi quản lý các nghệ sĩ K-pop nổi tiếng.",
       "id": "Agensi hiburan di bawah HYBE, rumah bagi artis K-pop populer."
     }
-  },
-  {
-    "theme": "k-beauty",
-    "region": {
-      "province": "busan",
-      "district": "haeundae"
-    },
-    "name": {
-      "ko": "센텀 스파랜드",
-      "en": "Centum Spaland",
-      "ja": "センタムスパランド",
-      "zh": "Centum Spa Land",
-      "vi": "Centum Spaland",
-      "id": "Centum Spaland"
-    },
-    "address": "부산광역시 해운대구 5435",
-    "rating": 4.5,
-    "description": {
-      "en": "A premium luxury spa and sauna complex offering a wide variety of themed baths and relaxation zones.",
-      "ja": "多様なテーマバスとリラクゼーションゾーンを備えたプレミアム豪華スパ・サウナ施設です。",
-      "zh": "一个提供多种主题浴池和放松区域的高端豪华水疗与桑拿综合体。",
-      "vi": "Một khu phức hợp spa và xông hơi cao cấp cung cấp nhiều loại bồn tắm theo chủ đề và khu vực thư giãn.",
-      "id": "Kompleks spa dan sauna mewah premium yang menawarkan berbagai macam pemandian bertema dan zona relaksasi."
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20191203_87/1575341414885fTB51_JPEG/%B3%D7%C0%CC%B9%F6_%C7%C3%B7%B9%C0%CC%BD%BA_%C0%CC%B9%CC%C1%F6.jpg"
   },
   {
     "theme": "hallyu",
@@ -15288,30 +15103,6 @@
       "province": "seoul"
     },
     "name": {
-      "ko": "하이브 본사",
-      "en": "Haibeu Bonsa",
-      "ja": "Haibeu Bonsa",
-      "zh": "Haibeu Bonsa",
-      "vi": "Haibeu Bonsa",
-      "id": "Haibeu Bonsa"
-    },
-    "address": "서울특별시 용산구 한강대로 42",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20260407_56/1775497357788XdT0R_JPEG/IMG_1252.jpeg"
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "seoul"
-    },
-    "name": {
       "ko": "빅히트",
       "en": "Bikhiteu",
       "ja": "Bikhiteu",
@@ -15333,74 +15124,27 @@
   {
     "theme": "hallyu",
     "region": {
-      "province": "seoul"
-    },
-    "name": {
-      "ko": "빌리프랩",
-      "en": "Bilripeuraep",
-      "ja": "Bilripeuraep",
-      "zh": "Bilripeuraep",
-      "vi": "Bilripeuraep",
-      "id": "Bilripeuraep"
-    },
-    "address": "서울특별시 용산구 한강대로 42",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SDMkyJXwtn2_dpT6B9WsXeMBFFw1fC6xocTEmSZOx36b3A3pP5ntuoGY2JC5TirVguyfpIiPgJXa5QQfLGnB-Xsu86iRNoPE_LOBAoyQN13N3OpAFm8X2V0TM4nlubWK2zxtT0=w800-h600-k-no"
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "seoul"
+      "province": "seoul",
+      "district": "yeongdeungpo"
     },
     "name": {
       "ko": "국회 보좌진 양성 STAFF'S INSIGHT",
-      "en": "Gukhoe Bojwajin Yangseong STAFFS INSIGHT",
-      "ja": "Gukhoe Bojwajin Yangseong STAFFS INSIGHT",
-      "zh": "Gukhoe Bojwajin Yangseong STAFFS INSIGHT",
-      "vi": "Gukhoe Bojwajin Yangseong STAFFS INSIGHT",
-      "id": "Gukhoe Bojwajin Yangseong STAFFS INSIGHT"
+      "en": "Staff's Insight",
+      "ja": "スタッフズ・インサイト",
+      "zh": "Staff's Insight",
+      "vi": "Staff's Insight",
+      "id": "Staff's Insight"
     },
-    "address": "더하우스소호 1323호, 영등포구 서울특별시 대한민국",
+    "address": "서울특별시 영등포구 더하우스소호 1323호",
     "rating": 4,
     "description": {
-      "en": "국회 보좌진 양성 STAFF'S INSIGHT — a spot surfaced from Naver/Google local discovery.",
-      "ja": "국회 보좌진 양성 STAFF'S INSIGHT — a spot surfaced from Naver/Google local discovery.",
-      "zh": "국회 보좌진 양성 STAFF'S INSIGHT — a spot surfaced from Naver/Google local discovery.",
-      "vi": "국회 보좌진 양성 STAFF'S INSIGHT — a spot surfaced from Naver/Google local discovery.",
-      "id": "국회 보좌진 양성 STAFF'S INSIGHT — a spot surfaced from Naver/Google local discovery."
+      "en": "An educational center for training National Assembly aides.",
+      "ja": "国会補佐官を育成するための教育センターです。",
+      "zh": "培养国会助手的人才培训中心。",
+      "vi": "Trung tâm đào tạo trợ lý Quốc hội.",
+      "id": "Pusat pendidikan untuk pelatihan staf Majelis Nasional."
     },
-    "imageUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLeWZzgL5c9JXxS6QLBupEphQyETgCoohTCZ3__jgL3anGjCZFFlPOK4_xUc7WmAi1yHgGHjo2U74Gawzaio6R8aJTiSD5i8gFQIPckN3VkcQRjlYxOc5-7wvL6UZgtsse_3X6Lr=w800-h600-k-no"
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "gangwon"
-    },
-    "name": {
-      "ko": "속초시",
-      "en": "Sokchosi",
-      "ja": "Sokchosi",
-      "zh": "Sokchosi",
-      "vi": "Sokchosi",
-      "id": "Sokchosi"
-    },
-    "address": "속초시",
-    "rating": 4,
-    "description": {
-      "en": "속초시 — a spot surfaced from Naver/Google local discovery.",
-      "ja": "속초시 — a spot surfaced from Naver/Google local discovery.",
-      "zh": "속초시 — a spot surfaced from Naver/Google local discovery.",
-      "vi": "속초시 — a spot surfaced from Naver/Google local discovery.",
-      "id": "속초시 — a spot surfaced from Naver/Google local discovery."
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7PlwyrEQzDNH_fm-ULrGHbtQWPn1SuauQV1ewx4vAfLpiF-HCXE6ecbRERaANe7wttNqqjMMTfsYhMudyiIQyKJP5ekG0GTSjGiu-EYAnnYcEs7EM_ynSjQ-vUOIz4942gJgo=w800-h600-k-no"
+    "imageUrl": "https://ldb-phinf.pstatic.net/20150831_85/1440999999023sWm0S_JPEG/106977538145565_0.jpg"
   },
   {
     "theme": "k-beauty",
@@ -15427,78 +15171,6 @@
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Sml4PwezH2tpRZ2QZfKMt2S_lfdWVqdWQYYfrjwA5pJfY2l8g84IinVqBn7OsHj_HJoAqM3u5pZheZ-HnLA00v-3TWp5ESJA4TLyU32B1sFa5W9ZISSlIlxU4WisxhfPn4gzb1tm8z83jV=w800-h600-k-no"
   },
   {
-    "theme": "k-beauty",
-    "region": {
-      "province": "busan"
-    },
-    "name": {
-      "ko": "스파랜드 신세계백화점 센텀시티점",
-      "en": "Seuparaendeu Sinsegyebaekhwajeom Senteomsitijeom",
-      "ja": "Seuparaendeu Sinsegyebaekhwajeom Senteomsitijeom",
-      "zh": "Seuparaendeu Sinsegyebaekhwajeom Senteomsitijeom",
-      "vi": "Seuparaendeu Sinsegyebaekhwajeom Senteomsitijeom",
-      "id": "Seuparaendeu Sinsegyebaekhwajeom Senteomsitijeom"
-    },
-    "address": "부산광역시 해운대구 센텀남대로 35",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20191203_87/1575341414885fTB51_JPEG/%B3%D7%C0%CC%B9%F6_%C7%C3%B7%B9%C0%CC%BD%BA_%C0%CC%B9%CC%C1%F6.jpg"
-  },
-  {
-    "theme": "k-beauty",
-    "region": {
-      "province": "busan"
-    },
-    "name": {
-      "ko": "센텀 스파랜드",
-      "en": "Senteom Seuparaendeu",
-      "ja": "Senteom Seuparaendeu",
-      "zh": "Senteom Seuparaendeu",
-      "vi": "Senteom Seuparaendeu",
-      "id": "Senteom Seuparaendeu"
-    },
-    "address": "부산광역시 해운대구 5435",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SFVfk9WVx2lCW4f-gqTLEfsw9S-wKcn9UMkgBNeFf8iYYvkr_JpOHdVYFbbwc5WLbxqB2kTC8RT1Acu3ajv5p6taVCOSXV0AU4qQtSC87jOIFMuM367IihYbRENvidfy2f6f5c0Xn0T7g=w800-h600-k-no"
-  },
-  {
-    "theme": "k-culture",
-    "region": {
-      "province": "gyeongbuk"
-    },
-    "name": {
-      "ko": "안동 하회마을",
-      "en": "Andong Hahoemaeul",
-      "ja": "Andong Hahoemaeul",
-      "zh": "Andong Hahoemaeul",
-      "vi": "Andong Hahoemaeul",
-      "id": "Andong Hahoemaeul"
-    },
-    "address": "경상북도 안동시 풍천면 전서로 186",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QUM3BI-evjb_U7906g8lF4Uq7f2ri4kfQSlkW1XEGudS5ludnU89GuikGCXPneUxNPhAkUD0DCW4Il9RaTNrBtclLPm28sWBtdM38Gx5ZhFfXT38_QagS5ibMjr0c7OGnLPUlg7sLUc0cl=w800-h600-k-no"
-  },
-  {
     "theme": "k-culture",
     "region": {
       "province": "gyeongbuk"
@@ -15521,102 +15193,6 @@
       "id": ""
     },
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9TlJbuc6UAN-VxEHRXOFY72QSJiPaavpOWxieOEg6Sjz-pdVLzlj3GWfSfjrouENK7jAQW-bnh70AC1vtlXv43zmkKvs0gA5EQCmcU2T4Qjp1JIe-RB8sB6ehLMbzNl8WGl14KWuw=w800-h600-k-no"
-  },
-  {
-    "theme": "k-culture",
-    "region": {
-      "province": "gyeongbuk"
-    },
-    "name": {
-      "ko": "하회마을 북촌댁(화경당)",
-      "en": "Hahoemaeul Bukchondaekhwagyeongdang",
-      "ja": "Hahoemaeul Bukchondaekhwagyeongdang",
-      "zh": "Hahoemaeul Bukchondaekhwagyeongdang",
-      "vi": "Hahoemaeul Bukchondaekhwagyeongdang",
-      "id": "Hahoemaeul Bukchondaekhwagyeongdang"
-    },
-    "address": "경상북도 안동시 풍천면 하회리 706",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20240729_14/1722234332467gtOo0_JPEG/main_bg.jpg"
-  },
-  {
-    "theme": "k-culture",
-    "region": {
-      "province": "gyeongbuk"
-    },
-    "name": {
-      "ko": "하회마을",
-      "en": "Hahoemaeul",
-      "ja": "Hahoemaeul",
-      "zh": "Hahoemaeul",
-      "vi": "Hahoemaeul",
-      "id": "Hahoemaeul"
-    },
-    "address": "경상북도 안동시 풍천면 하회리",
-    "rating": 4,
-    "description": {
-      "en": "하회마을 — a spot surfaced from Naver/Google local discovery.",
-      "ja": "하회마을 — a spot surfaced from Naver/Google local discovery.",
-      "zh": "하회마을 — a spot surfaced from Naver/Google local discovery.",
-      "vi": "하회마을 — a spot surfaced from Naver/Google local discovery.",
-      "id": "하회마을 — a spot surfaced from Naver/Google local discovery."
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20210513_222/16208680644751e7vd_JPEG/banner_x.jpg"
-  },
-  {
-    "theme": "urban-nature",
-    "region": {
-      "province": "busan"
-    },
-    "name": {
-      "ko": "이기대 해안산책로",
-      "en": "Igidae Haeansanchaekro",
-      "ja": "Igidae Haeansanchaekro",
-      "zh": "Igidae Haeansanchaekro",
-      "vi": "Igidae Haeansanchaekro",
-      "id": "Igidae Haeansanchaekro"
-    },
-    "address": "부산광역시 남구 용호동 산 129-1",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4Y4V3D-1_bw7oV__KSPGWz-w-SZo5axJO8yxtrk_2tVuISYYJXC0XFN2_ZJEmLeBEAB9VPES3Vo2_N9aRg_4NeinwuevuBK-SL4MXL-_gnuZ71PwYfCspSskX08n9zFHcCotak=w800-h600-k-no"
-  },
-  {
-    "theme": "urban-nature",
-    "region": {
-      "province": "busan"
-    },
-    "name": {
-      "ko": "이기대 수변공원",
-      "en": "Igidae Subyeongongwon",
-      "ja": "Igidae Subyeongongwon",
-      "zh": "Igidae Subyeongongwon",
-      "vi": "Igidae Subyeongongwon",
-      "id": "Igidae Subyeongongwon"
-    },
-    "address": "부산광역시 남구 용호동 산122",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QMn4COTB93NXbgehNFikumzM8sQlPph42LaruIsopF25oep7nP2BNYLjE7ycvS-Z2jDZDGhsxfBrWlJp_AmpdQxAHgK1DSgWgLic75aSATuBbFAJehfAnIDW7uJtZ2IdLpsoVX=w800-h600-k-no"
   },
   {
     "theme": "urban-nature",
@@ -15643,126 +15219,6 @@
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7pUSqpj0p9aqMx77yxO9Z1WkhO1rkMm8d6nTvwMC66OmBaN9hNGqdFDZIp7rc_AMyFoXu3xxTtOASMudMTF6WpY3KtnuTUV73mZjSSvt9LJd-AtcgcnZKh073SiWlvFkAX0z3BI7vdCMQ=w800-h600-k-no"
   },
   {
-    "theme": "sanhaeng",
-    "region": {
-      "province": "seoul"
-    },
-    "name": {
-      "ko": "내장산",
-      "en": "Naejangsan",
-      "ja": "Naejangsan",
-      "zh": "Naejangsan",
-      "vi": "Naejangsan",
-      "id": "Naejangsan"
-    },
-    "address": "정읍시",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6SMcxDsMhIadixLKGh_SDFtjW-4yTNVdFhPJMbtMFoSy7i0luyCPEbTKoHKl0esBvzP7qJOmS18nwPLxh5zjOTPqTl2LJldEOw3Yg_0nlhsonb4xo_HHCbczsN32kBVZbXdeHKmk2yazo=w800-h600-k-no"
-  },
-  {
-    "theme": "sanhaeng",
-    "region": {
-      "province": "jeonnam"
-    },
-    "name": {
-      "ko": "내장산국립공원 백양사 지구",
-      "en": "Naejangsangukripgongwon Baekyangsa Jigu",
-      "ja": "Naejangsangukripgongwon Baekyangsa Jigu",
-      "zh": "Naejangsangukripgongwon Baekyangsa Jigu",
-      "vi": "Naejangsangukripgongwon Baekyangsa Jigu",
-      "id": "Naejangsangukripgongwon Baekyangsa Jigu"
-    },
-    "address": "전라남도 장성군 북하면 약수리 148-2",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7Y_uC4jqTpYJQCieo9Kj_qahekEUC7RUBAUigb86PGU3eekZ4Salg3EuWSn8A4MM-7dGmMf-D7xJQ0Sjhl9TwTy824Y8UjckXlrV7STEIlZQKfAMdV5VHnQTW069jrj7QxIo3I6gVYtQhS=w800-h600-k-no"
-  },
-  {
-    "theme": "sanhaeng",
-    "region": {
-      "province": "jeonbuk"
-    },
-    "name": {
-      "ko": "내장산 신선봉",
-      "en": "Naejangsan Sinseonbong",
-      "ja": "Naejangsan Sinseonbong",
-      "zh": "Naejangsan Sinseonbong",
-      "vi": "Naejangsan Sinseonbong",
-      "id": "Naejangsan Sinseonbong"
-    },
-    "address": "전북특별자치도 순창군 복흥면 봉덕리 산8-2",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb4e4Iey-mpXr9ygVTG9Q7W_RZwloo8PCqUv4Awa3PUIp6naLOQA7aG_WprdWKiSY5y2xfYTqcN8o84ndw8bq1BnmzGtXNtSfMgCtwQH-ho4cv-KsLv1KZx8fejVcnZgBQhTHQZM=w800-h600-k-no"
-  },
-  {
-    "theme": "sanhaeng",
-    "region": {
-      "province": "jeonbuk"
-    },
-    "name": {
-      "ko": "내장산국립공원",
-      "en": "Naejangsangukripgongwon",
-      "ja": "Naejangsangukripgongwon",
-      "zh": "Naejangsangukripgongwon",
-      "vi": "Naejangsangukripgongwon",
-      "id": "Naejangsangukripgongwon"
-    },
-    "address": "전북특별자치도 정읍시 내장산로 936",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb6UM4PmX50b89X_t9JiGL_UABBNVsIo37UguozlmuipVrvsCknBNRwUgqD5UQWJqO80QEq1SJH-dQNxlLVc2USq-WkRFjcgPLSoWVaG_dxuwcKPobf7hBXngcNeiqw-JXXkpTk2=w800-h600-k-no"
-  },
-  {
-    "theme": "sanhaeng",
-    "region": {
-      "province": "jeonbuk"
-    },
-    "name": {
-      "ko": "내장산 단풍생태공원",
-      "en": "Naejangsan Danpungsaengtaegongwon",
-      "ja": "Naejangsan Danpungsaengtaegongwon",
-      "zh": "Naejangsan Danpungsaengtaegongwon",
-      "vi": "Naejangsan Danpungsaengtaegongwon",
-      "id": "Naejangsan Danpungsaengtaegongwon"
-    },
-    "address": "전북특별자치도 정읍시 내장동 559-2",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9S6GsGlRft1PXWf3vj6bYcOGPhpgSNZhTYBTFW4s7Ip3mmg4oSZ55rmKivrNJbAT-Er1EKI6iFQ0LRDTE0KSZh5riduSLOz7loMvTnntkM56t8Vkx78XCToPgXk0xqza_HbFlct=w800-h600-k-no"
-  },
-  {
     "theme": "k-beauty",
     "region": {
       "province": "seoul",
@@ -15787,81 +15243,6 @@
       "id": "Destinasi kecantikan di Myeongdong yang menyediakan produk dan layanan K-beauty terkurasi."
     },
     "imageUrl": "https://ldb-phinf.pstatic.net/20251204_142/1764831491429VUBnO_PNG/KakaoTalk_20250923_150747328_01.png"
-  },
-  {
-    "theme": "urban-nature",
-    "region": {
-      "province": "seoul"
-    },
-    "name": {
-      "ko": "유성온천공원",
-      "en": "Yuseongoncheongongwon",
-      "ja": "Yuseongoncheongongwon",
-      "zh": "Yuseongoncheongongwon",
-      "vi": "Yuseongoncheongongwon",
-      "id": "Yuseongoncheongongwon"
-    },
-    "address": "대전광역시 유성구 봉명동 계룡로59번길",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb58usZPy28ch770oFtd9Yo18KoN6kic-IakLYNJTfkvwOA-HLzPF2-NiIZXuHQ6QEPf_pQ2fnoTsNwDdyC1aRO7uUpSlvJjRrZm8N_otTgnOd0iqvbv5eEj0GVucM3id9gg4jxSng=w800-h600-k-no"
-  },
-  {
-    "theme": "sanhaeng",
-    "region": {
-      "province": "jeonnam",
-      "city": "jangseong",
-      "district": "bukha-myeon"
-    },
-    "name": {
-      "ko": "내장산국립공원 백양사 지구",
-      "en": "Naejangsan National Park Baegyangsa Temple Area",
-      "ja": "内蔵山国立公園 白陽寺地区",
-      "zh": "内藏山国立公园 白羊寺区域",
-      "vi": "Khu vực chùa Baegyangsa Vườn quốc gia Naejangsan",
-      "id": "Area Kuil Baegyangsa Taman Nasional Naejangsan"
-    },
-    "address": "전라남도 장성군 북하면 약수리 148-2",
-    "rating": 4.5,
-    "description": {
-      "en": "A serene area within Naejangsan National Park featuring the historic Baegyangsa Temple.",
-      "ja": "歴史ある白陽寺がある内蔵山国立公園内の静かなエリアです。",
-      "zh": "内藏山国立公园内一个宁静的区域，拥有历史悠久的白羊寺。",
-      "vi": "Một khu vực yên bình trong Vườn quốc gia Naejangsan với ngôi chùa Baegyangsa lịch sử.",
-      "id": "Area tenang di dalam Taman Nasional Naejangsan yang menampilkan Kuil Baegyangsa yang bersejarah."
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9R-74kJz0ehi8jZS1KHu6z3BW0Evq1NKCW106DD3rwU3L3hM5UdhtOML9q1Ds6fQV-uCrjgknpeq4q1b8YR0MM067CFyPR8c6rznOUDau1Z-fEoGl4L2bk83Fdvzd5NBAP8dQ6Wtw=w800-h600-k-no"
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "seoul",
-      "district": "yeongdeungpo"
-    },
-    "name": {
-      "ko": "국회 보좌진 양성 STAFF'S INSIGHT",
-      "en": "Staff's Insight",
-      "ja": "スタッフズ・インサイト",
-      "zh": "Staff's Insight",
-      "vi": "Staff's Insight",
-      "id": "Staff's Insight"
-    },
-    "address": "서울특별시 영등포구 더하우스소호 1323호",
-    "rating": 4,
-    "description": {
-      "en": "An educational center for training National Assembly aides.",
-      "ja": "国会補佐官を育成するための教育センターです。",
-      "zh": "培养国会助手的人才培训中心。",
-      "vi": "Trung tâm đào tạo trợ lý Quốc hội.",
-      "id": "Pusat pendidikan untuk pelatihan staf Majelis Nasional."
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20150831_85/1440999999023sWm0S_JPEG/106977538145565_0.jpg"
   },
   {
     "theme": "hallyu",
@@ -16175,30 +15556,6 @@
       "province": "jeju"
     },
     "name": {
-      "ko": "올레길 6코스",
-      "en": "Olregil 6koseu",
-      "ja": "Olregil 6koseu",
-      "zh": "Olregil 6koseu",
-      "vi": "Olregil 6koseu",
-      "id": "Olregil 6koseu"
-    },
-    "address": "제주특별자치도 서귀포시 칠십리로",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20150901_192/1441070459724QqnWW_JPEG/166253614730039_0.jpg"
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "jeju"
-    },
-    "name": {
       "ko": "[제주올레 7코스] 제주올레 여행자센터-월평 올레",
       "en": "Jejuolre 7koseu Jejuolre Yeohaengjasenteo-wolpyeong Olre",
       "ja": "Jejuolre 7koseu Jejuolre Yeohaengjasenteo-wolpyeong Olre",
@@ -16216,30 +15573,6 @@
       "id": ""
     },
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Ts7KD4_3kImAmgL4o4RwNfXcjeiggq_VpV1wrpiwCRokN0dkwqA8EbvDiq6xNRrzWjMFAPpFOjdiMZHNOZoxaYOfwj5t_toi7clvDo4VrGfhvURcVQKfgAXZzVTzZw57Uamp0C=w800-h600-k-no"
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "jeju"
-    },
-    "name": {
-      "ko": "올레길 7코스",
-      "en": "Olregil 7koseu",
-      "ja": "Olregil 7koseu",
-      "zh": "Olregil 7koseu",
-      "vi": "Olregil 7koseu",
-      "id": "Olregil 7koseu"
-    },
-    "address": "제주특별자치도 서귀포시 서홍동 795-4",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://ldb-phinf.pstatic.net/20201227_59/1609026165197IhroU_JPEG/y40ZHscW-FhD301z7XS_iMLZ.jpg"
   },
   {
     "theme": "hallyu",
@@ -16319,78 +15652,6 @@
       "province": "busan"
     },
     "name": {
-      "ko": "순천 드라마 촬영장",
-      "en": "Suncheon Deurama Chwalyeongjang",
-      "ja": "Suncheon Deurama Chwalyeongjang",
-      "zh": "Suncheon Deurama Chwalyeongjang",
-      "vi": "Suncheon Deurama Chwalyeongjang",
-      "id": "Suncheon Deurama Chwalyeongjang"
-    },
-    "address": "순천시 비례골길 24 전남광주통합특별시",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QTrYxKB3WjcEK6jiIc04aV8oanAtKR0yVXHrgRbu8Vd9sgXs7suoMTRAx_z75HK-pKxW-UIFg0rl4K08VbPAlTeW9Q7W4QlQY4RZcaibU1bawbBauEG_-LsRVh1SDJXFUP3An39A=w800-h600-k-no"
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "busan"
-    },
-    "name": {
-      "ko": "해운대 영화의 거리",
-      "en": "Haeundae Yeonghwaui Geori",
-      "ja": "Haeundae Yeonghwaui Geori",
-      "zh": "Haeundae Yeonghwaui Geori",
-      "vi": "Haeundae Yeonghwaui Geori",
-      "id": "Haeundae Yeonghwaui Geori"
-    },
-    "address": "부산광역시 해운대구 우동",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QWkmzs1-4Jj-21tNzSq5jgzYsqC06dCaLjusXKhc_lI-VIMwJnEJwJZNCuxoOF12d_-edF4XfNnG98DZfJbmzpYqVlAVFKP2xv832a8ZGnbohqmChy71pAruW1wLxzF0p7Baz-=w800-h600-k-no"
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "busan"
-    },
-    "name": {
-      "ko": "부산영화촬영스튜디오",
-      "en": "Busanyeonghwachwalyeongseutyudio",
-      "ja": "Busanyeonghwachwalyeongseutyudio",
-      "zh": "Busanyeonghwachwalyeongseutyudio",
-      "vi": "Busanyeonghwachwalyeongseutyudio",
-      "id": "Busanyeonghwachwalyeongseutyudio"
-    },
-    "address": "부산광역시 해운대구 해운대해변로 52",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9ScIESBLOMjdXZxti_Z27w3QCTvzjl68r6DfsGZAZvjpQW0FaUGQKY3xG5paVZmTv1gwQrwU7GsnUISzx9rEDj8a3joXhhqd8rAOI9QOY3pAA3vWg2oKB4ruZ8NM_6Xdr5NHMNNSQ=w800-h600-k-no"
-  },
-  {
-    "theme": "hallyu",
-    "region": {
-      "province": "busan"
-    },
-    "name": {
       "ko": "청사포 다릿돌전망대",
       "en": "Cheongsapo Daritdoljeonmangdae",
       "ja": "Cheongsapo Daritdoljeonmangdae",
@@ -16456,30 +15717,6 @@
       "id": ""
     },
     "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QzAnzRSMQCANnH2gEk_wx0gqZCDp_QGerBvhWLREDvoDgv1UveWHN-UTUgmrKyGpakU2yLr8LpA9GmiM57ZLvtjLNeq2M8euNbxGny93KstjL9GQdFPkb4MUS9P9kdq9kJMqKFLb8NoiU=w800-h600-k-no"
-  },
-  {
-    "theme": "sanhaeng",
-    "region": {
-      "province": "jeonbuk"
-    },
-    "name": {
-      "ko": "내장산 케이블카",
-      "en": "Naejangsan Keibeulka",
-      "ja": "Naejangsan Keibeulka",
-      "zh": "Naejangsan Keibeulka",
-      "vi": "Naejangsan Keibeulka",
-      "id": "Naejangsan Keibeulka"
-    },
-    "address": "전북특별자치도 정읍시 내장산로 1179-11",
-    "rating": 4,
-    "description": {
-      "en": "",
-      "ja": "",
-      "zh": "",
-      "vi": "",
-      "id": ""
-    },
-    "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7lb_0-94IFQuUDjZVjRu-SuxG5rGNR2uLki1wgJT2X8wuJGmEhx8x_o_pDyssVvoRKX2BevuYVvYnZA0CAw1Xdt8vZh0UdZWmQ_jYYW5JYvMe2YlK57Mf_28JEqsWfzV5Y8Srz=w800-h600-k-no"
   },
   {
     "theme": "k-food",

@@ -1,0 +1,19 @@
+{
+  "source": "rules",
+  "overall": "degraded",
+  "summary": "Deterministic fallback plan from health findings. NVIDIA review was unavailable.",
+  "recommendedRepairs": [
+    "attach-images",
+    "retry-reviews",
+    "refresh-map-links",
+    "normalize-places",
+    "repair-labels"
+  ],
+  "skip": [],
+  "notes": [
+    "high: 2 place(s) missing imageUrl",
+    "high: 79 review scrape error(s), 134 empty review set(s)",
+    "medium: 58 place(s) lack a verified Google place URL",
+    "low: gyeongnam holds 26.5% of places"
+  ]
+}

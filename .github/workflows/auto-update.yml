@@ -37,9 +37,15 @@ jobs:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: node scraper/processor.js
 
+      - name: Organize catalog and drop overlaps
+        run: |
+          npm run catalog:organize
+          npm run validate-places
+          npm run validate-images
+
       - name: Commit and push if data changed
         run: |
-          if git diff --quiet -- src/data/crawled_places.json src/data/travel_trends.json; then
+          if git diff --quiet -- src/data/crawled_places.json src/data/travel_trends.json src/data/place_reviews.json src/data/place_map_links.json docs/ops/catalog; then
             echo "No changes detected in curated place/trend data"
             exit 0
           fi
@@ -52,7 +58,15 @@ jobs:
           MSG="Auto-update curated places"
           PLACES_FILE="src/data/crawled_places.json"
           TRENDS_FILE="src/data/travel_trends.json"
+          REVIEWS_FILE="src/data/place_reviews.json"
+          MAPS_FILE="src/data/place_map_links.json"
           cp "$PLACES_FILE" /tmp/crawled_places.generated.json
+          cp "$REVIEWS_FILE" /tmp/place_reviews.generated.json
+          cp "$MAPS_FILE" /tmp/place_map_links.generated.json
+          if [ -d docs/ops/catalog ]; then
+            rm -rf /tmp/catalog-ops.generated
+            cp -a docs/ops/catalog /tmp/catalog-ops.generated
+          fi
           if [ -f "$TRENDS_FILE" ]; then
             cp "$TRENDS_FILE" /tmp/travel_trends.generated.json
           else
@@ -63,14 +77,24 @@ jobs:
             git fetch origin master
             git reset --hard origin/master
             cp /tmp/crawled_places.generated.json "$PLACES_FILE"
+            cp /tmp/place_reviews.generated.json "$REVIEWS_FILE"
+            cp /tmp/place_map_links.generated.json "$MAPS_FILE"
+            if [ -d /tmp/catalog-ops.generated ]; then
+              rm -rf docs/ops/catalog
+              mkdir -p docs/ops
+              cp -a /tmp/catalog-ops.generated docs/ops/catalog
+            fi
             if [ -f /tmp/travel_trends.generated.json ]; then
               cp /tmp/travel_trends.generated.json "$TRENDS_FILE"
             fi
-            if git diff --quiet -- "$PLACES_FILE" "$TRENDS_FILE"; then
+            if git diff --quiet -- "$PLACES_FILE" "$TRENDS_FILE" "$REVIEWS_FILE" "$MAPS_FILE" docs/ops/catalog; then
               echo "Remote already has the same places/trend content; nothing to push."
               exit 0
             fi
-            git add "$PLACES_FILE"
+            git add "$PLACES_FILE" "$REVIEWS_FILE" "$MAPS_FILE"
+            if [ -d docs/ops/catalog ]; then
+              git add docs/ops/catalog
+            fi
             if [ -f "$TRENDS_FILE" ]; then
               git add "$TRENDS_FILE"
             fi

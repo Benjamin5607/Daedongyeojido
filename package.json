@@ -17,6 +17,7 @@
     "attach-images": "node scripts/attach-place-images.js",
     "validate-images": "node scripts/validate-place-images.js",
     "normalize-places": "node scripts/normalize-places.js",
+    "catalog:organize": "node scripts/organize-catalog.js",
     "validate-places": "node scripts/validate-places-schema.js",
     "health:collect": "node scripts/run-with-env.mjs scripts/ops/collect-health.mjs",
     "health:weekly": "node scripts/run-with-env.mjs scripts/ops/weekly-self-heal.mjs",

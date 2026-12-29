@@ -238,10 +238,10 @@ async function crawlGoogleMaps(optionsOrOverride) {
  * @returns {RawPlace[]}
  */
 function dedupePlaces(places) {
-  const seen = new Set();
   const { isGarbagePoiName, resolveNameText } = require("./placeQuality");
+  const { dedupeCatalog } = require("./placeIdentity");
 
-  return places.filter((place) => {
+  const filtered = places.filter((place) => {
     if (place.permanentlyClosed) {
       console.log(`Removing permanently closed place: ${place.name}`);
       return false;
@@ -252,12 +252,10 @@ function dedupePlaces(places) {
       console.log(`[security] Dropping garbage/vague POI entry: "${name}"`);
       return false;
     }
-
-    const key = `${name}|${place.address}`.toLowerCase();
-    if (seen.has(key)) return false;
-    seen.add(key);
     return true;
   });
+
+  return dedupeCatalog(filtered).places;
 }
 
 /**

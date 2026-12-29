@@ -1,0 +1,100 @@
+name: Organize catalog and remove duplicates
+
+on:
+  schedule:
+    # Sunday 10:00 UTC — after the 02:00 UTC place crawl (KST 19:00 / MYT 18:00)
+    - cron: "0 10 * * 0"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Analyze only; do not rewrite JSON"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  organize:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Organize catalog without AI
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            npm run catalog:organize -- --dry-run
+          else
+            npm run catalog:organize
+            npm run validate-places
+            npm run validate-images
+          fi
+
+      - name: Write job summary
+        if: always()
+        run: |
+          if [ -f docs/ops/catalog/latest.md ]; then
+            cat docs/ops/catalog/latest.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Commit and push organized catalog
+        if: ${{ github.event.inputs.dry_run != 'true' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          MSG="chore(catalog): organize places and remove duplicates"
+          FILES=(
+            src/data/crawled_places.json
+            src/data/place_reviews.json
+            src/data/place_map_links.json
+            docs/ops/catalog/latest.json
+            docs/ops/catalog/latest.md
+          )
+
+          TMPDIR_ART="$(mktemp -d)"
+          for file in "${FILES[@]}"; do
+            if [ -f "$file" ]; then
+              mkdir -p "$TMPDIR_ART/$(dirname "$file")"
+              cp "$file" "$TMPDIR_ART/$file"
+            fi
+          done
+
+          for attempt in 1 2 3 4 5; do
+            git fetch origin master
+            git reset --hard origin/master
+            for file in "${FILES[@]}"; do
+              if [ -f "$TMPDIR_ART/$file" ]; then
+                mkdir -p "$(dirname "$file")"
+                cp "$TMPDIR_ART/$file" "$file"
+              fi
+            done
+            git add "${FILES[@]}"
+            if git diff --cached --quiet; then
+              echo "Remote already has the same organized catalog; nothing to push."
+              exit 0
+            fi
+            git commit -m "$MSG"
+            if git push origin HEAD:master; then
+              echo "Pushed successfully (attempt ${attempt})"
+              exit 0
+            fi
+            echo "Push race (attempt ${attempt}); retrying..."
+            sleep $((attempt * 4))
+          done
+          echo "ERROR: failed to push after retries" >&2
+          exit 1

@@ -1,0 +1,50 @@
+{
+  "queueId": "sq_20261230172835_i7342q",
+  "slug": "nojasan-2nd-observatory-dongbu",
+  "theme": "sanhaeng",
+  "format": "trend",
+  "slot": "evening",
+  "trend": {
+    "label": "거제 야호!",
+    "source": "trend-crawl",
+    "updatedAt": "2026-08-16T05:13:48.216Z"
+  },
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2026-12-30 19:00",
+    "slot": "evening"
+  },
+  "alt_text": "노자산 제2전망대 (Nojasan 2nd Observatory) — dongbu, gyeongnam — sanhaeng",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreaHiking",
+    "#Sanhaeng",
+    "#등산",
+    "#산행",
+    "#KoreaTrails",
+    "#거제야호",
+    "#TravelTrend"
+  ],
+  "imageFile": "image.jpg",
+  "imageSourceUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7uMUGZb_F6iB7ns9VifbcRkQh7n5v0ULq0zztbs9onp9vqpJof0EPMlqYcPA3Ha7vcvuOlvbBQfTyVmqSgpCFO2xw5g_iVbFfApXmH9ltf_cExq45IqlaGAzbJF4XVw_qp1dQt-JaMiqta=w800-h600-k-no",
+  "imageContentType": "image/jpeg",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "노자산 제2전망대",
+    "en": "Nojasan 2nd Observatory"
+  },
+  "descriptionEn": "The second observatory on Nojasan Mountain in Geoje",
+  "exportedAt": "2026-12-30T17:28:36.119Z"
+}

@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-30T08:47:50.726Z",
+  "updatedAt": "2026-12-30T17:28:36.124Z",
   "items": [
+    {
+      "id": "sq_20261230172835_i7342q",
+      "status": "exported",
+      "slot": "evening",
+      "format": "trend",
+      "slug": "nojasan-2nd-observatory-dongbu",
+      "theme": "sanhaeng",
+      "caption": "노자산 제2전망대 — 「거제 야호!」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/nojasan-2nd-observatory-dongbu\n\nNojasan 2nd Observatory\nThe second observatory on Nojasan Mountain in Geoje\n“케이블카나, 등산 모두 가능한 곳이예요. 날씨가 좋으면 멀리멀리 보일 것 같은 아주 시원한 전망대네요. 정상으로 시간이 너무 늦어서 못갔지만, 담에는 꼭 가보구 싶어요. 제 2전망대 뿐 아니라 건물의 젤 위층에 계단으로 끝까지 올라가는 것두 꼭 추천!! 약간의 차이지만 또 새로운 느낌…”\nGuide: https://daedongyeojido-nine.vercel.app/places/nojasan-2nd-observatory-dongbu\n🔥 Trend: 거제 야호!\n\nTraveler note: 케이블카나, 등산 모두 가능한 곳이예요. 날씨가 좋으면 멀리멀리 보일 것 같은 아주 시원한 전망대네요. 정상으로 시간이 너무 늦어서 못갔지만, 담에는 꼭 가보구 싶어요. 제 2전망대 뿐 아니라 건물의 젤 위층에 계단으로 끝까지 올라가는 것두 꼭 추천!! 약간의 차이지만 또 새로운 느낌…\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #거제야호 #TravelTrend",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb7uMUGZb_F6iB7ns9VifbcRkQh7n5v0ULq0zztbs9onp9vqpJof0EPMlqYcPA3Ha7vcvuOlvbBQfTyVmqSgpCFO2xw5g_iVbFfApXmH9ltf_cExq45IqlaGAzbJF4XVw_qp1dQt-JaMiqta=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/nojasan-2nd-observatory-dongbu",
+      "score": 127,
+      "createdAt": "2026-12-30T17:28:35.365Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261230-nojasan-2nd-observatory-dongbu",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-30T17:28:36.119Z",
+        "alt_text": "노자산 제2전망대 (Nojasan 2nd Observatory) — dongbu, gyeongnam — sanhaeng"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20261230172835_5n6fye",
+      "status": "exported",
+      "slot": "evening",
+      "format": "trend",
+      "slug": "geoje-gukbap-geoje",
+      "theme": "k-food",
+      "caption": "거제 국밥 — 「거제 트렌드」\n한국 여행 큐레이션, 대동여지도.\n더 보기: https://daedongyeojido-nine.vercel.app/places/geoje-gukbap-geoje\n\nGeoje Gukbap\nGeoje Gukbap Restaurant\n“소문듣고왔는데 술안주로 진짜좋네요 국물맛있어요”\nGuide: https://daedongyeojido-nine.vercel.app/places/geoje-gukbap-geoje\n🔥 Trend: 거제 트렌드\n\nTraveler note: 소문듣고왔는데 술안주로 진짜좋네요 국물맛있어요\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #거제트렌드 #TravelTrend #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb61lns4Heck-pjGVDG_TvocgBFHQPZX0R7HWLu6zeIJUts4ilMt3mrtkoWQZ_ApV9zka29-gzxWVfyojwEX-OVtgcZq4ZFbYqNG7wQTfXkp-LT7OzbrNy9hG9cHjETgAEBhHHhKHxrMqyY=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/geoje-gukbap-geoje",
+      "score": 145,
+      "createdAt": "2026-12-30T17:28:35.281Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20261230-geoje-gukbap-geoje",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2026-12-30T17:28:35.804Z",
+        "alt_text": "거제 국밥 (Geoje Gukbap) — gyeongnam — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20261230084750_m9g1av",
       "status": "exported",

@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2027-01-01T09:00:13.940Z",
+  "updatedAt": "2027-01-01T17:57:56.628Z",
   "items": [
+    {
+      "id": "sq_20270101175754_18hbex",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "seoraksan-national-park-sokcho",
+      "theme": "sanhaeng",
+      "caption": "설악산국립공원\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/seoraksan-national-park-sokcho\n\nSeoraksan National Park\nGranite peaks, autumn foliage, and cable car views — Korea premier mountain park.\n“Highlight of our trip to Sokcho! As a foreigner hoping to experience autumn and hiking— this is the perfect place. We truly enjoyed the scenery. The trek to Ul…”\nGuide: https://daedongyeojido-nine.vercel.app/places/seoraksan-national-park-sokcho\n\nTraveler note: Highlight of our trip to Sokcho! As a foreigner hoping to experience autumn and hiking— this is the perfect place. We truly enjoyed the scenery. The trek to Ul…\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreaHiking #Sanhaeng #등산 #산행 #KoreaTrails #gangwon",
+      "captionSource": "local",
+      "imageUrl": "https://ldb-phinf.pstatic.net/20251231_185/1767154289284zsbog_JPEG/%C0%D4%BC%B1_%BC%B3%BE%C7%BB%EA_%B4%AB%BF%CA%C0%BB_%C0%D4%C0%BA_%BF%EF%BB%EA%B9%D9%C0%A7_%C0%BA%C7%CF%BC%F6_%C0%CC%BA%B4%B1%D4_%BA%B8%C1%A4%BA%BB.jpg",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/seoraksan-national-park-sokcho",
+      "score": 65,
+      "createdAt": "2027-01-01T17:57:54.756Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20270101-seoraksan-national-park-sokcho",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2027-01-01T17:57:56.623Z",
+        "alt_text": "설악산국립공원 (Seoraksan National Park) — gangwon — sanhaeng"
+      },
+      "error": null
+    },
+    {
+      "id": "sq_20270101175754_evxfhn",
+      "status": "exported",
+      "slot": "evening",
+      "format": "place_card",
+      "slug": "sapiens-geoje-okpo-okpo",
+      "theme": "k-food",
+      "caption": "사피엔스 거제옥포본점\n한국 여행지 추천 · 대동여지도\n더 보기: https://daedongyeojido-nine.vercel.app/places/sapiens-geoje-okpo-okpo\n\nSapiens Geoje Okpo\nWood-fired oven grilled fish and oyster dishes by Okpo harbor.\nGuide: https://daedongyeojido-nine.vercel.app/places/sapiens-geoje-okpo-okpo\n\n#Korea #VisitKorea #한국여행 #Daedongyeojido #대동여지도 #KoreanFood #KFood #맛집 #한식 #gyeongnam",
+      "captionSource": "local",
+      "imageUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5lhd2MMsMsD0Fru3sMslsbGRJVEfjkRUkORpa80lJyuG4f81ybNxeMt0_9js3P299pUYP549pHGNcmGxbZRsqiOa3MoiHW3_CreT7M2Fon7Wu3M-GjG6twwZHHl2UpuOgucIXE=w800-h600-k-no",
+      "mirroredImageUrl": "https://daedongyeojido-nine.vercel.app/api/media-proxy/sapiens-geoje-okpo-okpo",
+      "score": 82,
+      "createdAt": "2027-01-01T17:57:54.667Z",
+      "approvedAt": null,
+      "publishedAt": null,
+      "meta": {
+        "packDir": "social-exports/20270101-sapiens-geoje-okpo-okpo",
+        "imageFile": "image.jpg",
+        "is_ai_generated": false,
+        "image_ai_generated": false,
+        "imageProvider": "poi-download",
+        "exportedAt": "2027-01-01T17:57:55.316Z",
+        "alt_text": "사피엔스 거제옥포본점 (Sapiens Geoje Okpo) — okpo, gyeongnam — k food"
+      },
+      "error": null
+    },
     {
       "id": "sq_20270101090013_ka94fy",
       "status": "exported",

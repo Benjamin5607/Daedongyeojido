@@ -1,0 +1,44 @@
+{
+  "queueId": "sq_20270101175754_evxfhn",
+  "slug": "sapiens-geoje-okpo-okpo",
+  "theme": "k-food",
+  "format": "place_card",
+  "slot": "evening",
+  "trend": null,
+  "captionSource": "local",
+  "is_ai_generated": false,
+  "caption_ai_generated": false,
+  "image_ai_generated": false,
+  "imageProvider": "poi-download",
+  "imageModel": null,
+  "ai_disclosure": "If posting AI-assisted images or captions, enable the platform AI-generated content label when available.",
+  "suggested_post": {
+    "timezone": "Asia/Seoul",
+    "localTime": "2027-01-01 19:00",
+    "slot": "evening"
+  },
+  "alt_text": "사피엔스 거제옥포본점 (Sapiens Geoje Okpo) — okpo, gyeongnam — k food",
+  "hashtags": [
+    "#Korea",
+    "#VisitKorea",
+    "#한국여행",
+    "#Daedongyeojido",
+    "#대동여지도",
+    "#KoreanFood",
+    "#KFood",
+    "#맛집",
+    "#한식",
+    "#gyeongnam"
+  ],
+  "imageFile": "image.jpg",
+  "imageSourceUrl": "https://lh3.googleusercontent.com/gps-cs-s/ALf8eb5lhd2MMsMsD0Fru3sMslsbGRJVEfjkRUkORpa80lJyuG4f81ybNxeMt0_9js3P299pUYP549pHGNcmGxbZRsqiOa3MoiHW3_CreT7M2Fon7Wu3M-GjG6twwZHHl2UpuOgucIXE=w800-h600-k-no",
+  "imageContentType": "image/jpeg",
+  "sourceImageSaved": true,
+  "emilyReference": "scripts/social/assets/emily-reference.png",
+  "placeName": {
+    "ko": "사피엔스 거제옥포본점",
+    "en": "Sapiens Geoje Okpo"
+  },
+  "descriptionEn": "Wood-fired oven grilled fish and oyster dishes by Okpo harbor.",
+  "exportedAt": "2027-01-01T17:57:55.316Z"
+}
